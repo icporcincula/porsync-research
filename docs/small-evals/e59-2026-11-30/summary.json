@@ -1,0 +1,749 @@
+{
+ "A_B_pairs": {
+  "chain-fill12-64k-pad|budget=32000": {
+   "A": 0,
+   "A_minus_B": 0.0,
+   "B": 0,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12-64k-pad|budget=40000": {
+   "A": 2,
+   "A_minus_B": -0.25,
+   "B": 5,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12-64k-pad|budget=48000": {
+   "A": 0,
+   "A_minus_B": -1.0,
+   "B": 12,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12-64k|budget=24000": {
+   "A": 10,
+   "A_minus_B": -0.167,
+   "B": 12,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12-64k|budget=40000": {
+   "A": 12,
+   "A_minus_B": 0.083,
+   "B": 11,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12|budget=14000": {
+   "A": 3,
+   "A_minus_B": 0.083,
+   "B": 2,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill12|budget=16000": {
+   "A": 2,
+   "A_minus_B": -0.083,
+   "B": 3,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=10000": {
+   "A": 2,
+   "A_minus_B": 0.0,
+   "B": 2,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=10500": {
+   "A": 3,
+   "A_minus_B": -0.083,
+   "B": 4,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=11000": {
+   "A": 9,
+   "A_minus_B": 0.167,
+   "B": 7,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=11500": {
+   "A": 9,
+   "A_minus_B": -0.167,
+   "B": 11,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=12000": {
+   "A": 12,
+   "A_minus_B": 0.083,
+   "B": 11,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-fill2|budget=9000": {
+   "A": 0,
+   "A_minus_B": 0.0,
+   "B": 0,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain-pilot|budget=12000": {
+   "A": 2,
+   "A_minus_B": 0.25,
+   "B": 1,
+   "meets_rule": false,
+   "meets_rule_any_n": true,
+   "n": 4
+  },
+  "chain-pilot|budget=16000": {
+   "A": 4,
+   "A_minus_B": 0.0,
+   "B": 4,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 4
+  },
+  "chain-pilot|budget=8000": {
+   "A": 0,
+   "A_minus_B": 0.0,
+   "B": 0,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 4
+  },
+  "chain|budget=12000": {
+   "A": 5,
+   "A_minus_B": 0.083,
+   "B": 4,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "chain|budget=14000": {
+   "A": 11,
+   "A_minus_B": -0.083,
+   "B": 12,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "grid1|budget=6000": {
+   "A": 11,
+   "A_minus_B": -0.143,
+   "B": 13,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 14
+  },
+  "grid1|budget=8000": {
+   "A": 13,
+   "A_minus_B": 0.0,
+   "B": 13,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 14
+  },
+  "grid2|budget=2000": {
+   "A": 3,
+   "A_minus_B": 0.071,
+   "B": 2,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 14
+  },
+  "grid2|budget=2500": {
+   "A": 5,
+   "A_minus_B": 0.0,
+   "B": 5,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 14
+  },
+  "long|budget=12000": {
+   "A": 12,
+   "A_minus_B": 0.083,
+   "B": 11,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "long|budget=16000": {
+   "A": 10,
+   "A_minus_B": -0.167,
+   "B": 12,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "long|budget=6000": {
+   "A": 4,
+   "A_minus_B": 0.0,
+   "B": 4,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  },
+  "long|budget=8000": {
+   "A": 11,
+   "A_minus_B": 0.0,
+   "B": 11,
+   "meets_rule": false,
+   "meets_rule_any_n": false,
+   "n": 12
+  }
+ },
+ "any_cell_meets_rule": false,
+ "arm_C_attempts": 36,
+ "arm_C_collapse_calls": 0,
+ "attempts": 669,
+ "cells": {
+  "chain-fill12-64k-pad|budget=32000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 12
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-fill12-64k-pad|budget=32000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 12
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-fill12-64k-pad|budget=40000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "loop": 10
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill12-64k-pad|budget=40000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 2,
+    "truncation": 5
+   },
+   "retrieve_calls": 0,
+   "success": 5
+  },
+  "chain-fill12-64k-pad|budget=40000|arm=C": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 4,
+    "truncation": 6
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill12-64k-pad|budget=48000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "loop": 12
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-fill12-64k-pad|budget=48000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "chain-fill12-64k-pad|budget=48000|arm=C": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "chain-fill12-64k|budget=24000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "loop": 2
+   },
+   "retrieve_calls": 0,
+   "success": 10
+  },
+  "chain-fill12-64k|budget=24000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "chain-fill12-64k|budget=40000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "chain-fill12-64k|budget=40000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "chain-fill12|budget=14000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "loop": 2,
+    "truncation": 7
+   },
+   "retrieve_calls": 0,
+   "success": 3
+  },
+  "chain-fill12|budget=14000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1,
+    "truncation": 9
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill12|budget=16000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "loop": 9,
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill12|budget=16000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 9
+   },
+   "retrieve_calls": 0,
+   "success": 3
+  },
+  "chain-fill2|budget=10000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 8,
+    "truncation": 2
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill2|budget=10000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 9,
+    "truncation": 1
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-fill2|budget=10500|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 7,
+    "truncation": 2
+   },
+   "retrieve_calls": 0,
+   "success": 3
+  },
+  "chain-fill2|budget=10500|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 6,
+    "truncation": 2
+   },
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "chain-fill2|budget=11000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1,
+    "truncation": 1,
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 9
+  },
+  "chain-fill2|budget=11000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 4,
+    "truncation": 1
+   },
+   "retrieve_calls": 0,
+   "success": 7
+  },
+  "chain-fill2|budget=11500|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 3
+   },
+   "retrieve_calls": 0,
+   "success": 9
+  },
+  "chain-fill2|budget=11500|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "chain-fill2|budget=12000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "chain-fill2|budget=12000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "chain-fill2|budget=9000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 9,
+    "truncation": 3
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-fill2|budget=9000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 8,
+    "truncation": 4
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-pilot|budget=12000|arm=A": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 2
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain-pilot|budget=12000|arm=B": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 3
+   },
+   "retrieve_calls": 0,
+   "success": 1
+  },
+  "chain-pilot|budget=16000|arm=A": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "chain-pilot|budget=16000|arm=B": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "chain-pilot|budget=8000|arm=A": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 4
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain-pilot|budget=8000|arm=B": {
+   "attempts": 4,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 4
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "chain|budget=12000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 7
+   },
+   "retrieve_calls": 0,
+   "success": 5
+  },
+  "chain|budget=12000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 8
+   },
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "chain|budget=12000|arm=C": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 10
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "chain|budget=14000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "chain|budget=14000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "grid1|budget=12000|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 13
+  },
+  "grid1|budget=12000|arm=B": {
+   "attempts": 11,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 10
+  },
+  "grid1|budget=6000|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 3
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "grid1|budget=6000|arm=B": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 13
+  },
+  "grid1|budget=8000|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 13
+  },
+  "grid1|budget=8000|arm=B": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 13
+  },
+  "grid2|budget=2000|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 11
+   },
+   "retrieve_calls": 0,
+   "success": 3
+  },
+  "grid2|budget=2000|arm=B": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 12
+   },
+   "retrieve_calls": 0,
+   "success": 2
+  },
+  "grid2|budget=2500|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1,
+    "truncation": 8
+   },
+   "retrieve_calls": 0,
+   "success": 5
+  },
+  "grid2|budget=2500|arm=B": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1,
+    "truncation": 8
+   },
+   "retrieve_calls": 0,
+   "success": 5
+  },
+  "grid2|budget=3000|arm=A": {
+   "attempts": 14,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 2,
+    "truncation": 5
+   },
+   "retrieve_calls": 0,
+   "success": 7
+  },
+  "grid2|budget=3000|arm=B": {
+   "attempts": 2,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 2
+   },
+   "retrieve_calls": 0,
+   "success": 0
+  },
+  "long|budget=12000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "long|budget=12000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "long|budget=16000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "wrong_patch": 2
+   },
+   "retrieve_calls": 0,
+   "success": 10
+  },
+  "long|budget=16000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {},
+   "retrieve_calls": 0,
+   "success": 12
+  },
+  "long|budget=6000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 8
+   },
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "long|budget=6000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 8
+   },
+   "retrieve_calls": 0,
+   "success": 4
+  },
+  "long|budget=8000|arm=A": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "server_error": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  },
+  "long|budget=8000|arm=B": {
+   "attempts": 12,
+   "collapse_calls": 0,
+   "failures": {
+    "truncation": 1
+   },
+   "retrieve_calls": 0,
+   "success": 11
+  }
+ },
+ "cells_meeting_rule_at_any_n": [
+  "chain-pilot|budget=12000"
+ ]
+}

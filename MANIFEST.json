@@ -1434,11 +1434,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "6593ae9fbb482255ab6bf3e9fcf93c01f4da6d7af6ca41ae9881826f93fa6c2a"
+      "sha256": "4d786b94f9e49f8dfeb2fce967ecc2c436b4fe3463e3bc9fee8ad6daa164ad9d"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "588872dc23e2b616737890e0778be5a3415295b22e490105881e5ef2063c6fa5"
+      "sha256": "52032ef0269a7d2721176aa40fba0c6d46fe9f624e974efee34bd421a31686e6"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -2591,6 +2591,30 @@
     {
       "path": "docs/small-evals/e58-2026-11-27/phase2/a1/e58x_a1.py",
       "sha256": "3e17ee6873bb318708bac4949f4c12a0fa81336a9938a858648e8071e9bd5f2a"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/analyze.py",
+      "sha256": "ffbe37e0f86b0db24e833b373f06efb9c592b5201df11669e93105c040b71832"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/e60_pad.py",
+      "sha256": "5ec46cd3f840ef406bf5a600936a8c27a24811cf8d2f8c5ebe4ed66203cbe262"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/provenance.json",
+      "sha256": "c2f226c142ad089168588e3044b5adc053b32cebacc5c71fc7255f5378b44025"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/report.md",
+      "sha256": "7802d29e7a5f3fecfac7f2ff865b73d00ada9cf092bb9efa28ca30a038682f3e"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/rows.jsonl",
+      "sha256": "95b0cc4b1679a1b2088551aadec1a051235a2db87dac388e4a7933f857132736"
+    },
+    {
+      "path": "docs/small-evals/e59-2026-11-30/summary.json",
+      "sha256": "1710f5296ab21ce7901c8bc8c997ac3c60e57a6318a79b21f9a43c141ff0efbc"
     }
   ],
   "updates": [
@@ -3058,5 +3082,16 @@
     ],
     "addendum_open": "A1 run 2026-11-28: Hermes-driven delivery established (4 of 5, five attempts kept); no performance claim",
     "withheld": "tasks, hidden tests, references, planner brief text, replies, patches, transcripts, logs, weights, private implementation"
+  },
+  "e59_release_2026_11_30": {
+    "selected_files": [
+      "docs/small-evals/e59-2026-11-30/analyze.py",
+      "docs/small-evals/e59-2026-11-30/e60_pad.py",
+      "docs/small-evals/e59-2026-11-30/provenance.json",
+      "docs/small-evals/e59-2026-11-30/report.md",
+      "docs/small-evals/e59-2026-11-30/rows.jsonl",
+      "docs/small-evals/e59-2026-11-30/summary.json"
+    ],
+    "note": "E59 calibration accounting (not_testable, api_not_used). Reduced rows, analyzer, summary, report, padding generator and provenance with original-source hashes. Tasks, hidden tests, transcripts, logs and private implementation withheld."
   }
 }

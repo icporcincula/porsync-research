@@ -1,0 +1,41 @@
+{
+ "transformations": [
+  "rows reduced to outcome, token, call-count and timing fields (no hidden-suite output tails, file lists, notes, timestamps or tool-call detail)",
+  "task ids are the private calibration-pool ids; tasks, hidden tests and transcripts withheld",
+  "LF line endings"
+ ],
+ "files": {
+  "rows.jsonl": {
+   "sha256": "95b0cc4b1679a1b2088551aadec1a051235a2db87dac388e4a7933f857132736",
+   "original_sources": {
+    "tmp/e59cal/rows-grid1-6k-16k-partial.jsonl": "0ea93201a214e2ca4e9aaddc02bd92b8eef89b48c1b6ec2b1654fae5cbf6cdb3",
+    "tmp/e59cal/rows.jsonl": "ff383ba9a13c3e66015c3377b2c84582fbd3b65147938e87a5b5b7ce406f51d9",
+    "tmp/e59cal-long/rows.jsonl": "67636a262c206034a0c6b7a42f17ec2f02f73ced5051ec48850b015cb16c9e4d",
+    "tmp/e59cal-chain-pilot4/rows.jsonl": "4287c20bb4b7c540d2d25a89f6ecedeb24aa2ae20ce285d94ddf10c051079b4e",
+    "tmp/e59cal-chain/rows.jsonl": "d9098dc118087d675915660e4887507c1f78036f00a8305997e5530c40261c64",
+    "tmp/e59cal-chain12/rows.jsonl": "46616a9ab70a86e6f5b2316a38eba42b4a52a4d588844ea2f32c8c6ef654c034",
+    "tmp/e59cal-chain2/rows.jsonl": "7152a5130e7946c854fac4d4c6b69edda79dc58fa2f90cac50648ebad3ce50df",
+    "tmp/e59cal-chain12-ctx65536/rows.jsonl": "5860e5de0bf4bdd9d0eabd402c182fc9695b18132637e9e57ddb53e8d91d4487",
+    "tmp/e59cal-chain12-ctx65536-pad64000/rows.jsonl": "5717cd12f6e0fc17c7fa05d9519b39474829e747a7c4727e0444e928615b8c5b"
+   }
+  },
+  "analyze.py": {
+   "sha256": "ffbe37e0f86b0db24e833b373f06efb9c592b5201df11669e93105c040b71832",
+   "original_sources": {
+    "scripts/e59_public_analyze.py": "ffbe37e0f86b0db24e833b373f06efb9c592b5201df11669e93105c040b71832"
+   }
+  },
+  "e60_pad.py": {
+   "sha256": "5ec46cd3f840ef406bf5a600936a8c27a24811cf8d2f8c5ebe4ed66203cbe262",
+   "original_sources": {
+    "scripts/e60_pad.py": "5ec46cd3f840ef406bf5a600936a8c27a24811cf8d2f8c5ebe4ed66203cbe262"
+   }
+  },
+  "report.md": {
+   "sha256": "7802d29e7a5f3fecfac7f2ff865b73d00ada9cf092bb9efa28ca30a038682f3e",
+   "original_sources": {
+    "docs/small-evals/e59-results.md": "7802d29e7a5f3fecfac7f2ff865b73d00ada9cf092bb9efa28ca30a038682f3e"
+   }
+  }
+ }
+}
