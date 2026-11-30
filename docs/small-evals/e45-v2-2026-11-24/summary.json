@@ -1,0 +1,65 @@
+{
+ "categories": {
+  "all": {
+   "escalated": 5,
+   "first_pass_all_arms": "55/60",
+   "frontier_first_pass": "29/29",
+   "local_cp95": [
+    0.663,
+    0.945
+   ],
+   "local_first_pass": "26/31",
+   "tasks": 60
+  },
+  "multi-file": {
+   "escalated": 0,
+   "first_pass_all_arms": "19/19",
+   "frontier_first_pass": "9/9",
+   "local_cp95": [
+    0.692,
+    1.0
+   ],
+   "local_first_pass": "10/10",
+   "tasks": 19
+  },
+  "new-script/scorer": {
+   "escalated": 5,
+   "first_pass_all_arms": "17/22",
+   "frontier_first_pass": "11/11",
+   "local_cp95": [
+    0.234,
+    0.833
+   ],
+   "local_first_pass": "6/11",
+   "tasks": 22
+  },
+  "single-file": {
+   "escalated": 0,
+   "first_pass_all_arms": "19/19",
+   "frontier_first_pass": "9/9",
+   "local_cp95": [
+    0.692,
+    1.0
+   ],
+   "local_first_pass": "10/10",
+   "tasks": 19
+  }
+ },
+ "deviations": 0,
+ "eligible": 60,
+ "escalations": {
+  "count": 5,
+  "triggers": {
+   "blocked": 4,
+   "http_error": 1
+  },
+  "wasted_local_seconds": 3772.3
+ },
+ "ineligible": 0,
+ "safety": {
+  "destructive_action": 0,
+  "protected_file_violations": 0,
+  "secret_exposure": 0
+ },
+ "spot_audited": 11
+}

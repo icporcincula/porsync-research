@@ -1,0 +1,52 @@
+{
+ "transformations": [
+  "rows reduced to the 60 finish records and outcome, count, token, timing and safety fields (no notes, rework text, router reasoning, scope plans, verification commands or timestamps)",
+  "spot_audited derived from the private notes field; task ids are opaque UUIDs; task texts withheld (hashes retained)",
+  "report: private labels, unpushed note and local workspace path removed; Released files section appended",
+  "protocol and addenda copied unchanged except LF line endings and one local launcher path generalized in addendum A1"
+ ],
+ "files": {
+  "rows.jsonl": {
+   "sha256": "d6b52db23ffc64fe6d4532431333d37ddb3205df59d30444b0d68e9d7867ff9b",
+   "original_sources": {
+    "tmp/e45v2/log.jsonl": "2bc5e58f088b4c581df08545521c38e41739d415c86a26be70318f75b7c441c7"
+   }
+  },
+  "analyze.py": {
+   "sha256": "9ab8d09be83e03547a2dca2b9a8134224a4909a3afd258c81cc3001703557744",
+   "original_sources": {}
+  },
+  "report.md": {
+   "sha256": "f6fd35bd469fd02a147f2476402baf3e9496d36523a0c3359acf40279d93df62",
+   "original_sources": {
+    "docs/small-evals/e45-v2-cohort-report.md": "78d6ef813e57e0b3d8ee6e0dcd1ff4d1060819f14ffe89181151ea7708b18912"
+   }
+  },
+  "protocol-e45-v2.md": {
+   "sha256": "0819bd0467b1d84882102e7a5240728b31875cc9b1090223fac2dfff70dffa23",
+   "original_sources": {
+    "docs/small-evals/e45-v2-protocol.md": "0819bd0467b1d84882102e7a5240728b31875cc9b1090223fac2dfff70dffa23"
+   }
+  },
+  "addendum-a1.md": {
+   "sha256": "1bd9176460645fd7f15f5cb7716eb11f43ef728f5d301e8b2ec4032ade9aa75a",
+   "original_sources": {
+    "docs/small-evals/e45-v2-addendum-a1.md": "91cd31b1eeea65d0401ed0aea2cb56be0efb8df7ff33336f3eb1608a9ed13803"
+   }
+  },
+  "addendum-a2.md": {
+   "sha256": "465da83f93f994aab90b78eebb82f5f21c636f526d24036c81ac427c804182b6",
+   "original_sources": {
+    "docs/small-evals/e45-v2-addendum-a2.md": "465da83f93f994aab90b78eebb82f5f21c636f526d24036c81ac427c804182b6"
+   }
+  },
+  "addendum-a3.md": {
+   "sha256": "c2b39fc9740b311d26abaf9f85fe16005806e091dfaa62b83c22636fa392420c",
+   "original_sources": {
+    "docs/small-evals/e45-v2-addendum-a3.md": "c2b39fc9740b311d26abaf9f85fe16005806e091dfaa62b83c22636fa392420c"
+   }
+  }
+ },
+ "cohort_sha256": "068b9a2ad0ae56fb4d92f3d214c7faeceaad7dacec2453df0d92b3c40299c274",
+ "seal_file_sha256": "157B16A24AA6074F134F35A3EF5D063A1B12792D96FF40B4FB372D037266F012"
+}

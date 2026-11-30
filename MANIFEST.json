@@ -1434,11 +1434,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "4d786b94f9e49f8dfeb2fce967ecc2c436b4fe3463e3bc9fee8ad6daa164ad9d"
+      "sha256": "46490936ac46b1d94a47c9956faaed3799ec3e603d2111a1974a37415d60ef57"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "52032ef0269a7d2721176aa40fba0c6d46fe9f624e974efee34bd421a31686e6"
+      "sha256": "0613de1d8f93aa4d35aae6adde21d1fd43c857529505ffc5e37fa51172cefc0d"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -2615,6 +2615,42 @@
     {
       "path": "docs/small-evals/e59-2026-11-30/summary.json",
       "sha256": "1710f5296ab21ce7901c8bc8c997ac3c60e57a6318a79b21f9a43c141ff0efbc"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/addendum-a1.md",
+      "sha256": "1bd9176460645fd7f15f5cb7716eb11f43ef728f5d301e8b2ec4032ade9aa75a"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/addendum-a2.md",
+      "sha256": "465da83f93f994aab90b78eebb82f5f21c636f526d24036c81ac427c804182b6"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/addendum-a3.md",
+      "sha256": "c2b39fc9740b311d26abaf9f85fe16005806e091dfaa62b83c22636fa392420c"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/analyze.py",
+      "sha256": "9ab8d09be83e03547a2dca2b9a8134224a4909a3afd258c81cc3001703557744"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/protocol-e45-v2.md",
+      "sha256": "0819bd0467b1d84882102e7a5240728b31875cc9b1090223fac2dfff70dffa23"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/provenance.json",
+      "sha256": "c98e734761cb2c65920da5fc337e10eea877a823f6b1122588d48d103cea6f16"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/report.md",
+      "sha256": "f6fd35bd469fd02a147f2476402baf3e9496d36523a0c3359acf40279d93df62"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/rows.jsonl",
+      "sha256": "d6b52db23ffc64fe6d4532431333d37ddb3205df59d30444b0d68e9d7867ff9b"
+    },
+    {
+      "path": "docs/small-evals/e45-v2-2026-11-24/summary.json",
+      "sha256": "2acb256006dc384ad15e34a513a70990b64b31e46895340f3a34c80753aaab88"
     }
   ],
   "updates": [
