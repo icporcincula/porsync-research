@@ -1,0 +1,90 @@
+{
+ "stage_a": {
+  "B": {
+   "accepted": 19,
+   "attempts": 22,
+   "stall": 1
+  },
+  "C": {
+   "accepted": 14,
+   "attempts": 22,
+   "stall": 9
+  },
+  "stall_diff_B_minus_C": [
+   -0.36363636363636365,
+   -0.6363636363636364,
+   -0.13636363636363635
+  ]
+ },
+ "stage_b": {
+  "attempts": {
+   "B": 180,
+   "C": 180
+  },
+  "decision": "inconclusive_low_baseline",
+  "failure_codes": {
+   "B": {
+    "server_error": 1,
+    "success": 172,
+    "timeout": 2,
+    "truncation": 1,
+    "wrong_patch": 4
+   },
+   "C": {
+    "server_error": 1,
+    "success": 162,
+    "timeout": 4,
+    "truncation": 7,
+    "wrong_patch": 6
+   }
+  },
+  "family_success": {
+   "feature_edge_cases": {
+    "B": 40,
+    "C": 32
+   },
+   "multi_file_change": {
+    "B": 39,
+    "C": 39
+   },
+   "new_script": {
+    "B": 33,
+    "C": 31
+   },
+   "scorer_summary_repair": {
+    "B": 40,
+    "C": 40
+   },
+   "single_file_repair": {
+    "B": 10,
+    "C": 10
+   },
+   "test_driven_recovery": {
+    "B": 10,
+    "C": 10
+   }
+  },
+  "primary_stall_diff_B_minus_C": [
+   0.0,
+   -0.0375,
+   0.0375
+  ],
+  "primary_stalls": {
+   "B": 1,
+   "C": 1
+  },
+  "primary_success_diff_B_minus_C": [
+   0.025,
+   -0.025,
+   0.075
+  ],
+  "stall_all_families": {
+   "B": 1,
+   "C": 7
+  },
+  "success": {
+   "B": 172,
+   "C": 162
+  }
+ }
+}

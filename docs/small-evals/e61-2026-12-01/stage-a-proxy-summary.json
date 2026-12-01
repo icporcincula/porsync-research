@@ -1,0 +1,14 @@
+{
+ "B": {
+  "length": 5,
+  "reasoning_chars": 586858,
+  "tool_calls": 138,
+  "turns": 145
+ },
+ "C": {
+  "length": 39,
+  "reasoning_chars": 1038398,
+  "tool_calls": 90,
+  "turns": 130
+ }
+}

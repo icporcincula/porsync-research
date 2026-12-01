@@ -1434,11 +1434,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "46490936ac46b1d94a47c9956faaed3799ec3e603d2111a1974a37415d60ef57"
+      "sha256": "adeec00f9aaaec5b75ea0bf54c1bd16a3a4ba5c186b79a483bf89796a2a82244"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "0613de1d8f93aa4d35aae6adde21d1fd43c857529505ffc5e37fa51172cefc0d"
+      "sha256": "8048ec4b19768ebc6569ee90343d153ab72fae00cd457f729d10cf965a61e982"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -2651,6 +2651,50 @@
     {
       "path": "docs/small-evals/e45-v2-2026-11-24/summary.json",
       "sha256": "2acb256006dc384ad15e34a513a70990b64b31e46895340f3a34c80753aaab88"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/amendment-1.md",
+      "sha256": "04cd2991d1c95d6b2aa0eeb8a5510d40a02720444bca39647743d97bec19ce40"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/amendment-2.md",
+      "sha256": "0631adbeac3a2c274510afcd64e996a453f5bfabc0cc851f9062a81f9478bdf0"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/analyze.py",
+      "sha256": "74b529a027adcebdcf0d5396331ce5204aa9b3229a8389aa35a0574a4c4ce06e"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/protocol-draft.md",
+      "sha256": "c51f01cdeefe7df9b8e6a85d50060c320f9f5d07f5c38856224b1d5c0e5e284e"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/provenance.json",
+      "sha256": "10b564109137f8669f433945638c7ec0a92649a22c54d5b67d39e83f05b69e23"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/rows-stage-a.jsonl",
+      "sha256": "257fbe47e19f182ec492c606fa708cd300a12ebf86eeb2f3fa6435ed20d27f65"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/rows-stage-b.jsonl",
+      "sha256": "0a5f2004eb7aa246bed934578d8bb93c86c14cbab93e85b9cc1435390f39f9f0"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/stage-a-proxy-summary.json",
+      "sha256": "a0a5c55176e851f054f71ceefcb215f0a5d77c147c9f3c25c189fde4f9ed44b4"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/stage-a-results.md",
+      "sha256": "44ecd2f3faebde2abf7a8a8d7704bf2ba811f4dc3f0b56e4e8c4a062b5a4c89b"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/stage-b-results.md",
+      "sha256": "d8ce1a016bd1fbd00938a3c7096cf2640eb8315dd411bb712f2838e91df07c28"
+    },
+    {
+      "path": "docs/small-evals/e61-2026-12-01/summary.json",
+      "sha256": "e29246e3dc47715da4f7492d55714fc4ca216a1cb83cb7cec5498bc54486c27f"
     }
   ],
   "updates": [
@@ -3129,5 +3173,21 @@
       "docs/small-evals/e59-2026-11-30/summary.json"
     ],
     "note": "E59 calibration accounting (not_testable, api_not_used). Reduced rows, analyzer, summary, report, padding generator and provenance with original-source hashes. Tasks, hidden tests, transcripts, logs and private implementation withheld."
+  },
+  "e61_release_2026_12_01": {
+    "selected_files": [
+      "docs/small-evals/e61-2026-12-01/amendment-1.md",
+      "docs/small-evals/e61-2026-12-01/amendment-2.md",
+      "docs/small-evals/e61-2026-12-01/analyze.py",
+      "docs/small-evals/e61-2026-12-01/protocol-draft.md",
+      "docs/small-evals/e61-2026-12-01/provenance.json",
+      "docs/small-evals/e61-2026-12-01/rows-stage-a.jsonl",
+      "docs/small-evals/e61-2026-12-01/rows-stage-b.jsonl",
+      "docs/small-evals/e61-2026-12-01/stage-a-proxy-summary.json",
+      "docs/small-evals/e61-2026-12-01/stage-a-results.md",
+      "docs/small-evals/e61-2026-12-01/stage-b-results.md",
+      "docs/small-evals/e61-2026-12-01/summary.json"
+    ],
+    "note": "E61 reasoning-budget stall test, stages A and B (stage B decision inconclusive_low_baseline). Reduced rows, analyzer, summary, amendments, reports and provenance with original-source hashes. Tasks, hidden tests, transcripts, proxy log and private implementation withheld."
   }
 }
