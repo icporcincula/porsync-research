@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## E62 compatibility gate and development pilot - 2026-12-02
+
+[E62 package](docs/small-evals/e62-2026-12-02/README.md): compatibility gate and development pilot only, no coding result. All three arms returned a reply and tool call; all 108 synthetic retrieval attempts passed. Timing is descriptive, with blocked-order and cache-state limits. The 144-attempt coding confirmation has not run; no coding throughput ratio or accuracy difference is reported. 24 fresh tasks were authored and self-checked, but all confirmation material remains sealed. Selected gate/protocol, plan, upstream hash manifest, rows/ledger (including the excluded cache-leak block), offline tools/tests and path-generalized pilot method are published with source hashes and transformations. Raw logs, private runtime configs and weights withheld. One machine/model/author; A KV requested but unconfirmed; no 8 GB extrapolation, promotion or E39 follow-up closure.
+
 ## Included
 
 Nine study groups linked by the website: reports, aggregate results, frozen configurations and selected analysis scripts. E40 includes all 150 trial rows, 90 timing observations and VRAM series. E39 includes the bounded local-validation observations, retrieval prompt, partial MBPP score summary and sample-ID/hash manifest. Historical identifiers remain stable for citation.

@@ -1,0 +1,90 @@
+{
+  "study": "E62",
+  "publication_date": "2026-12-02",
+  "scope": "compatibility gate and development pilot only, no coding result",
+  "source_revision": "3818d59b",
+  "sources": [
+    {
+      "source": "docs/small-evals/e62-hyperstrata-16gb-protocol-draft.md",
+      "source_sha256": "a26d8e686e528aaaf4bb094a09edb42a1073a42d4b78ad27c530b70019f951f1",
+      "released_path": "protocol-draft.md",
+      "released_sha256": "68ad79e5f74e031cc8067995184cf27303ad96ba47383637fb821585e1c97ec5",
+      "transformation": "Added current-scope banner; repaired package-relative links; generalized private scratch/checkout paths; historical method and unrun wording retained as dated history"
+    },
+    {
+      "source": "docs/small-evals/e62/gate-record-2026-12-01.md",
+      "source_sha256": "36e31450682bab9f40f4b4b8dad09aa3ea9c1bd4b68de5b0cd64a70e92647b40",
+      "released_path": "gate-record-2026-12-01.md",
+      "released_sha256": "d35cc393c8af4e2e6999ac1eb4af84ba171d80dc25b820df39134b8bd91569bc",
+      "transformation": "Added scope/status banner; replaced machine-local run/log paths with [private run directory]; original observations and historical status retained; removed source BOM and repaired mojibake ellipses (abbreviated hashes unchanged)"
+    },
+    {
+      "source": "docs/small-evals/e62/plan.json",
+      "source_sha256": "c5ea6f294134c1de2abd4f2557fb9b2ea5a5ab650f0b46910470e8cd139fadd7",
+      "released_path": "plan.json",
+      "released_sha256": "c5ea6f294134c1de2abd4f2557fb9b2ea5a5ab650f0b46910470e8cd139fadd7",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "docs/small-evals/e62/source-manifest.json",
+      "source_sha256": "4c62958c8fa2ddb33306aa7acafe1e0a82b6c785c6844b1301ac3dd9d18b769f",
+      "released_path": "source-manifest.json",
+      "released_sha256": "4c62958c8fa2ddb33306aa7acafe1e0a82b6c785c6844b1301ac3dd9d18b769f",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "scripts/e62_offline.py",
+      "source_sha256": "ee19ee05c9e9ae8a0c8599baaf571b4d7d96101acaaeda0118571a1ff7bd5f8e",
+      "released_path": "scripts/e62_offline.py",
+      "released_sha256": "efe97f2052fce781f843e9564d83677e2f46a128c10d5e4d626eb2dc57796845",
+      "transformation": "Changed default PLAN to package-root plan.json; offline logic unchanged"
+    },
+    {
+      "source": "scripts/test_e62_offline.py",
+      "source_sha256": "f091a29d90df51487af7e9139aa0b676b1bb9b1b0a9bc20bdcfe6510d1ed25d4",
+      "released_path": "scripts/test_e62_offline.py",
+      "released_sha256": "f091a29d90df51487af7e9139aa0b676b1bb9b1b0a9bc20bdcfe6510d1ed25d4",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "scripts/e62_pilot.py",
+      "source_sha256": "7d8a75dac4adcbe18921516295deee2847762dc7525d20f938d5dd26d136973e",
+      "released_path": "scripts/e62_pilot.py",
+      "released_sha256": "56511e61ef898d899a20dbb4cae3b215ad81e89a85e824e42c6adc361e9c7dd1",
+      "transformation": "Generalized hardcoded run directory and docstring path; method logic unchanged; Windows runtime, private configs and monitor not supplied; NOT executed for publication"
+    },
+    {
+      "source": "rows.jsonl",
+      "source_sha256": "85428650fa857153283a0fe4480bb675e023311a6860d9b2e0584892c42da271",
+      "released_path": "rows.jsonl",
+      "released_sha256": "85428650fa857153283a0fe4480bb675e023311a6860d9b2e0584892c42da271",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "ledger.jsonl",
+      "source_sha256": "6c7ef540acca105a936c9d6fbc4bd4444fbfa060bf43b99e111ffb45488189ab",
+      "released_path": "ledger.jsonl",
+      "released_sha256": "6c7ef540acca105a936c9d6fbc4bd4444fbfa060bf43b99e111ffb45488189ab",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "rows-INVALID-prompt-cache-leak-shortA.jsonl",
+      "source_sha256": "6ef6c22cb583abd6e91dc37a8c7059f9f57e67291f456d231869e783ff6b1394",
+      "released_path": "rows-INVALID-prompt-cache-leak-shortA.jsonl",
+      "released_sha256": "6ef6c22cb583abd6e91dc37a8c7059f9f57e67291f456d231869e783ff6b1394",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "source": "ledger-invalid-1.jsonl",
+      "source_sha256": "513fd4ff581a666c8b93c02a285ea99272ccc1288ecbf1ca32f7b3067c1df806",
+      "released_path": "ledger-invalid-1.jsonl",
+      "released_sha256": "513fd4ff581a666c8b93c02a285ea99272ccc1288ecbf1ca32f7b3067c1df806",
+      "transformation": "Byte-identical copy"
+    }
+  ],
+  "generated": [
+    "README.md",
+    "pilot-outcome.md"
+  ],
+  "withheld": "confirmation task material, raw logs, weights, runtime configs, credentials, personal information, environment values"
+}

@@ -1434,11 +1434,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "adeec00f9aaaec5b75ea0bf54c1bd16a3a4ba5c186b79a483bf89796a2a82244"
+      "sha256": "40b7ff2856c6750790a627d1074e5b06fa57860469b290784259fc8fea53cb0f"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "8048ec4b19768ebc6569ee90343d153ab72fae00cd457f729d10cf965a61e982"
+      "sha256": "99894ae56e9821dc3b48db20d2fe68d66e956397fc38c902c68d9b5099197133"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -2695,6 +2695,62 @@
     {
       "path": "docs/small-evals/e61-2026-12-01/summary.json",
       "sha256": "e29246e3dc47715da4f7492d55714fc4ca216a1cb83cb7cec5498bc54486c27f"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/README.md",
+      "sha256": "2eee8bf99b4460e761b420545c3c6236a823fb86d86d9ca479abdd7b10ae45f7"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/gate-record-2026-12-01.md",
+      "sha256": "d35cc393c8af4e2e6999ac1eb4af84ba171d80dc25b820df39134b8bd91569bc"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/ledger-invalid-1.jsonl",
+      "sha256": "513fd4ff581a666c8b93c02a285ea99272ccc1288ecbf1ca32f7b3067c1df806"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/ledger.jsonl",
+      "sha256": "6c7ef540acca105a936c9d6fbc4bd4444fbfa060bf43b99e111ffb45488189ab"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/pilot-outcome.md",
+      "sha256": "c154be709048917aa323bb7fcde59c10bb8158dbcfe24e8b7b6fba149e8afdb0"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/plan.json",
+      "sha256": "c5ea6f294134c1de2abd4f2557fb9b2ea5a5ab650f0b46910470e8cd139fadd7"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/protocol-draft.md",
+      "sha256": "68ad79e5f74e031cc8067995184cf27303ad96ba47383637fb821585e1c97ec5"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/provenance.json",
+      "sha256": "bf2f882b17d442f05925de35ee7d4ad7cdb6ff6abbefc6d5ab82257a2f575e96"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/rows-INVALID-prompt-cache-leak-shortA.jsonl",
+      "sha256": "6ef6c22cb583abd6e91dc37a8c7059f9f57e67291f456d231869e783ff6b1394"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/rows.jsonl",
+      "sha256": "85428650fa857153283a0fe4480bb675e023311a6860d9b2e0584892c42da271"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/scripts/e62_offline.py",
+      "sha256": "efe97f2052fce781f843e9564d83677e2f46a128c10d5e4d626eb2dc57796845"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/scripts/e62_pilot.py",
+      "sha256": "56511e61ef898d899a20dbb4cae3b215ad81e89a85e824e42c6adc361e9c7dd1"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/scripts/test_e62_offline.py",
+      "sha256": "f091a29d90df51487af7e9139aa0b676b1bb9b1b0a9bc20bdcfe6510d1ed25d4"
+    },
+    {
+      "path": "docs/small-evals/e62-2026-12-02/source-manifest.json",
+      "sha256": "4c62958c8fa2ddb33306aa7acafe1e0a82b6c785c6844b1301ac3dd9d18b769f"
     }
   ],
   "updates": [
@@ -3189,5 +3245,24 @@
       "docs/small-evals/e61-2026-12-01/summary.json"
     ],
     "note": "E61 reasoning-budget stall test, stages A and B (stage B decision inconclusive_low_baseline). Reduced rows, analyzer, summary, amendments, reports and provenance with original-source hashes. Tasks, hidden tests, transcripts, proxy log and private implementation withheld."
+  },
+  "e62_release_2026_12_02": {
+    "selected_files": [
+      "docs/small-evals/e62-2026-12-02/README.md",
+      "docs/small-evals/e62-2026-12-02/gate-record-2026-12-01.md",
+      "docs/small-evals/e62-2026-12-02/ledger-invalid-1.jsonl",
+      "docs/small-evals/e62-2026-12-02/ledger.jsonl",
+      "docs/small-evals/e62-2026-12-02/pilot-outcome.md",
+      "docs/small-evals/e62-2026-12-02/plan.json",
+      "docs/small-evals/e62-2026-12-02/protocol-draft.md",
+      "docs/small-evals/e62-2026-12-02/provenance.json",
+      "docs/small-evals/e62-2026-12-02/rows-INVALID-prompt-cache-leak-shortA.jsonl",
+      "docs/small-evals/e62-2026-12-02/rows.jsonl",
+      "docs/small-evals/e62-2026-12-02/scripts/e62_offline.py",
+      "docs/small-evals/e62-2026-12-02/scripts/e62_pilot.py",
+      "docs/small-evals/e62-2026-12-02/scripts/test_e62_offline.py",
+      "docs/small-evals/e62-2026-12-02/source-manifest.json"
+    ],
+    "note": "Compatibility gate and development pilot only; no coding result. Original source hashes and disclosed transformations in package provenance.json. Confirmation material sealed; historical draft remains unfrozen."
   }
 }

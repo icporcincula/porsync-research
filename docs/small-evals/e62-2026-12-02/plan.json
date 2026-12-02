@@ -1,0 +1,48 @@
+{
+  "study": "E62",
+  "status": "draft_unfrozen_unrun",
+  "execution_authorized": false,
+  "hyperstrata_commit": "43d98a2fd24142f9fe02922136c121e653ed0754",
+  "model_sha256": null,
+  "llama_cpp_commit": null,
+  "harness_sha256": null,
+  "probe_manifest_sha256": null,
+  "tokenizer_parity_verified": false,
+  "common": {
+    "threads": 6,
+    "concurrency": 1,
+    "temperature": 0,
+    "seed": 6262,
+    "draft": false,
+    "expert_pruning": false,
+    "persistent_expert_profile": false,
+    "prefix_cache": false
+  },
+  "hyperstrata_controls": {
+    "--no-draft": true,
+    "--tail-skip": 0,
+    "--skip-weight": 0,
+    "--cache-bias": 0,
+    "--expert-swaps": 64,
+    "--prompt-cache": 0,
+    "--conversation-cache-mib": 0,
+    "--vram-reserve-mib": 1024,
+    "--prompt-batch": 1024
+  },
+  "arms": [
+    {"id": "A", "engine": "llama.cpp", "kv_k": "q8_0", "kv_v": "q8_0"},
+    {"id": "B", "engine": "HyperStrata", "kv": "q8_0"},
+    {"id": "C", "engine": "HyperStrata", "kv": "q4_0"}
+  ],
+  "development": {
+    "probe_count": 6,
+    "repeats": 2,
+    "request_cap_seconds": 300,
+    "output_cap_tokens": 512,
+    "cells": [
+      {"id": "short", "context_tokens": 8192, "target_input_tokens": 4096},
+      {"id": "medium", "context_tokens": 32768, "target_input_tokens": 24576},
+      {"id": "long", "context_tokens": 131072, "target_input_tokens": 114688}
+    ]
+  }
+}

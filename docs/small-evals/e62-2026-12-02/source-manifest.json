@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/theacidblack/HyperStrata",
+  "commit": "43d98a2fd24142f9fe02922136c121e653ed0754",
+  "review_date": "2026-12-01",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/README.md",
+      "sha256": "bcfb33409bf6b72700881a5794978a54ca450061e46946420c2cf346bc087b52",
+      "bytes": 3421
+    },
+    {
+      "path": "docs/LAUNCHERS.md",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/docs/LAUNCHERS.md",
+      "sha256": "485163b7be641a9e9ed379a0f98d94ecbbaf7af20e09a7677aa8f18b67fbab30",
+      "bytes": 4973
+    },
+    {
+      "path": "docs/BUILD.md",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/docs/BUILD.md",
+      "sha256": "b0ddedccf2e25dc8d465a7b59b1965c8bfb9fec6cbf87ac734410f30642d066f",
+      "bytes": 3707
+    },
+    {
+      "path": "src/poly/main.cpp",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/src/poly/main.cpp",
+      "sha256": "db99dd3e1a002cf1892a3b187d5c8c03f7ae5ea13528347496834eb54d7f573b",
+      "bytes": 93835
+    },
+    {
+      "path": "src/poly/qwen35.cpp",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/src/poly/qwen35.cpp",
+      "sha256": "426b7a21fadb1821c542251f9699911275c0b391bcf19e5dd8d9b2aca5f60fd3",
+      "bytes": 46843
+    },
+    {
+      "path": "src/poly/qwen35.hpp",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/src/poly/qwen35.hpp",
+      "sha256": "31d02b0998a64168f2b4cd5014204c76adbd232ba22405f45503c5b4a7d63c40",
+      "bytes": 7029
+    },
+    {
+      "path": "src/poly/runtime.hpp",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/src/poly/runtime.hpp",
+      "sha256": "4fb41c5b9b39c07f63f0f5697f4e2a0c9047f3438716626f69a37b8fc9401599",
+      "bytes": 10319
+    },
+    {
+      "path": "serve/server.py",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/serve/server.py",
+      "sha256": "3a5ff456a303915c0ba0500713e11e665d9f489473e8cb6b81636847b358d1fa",
+      "bytes": 488345
+    },
+    {
+      "path": "CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/theacidblack/HyperStrata/43d98a2fd24142f9fe02922136c121e653ed0754/CMakeLists.txt",
+      "sha256": "4f5060dfee27711bb47f8a8369ab13ae5cdb74bbdf86479034cf2aff3543b8fe",
+      "bytes": 161504
+    }
+  ]
+}

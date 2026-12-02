@@ -1,0 +1,9 @@
+{"event": "load", "cell": "short", "arm": "A", "ready": true, "load_seconds": 29.3, "avail_mib_after": 10980, "ts": "2026-12-01T19:05:47.037710"}
+{"event": "load", "cell": "short", "arm": "B", "ready": true, "load_seconds": 21.3, "avail_mib_after": 15136, "ts": "2026-12-01T19:06:57.261973"}
+{"event": "load", "cell": "short", "arm": "C", "ready": true, "load_seconds": 28.9, "avail_mib_after": 15226, "ts": "2026-12-01T19:07:58.184198"}
+{"event": "load", "cell": "medium", "arm": "B", "ready": true, "load_seconds": 28.8, "avail_mib_after": 15152, "ts": "2026-12-01T19:08:59.408715"}
+{"event": "load", "cell": "medium", "arm": "C", "ready": true, "load_seconds": 41.3, "avail_mib_after": 15720, "ts": "2026-12-01T19:11:34.361336"}
+{"event": "load", "cell": "medium", "arm": "A", "ready": true, "load_seconds": 19.2, "avail_mib_after": 10160, "ts": "2026-12-01T19:14:08.208530"}
+{"event": "load", "cell": "long", "arm": "C", "ready": true, "load_seconds": 24.9, "avail_mib_after": 15216, "ts": "2026-12-01T19:18:55.463389"}
+{"event": "load", "cell": "long", "arm": "A", "ready": true, "load_seconds": 19.2, "avail_mib_after": 9351, "ts": "2026-12-01T19:36:27.626395"}
+{"event": "load", "cell": "long", "arm": "B", "ready": true, "load_seconds": 37.0, "avail_mib_after": 15165, "ts": "2026-12-01T20:04:05.726102"}
