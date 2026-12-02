@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-02",
+  "selection": "Selected author-owned prose, aggregate pass/fail patterns and method description only; private history not redistributed.",
+  "sources": [
+    {
+      "source_path": "docs/small-evals/e64-heldout6-plan.md",
+      "source_sha256": "b02fb1e4de91da0035c71661c54b39ed3628a85e2fcc2a1ab8df1b326c021724",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6-plan.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-heldout6b-plan.md",
+      "source_sha256": "88e8e9083010cc6a1db2cc45100498a7e46f4e3032166e2659ade53cb16f8c10",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-plan.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-heldout6c-plan.md",
+      "source_sha256": "b95494fc429784fea04c05fab47a0efc7b9fd5d8837c01e6ed1a09a0b078806d",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-plan.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-heldout6-results-2026-12-02.md",
+      "source_sha256": "58adc4ba807987eef14e4f684a9632d4a6a971b53a6ed4600ac1ecbf6b0ed52c",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6-results-2026-12-02.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-heldout6b-results-2026-12-02.md",
+      "source_sha256": "8df868a34a0bd1b530aff03b552d6f7c24472cd26c05002f4a5e473e055f75b3",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-results-2026-12-02.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-heldout6c-results-2026-12-02.md",
+      "source_sha256": "5c6651673770d1985f8527d538dde6234e039e1b8468d0ae39f764db75231d72",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-results-2026-12-02.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-edit-audit-2026-12-02.md",
+      "source_sha256": "ba2200311a2f860bdc3ca591739744c5a3aa9e80d7590ed5d30c38db43192140",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-edit-audit-2026-12-02.md",
+      "transformations": [
+        "UTF-8 without BOM; LF line endings",
+        "Private raw-store paths removed; fixture-specific invented class name and literal README quote withheld; historical publication hold clarified"
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-dev-pilot-2026-12-01.md",
+      "source_sha256": "5f44e1a1c02561190460f8e3b9b0542bd7e45703bcf0052cb064b08133d9af6c",
+      "released_path": "docs/small-evals/e64-2026-12-02/e64-dev-pilot-2026-12-01.md",
+      "transformations": [
+        "Curated development-only synopsis, not a verbatim copy",
+        "All fixture-specific task names, conventions, planted notes, code/error examples, per-attempt details, private paths, commands and historical prospective to-do text omitted; retains development exclusions, tuning chronology, ceiling and no-separation limitations"
+      ]
+    },
+    {
+      "source_path": "scripts/e64_pilot.py",
+      "source_sha256": "f3ad7024dc102132df16d68cef0c609915a4b9c458c63b2940d2aed541de0e41",
+      "released_path": null,
+      "transformations": [
+        "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-memory-dreaming-draft.md",
+      "source_sha256": "829d775e683f699ae31e8959cc9e7324f4dd0a65d41267047763e8767af86c58",
+      "released_path": null,
+      "transformations": [
+        "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/e64-freeze-plan-draft.md",
+      "source_sha256": "b2b865495ab93e4ddf2cfa423246f6dbba18c493a0a15a3bdac8f45647656b09",
+      "released_path": null,
+      "transformations": [
+        "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
+      ]
+    },
+    {
+      "source_path": "docs/small-evals/december-tracker.md",
+      "source_sha256": "3a68a492f3eb8fe1acb275667760c9f71033401d6707308b76faec03d295a029",
+      "released_path": null,
+      "transformations": [
+        "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "follow_on_denominator_per_arm": 12,
+      "none": 1,
+      "online": 2,
+      "consolidated": 9,
+      "difference": 7,
+      "decision": "promising_underpowered"
+    },
+    {
+      "round": 2,
+      "follow_on_denominator_per_arm": 12,
+      "none": 0,
+      "online": 9,
+      "consolidated": 7,
+      "difference": -2,
+      "decision": "consolidation_hurts"
+    },
+    {
+      "round": 3,
+      "follow_on_denominator_per_arm": 12,
+      "none": 0,
+      "online": 11,
+      "consolidated": 10,
+      "difference": -1,
+      "decision": "no_detectable_benefit"
+    }
+  ],
+  "difference_sum": 4,
+  "denominator_per_arm": 36,
+  "interpretation": "Mixed local result; no replicated benefit. Sum is descriptive across design variants, not confirmation."
+}
