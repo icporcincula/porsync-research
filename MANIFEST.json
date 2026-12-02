@@ -2763,11 +2763,11 @@
     },
     {
       "path": "docs/small-evals/e63-2026-12-02/protocol-draft.md",
-      "sha256": "c86bba669734fbf0f37c6bf96dcaf29beb01e3b59836bf3056470194a1db4e18"
+      "sha256": "4e55765b4c4773d5a9f336da1c57f9645d94eae974ae70e4f05b66327b157b47"
     },
     {
       "path": "docs/small-evals/e63-2026-12-02/provenance.json",
-      "sha256": "cd5329b5eb7f5d6362a02f566a021e02f00e5a1fb29ea3cf926cb7146c30abde"
+      "sha256": "6f3d79a3e80381b424bbf0df0abf1c780112c0c75b857106cbf19184653b17c3"
     },
     {
       "path": "docs/small-evals/e63-2026-12-02/README.md",
@@ -2775,7 +2775,7 @@
     },
     {
       "path": "docs/small-evals/e63-2026-12-02/review-record.md",
-      "sha256": "f4f17fcb312bc1b9b29992a8b8852f57d2b0bcf4a7f8cd28e31e90973c6950c9"
+      "sha256": "0046356457001436ee473fcf3320c5e39b8e63458179f3712e9562381ae6613e"
     }
   ],
   "updates": [

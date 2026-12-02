@@ -46,7 +46,8 @@
   "transformations": [
     "Draft normalized to UTF-8/LF with historical unfrozen/closed banner; body retained.",
     "Only E63 tracker row reproduced; full tracker withheld.",
-    "README/review record/provenance newly authored; original review limitations and later corrections disclosed."
+    "README/review record/provenance newly authored; original review limitations and later corrections disclosed.",
+    "Publication cleanup removes embedded draft BOM, uses ASCII hash separators and redirects the reproduced tracker draft link to protocol-draft.md."
   ],
   "withheld": "No weights, model files, upstream source, private code, tasks or traces redistributed."
 }

@@ -8,7 +8,7 @@ Only the private draft and December tracker row preserve the original closure. A
 
 Recorded tracker row (historical local-publication status):
 
-| E63 Looped Qwen3.8 latent-depth coding eval | closed | Closed 2026-12-01 as `no_supported_16gb_path` after a read-only source review (CUDA path is vLLM at 48 GB+ only; low-bit results are Apple MLX only). Compatibility finding, not a score; no run, local only. Registered 2026-12-01; [draft](e63-looped-qwen38-latent-depth-draft.md). First establish supported 16 GB compatibility; proposed T=1/2/3 comparison controls LoopCD/MTP. Unfrozen, unrun, unscheduled; local public draft only. |
+| E63 Looped Qwen3.8 latent-depth coding eval | closed | Closed 2026-12-01 as `no_supported_16gb_path` after a read-only source review (CUDA path is vLLM at 48 GB+ only; low-bit results are Apple MLX only). Compatibility finding, not a score; no run, local only. Registered 2026-12-01; [draft](protocol-draft.md). First establish supported 16 GB compatibility; proposed T=1/2/3 comparison controls LoopCD/MTP. Unfrozen, unrun, unscheduled; local public draft only. |
 
 ## Identity and credit
 
@@ -29,10 +29,10 @@ Outcome remains `no_supported_16gb_path`: no supported route was identified for 
 
 ## Pinned text sources and fetched-byte SHA-256
 
-- [README.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/README.md) ? `8929da890917cfa9bb97e6c53be8732e55587bba88288b35e8f137ca2b3681f5`
-- [install_cuda.sh](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_cuda.sh) ? `b8fbb4de93c95627e1801cc39c171347fec7a2a366ba14db1e025b0eec64d99b`
-- [install_mac.sh](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_mac.sh) ? `1782d4607ba9a09be7f259862346e6e8620d5dbe3b317dcba57842858c9cac81`
-- [README.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/README.md) ? `8731f117f5724ceb21f657269e0c16d707b46043384583badcc3166c79795f7b`
-- [modeling_looped_qwen3_5.py](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/vllm_looped_qwen38/modeling_looped_qwen3_5.py) ? `ebd64f2ced2c218abd7433b164f1397ba3de7e3cb496941e60e218513fe28b6e`
-- [USER_GUIDE.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/docs/USER_GUIDE.md) ? `f9d5454f3d25b383007228cebdd66f1f497932d3bababc50a294b56419ff171e`
-- [README.md](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B/blob/121768407da1c98dc883dc5b2390cfaa06d234a3/README.md) ? `9e35cb13327263833898c8333fe0caae1e332aa643b6648a394cd884ea10ae10`
+- [README.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/README.md) - `8929da890917cfa9bb97e6c53be8732e55587bba88288b35e8f137ca2b3681f5`
+- [install_cuda.sh](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_cuda.sh) - `b8fbb4de93c95627e1801cc39c171347fec7a2a366ba14db1e025b0eec64d99b`
+- [install_mac.sh](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_mac.sh) - `1782d4607ba9a09be7f259862346e6e8620d5dbe3b317dcba57842858c9cac81`
+- [README.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/README.md) - `8731f117f5724ceb21f657269e0c16d707b46043384583badcc3166c79795f7b`
+- [modeling_looped_qwen3_5.py](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/vllm_looped_qwen38/modeling_looped_qwen3_5.py) - `ebd64f2ced2c218abd7433b164f1397ba3de7e3cb496941e60e218513fe28b6e`
+- [USER_GUIDE.md](https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/docs/USER_GUIDE.md) - `f9d5454f3d25b383007228cebdd66f1f497932d3bababc50a294b56419ff171e`
+- [README.md](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B/blob/121768407da1c98dc883dc5b2390cfaa06d234a3/README.md) - `9e35cb13327263833898c8333fe0caae1e332aa643b6648a394cd884ea10ae10`

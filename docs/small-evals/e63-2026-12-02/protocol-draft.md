@@ -1,6 +1,6 @@
 > Historical unfrozen draft, closed 2026-12-01 as `no_supported_16gb_path`; published 2026-12-02. No run or scores. Future-work/no-publication wording below is historical and superseded only for this selected closeout. See review-record.md for source re-verification and corrections; no historical claim is silently upgraded to a measurement.
 
-﻿# E63 - Looped Qwen3.8-27B: does latent depth improve useful coding throughput?
+# E63 - Looped Qwen3.8-27B: does latent depth improve useful coding throughput?
 
 Created 2026-12-01. Status: **closed 2026-12-01 - `no_supported_16gb_path` (Stage A source review; unrun, no results)**. Next available study number after E62. User requested registration as the next eval idea; this is not a scheduled job or authorization to install, download weights, access the GPU, train, collect trials or publish. E62 preparation and E61 remain separate.
 
