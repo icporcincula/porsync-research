@@ -1,0 +1,52 @@
+{
+  "published": "2026-12-02",
+  "status": "no_supported_16gb_path",
+  "runs": 0,
+  "scores": null,
+  "original_sources": [
+    {
+      "path": "docs/small-evals/e63-looped-qwen38-latent-depth-draft.md",
+      "sha256": "b1ebf0f3a6e49b7562e274f1c5feb9df69fd7461b9c961617d60589caa11bdb9"
+    },
+    {
+      "path": "docs/small-evals/december-tracker.md",
+      "sha256": "8dc19b6b30419708f25c7c16b12054ce12a072d135bfbedd24506e06aae2a520"
+    }
+  ],
+  "upstream_text_sources": [
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/README.md",
+      "sha256": "8929da890917cfa9bb97e6c53be8732e55587bba88288b35e8f137ca2b3681f5"
+    },
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_cuda.sh",
+      "sha256": "b8fbb4de93c95627e1801cc39c171347fec7a2a366ba14db1e025b0eec64d99b"
+    },
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/install_mac.sh",
+      "sha256": "1782d4607ba9a09be7f259862346e6e8620d5dbe3b317dcba57842858c9cac81"
+    },
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/README.md",
+      "sha256": "8731f117f5724ceb21f657269e0c16d707b46043384583badcc3166c79795f7b"
+    },
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/vllm_looped_qwen38/vllm_looped_qwen38/modeling_looped_qwen3_5.py",
+      "sha256": "ebd64f2ced2c218abd7433b164f1397ba3de7e3cb496941e60e218513fe28b6e"
+    },
+    {
+      "url": "https://github.com/jasontitus/loopedqwen/blob/7c8cecca78e74cb7c4532446d1d1fbbae367efd9/docs/USER_GUIDE.md",
+      "sha256": "f9d5454f3d25b383007228cebdd66f1f497932d3bababc50a294b56419ff171e"
+    },
+    {
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B/blob/121768407da1c98dc883dc5b2390cfaa06d234a3/README.md",
+      "sha256": "9e35cb13327263833898c8333fe0caae1e332aa643b6648a394cd884ea10ae10"
+    }
+  ],
+  "transformations": [
+    "Draft normalized to UTF-8/LF with historical unfrozen/closed banner; body retained.",
+    "Only E63 tracker row reproduced; full tracker withheld.",
+    "README/review record/provenance newly authored; original review limitations and later corrections disclosed."
+  ],
+  "withheld": "No weights, model files, upstream source, private code, tasks or traces redistributed."
+}

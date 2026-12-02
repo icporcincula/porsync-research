@@ -1,5 +1,13 @@
 # Porsync Research
 
+## E64 offline memory consolidation — December 2, 2026
+
+[Selected package](docs/small-evals/e64-2026-12-02/README.md): mixed local result, no replicated benefit. Consolidated versus online follow-on passes: 9 vs 2, 7 vs 9, 10 vs 11 of 12; differences +7, -2, -1. Round 3 revised the support gate after an edit audit, so it is a revised-design replication. One model, one author, one attempt per cell, ceiling and regex harm-proxy limits; no router/default/product change. Fixtures and runner are withheld, so results cannot be re-run from the public repo. Released tables permit arithmetic checking only; source hashes/redactions are disclosed. Development is explicitly unscored. No new model/GPU/API use; E39 follow-ups unchanged.
+
+## E63 compatibility closeout - 2026-12-02
+
+[E63 package](docs/small-evals/e63-2026-12-02/README.md): closed before any run on 2026-12-01 as `no_supported_16gb_path`; no scores. Documented CUDA setup uses vLLM with 48 GB+ guidance; low-bit results use Apple MLX. Original closure evidence survives only in the draft and tracker row; a new pinned-text recheck records sources, hashes, corrections and limits. Historical draft remains unfrozen/closed. No model, weights or upstream source redistributed; nothing about whether looping helps coding. Upstream may have changed since review. E39 follow-ups remain unresolved.
+
 ## E62 compatibility gate and development pilot - 2026-12-02
 
 [E62 package](docs/small-evals/e62-2026-12-02/README.md): compatibility gate and development pilot only, no coding result. All three arms returned a reply and tool call; all 108 synthetic retrieval attempts passed. Timing is descriptive, with blocked-order and cache-state limits. The 144-attempt coding confirmation has not run; no coding throughput ratio or accuracy difference is reported. 24 fresh tasks were authored and self-checked, but all confirmation material remains sealed. Selected gate/protocol, plan, upstream hash manifest, rows/ledger (including the excluded cache-leak block), offline tools/tests and path-generalized pilot method are published with source hashes and transformations. Raw logs, private runtime configs and weights withheld. One machine/model/author; A KV requested but unconfirmed; no 8 GB extrapolation, promotion or E39 follow-up closure.
