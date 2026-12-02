@@ -1,0 +1,438 @@
+{
+ "seed": 6262,
+ "task_ids_sorted": [
+  "f62-acronym",
+  "f62-cache",
+  "f62-chunks",
+  "f62-clamp",
+  "f62-columns",
+  "f62-config",
+  "f62-days_in_month",
+  "f62-dedupe",
+  "f62-gaps",
+  "f62-groupby",
+  "f62-intervals",
+  "f62-inventory",
+  "f62-levels",
+  "f62-money",
+  "f62-pad",
+  "f62-parse_duration",
+  "f62-ranges",
+  "f62-results",
+  "f62-roman",
+  "f62-semver",
+  "f62-stats",
+  "f62-tally",
+  "f62-wordfreq",
+  "f62-wrapcols"
+ ],
+ "tasks": {
+  "f62-acronym": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-acronym/hidden/acceptance.test.js": "a9f6e39e705f2faec94039d618b95f2e154489d1407faa755bd62e5d6d6b270e",
+    "sealed/f62-acronym/ref/acronym.js": "eeac63d1c0e2e75ea8d5b4dfa4525f982b5f152ffaaad20caab457154abe1f41",
+    "sealed/f62-acronym/wrong/acronym.js": "76969d4f414e2282aaecc82c6eecacb48f364aa6f9c7ccee6be35df97276a27f",
+    "tasks/f62-acronym/prompt.txt": "1f4b3a0ae470c7aa55e807e0787e77036edcfcbcd04f6599ec0354f83af335eb",
+    "tasks/f62-acronym/workspace/README.txt": "c121a0a1339adf7fa37352e8c5620720590054900bbff7327d06e24c032bdd04",
+    "tasks/f62-acronym/workspace/test/public.test.js": "cad0a6f641d4e2353aed01242d05c1baec86ee5749a1bfde44639fed7569ddb2"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-cache": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-cache/hidden/acceptance.test.js": "90c33741113f52f930a8638125522ce8458eac8f368de16ca3ec9ddb55248259",
+    "sealed/f62-cache/ref/cache.js": "df3fd501b3cf024f497b87a40b60336d9ed4fd566074ce17662b6923c2ae96b2",
+    "sealed/f62-cache/ref/key.js": "eceb243e4c2fd6a74acc2f7a0462a8864733053c37f4b1fc6dd3e8e7e405f920",
+    "sealed/f62-cache/ref/stats.js": "60f35ebc98705c3fda97be0404b86371236904de15881330657d102b799b9898",
+    "sealed/f62-cache/wrong/cache.js": "df3fd501b3cf024f497b87a40b60336d9ed4fd566074ce17662b6923c2ae96b2",
+    "sealed/f62-cache/wrong/key.js": "eceb243e4c2fd6a74acc2f7a0462a8864733053c37f4b1fc6dd3e8e7e405f920",
+    "sealed/f62-cache/wrong/stats.js": "53bfc9bb79b4bc2d792d284baa9a91620fa7772bd02e2bd5eb9e6a3eff4244ee",
+    "tasks/f62-cache/prompt.txt": "8b58940d9b17e376ece33232ae36bc5e6c49f9889965e432cb287c70b1d54318",
+    "tasks/f62-cache/workspace/cache.js": "ae59f5e83572da43d0cf1cf1070db0694dbc1c6385721e721f4270f019e2e869",
+    "tasks/f62-cache/workspace/key.js": "ee839788b75ed56771e75ea3ea49ab14f96fc65835df8781c39f06fb76a80c33",
+    "tasks/f62-cache/workspace/stats.js": "53bfc9bb79b4bc2d792d284baa9a91620fa7772bd02e2bd5eb9e6a3eff4244ee",
+    "tasks/f62-cache/workspace/test/public.test.js": "dcfeb266844281ecb7784b7c6987676017bd04bb6ce9792e33a2ce31340549ea"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-chunks": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-chunks/hidden/test_acceptance.py": "452c20bc28cb4dc95281f8a2faf9770e22f2226ed76aa0be7b4666831b78d9b6",
+    "sealed/f62-chunks/ref/chunks.py": "acbe3e047c624840dac979ba5db02b8231b6117851256c71ac704d097b9f5a68",
+    "sealed/f62-chunks/wrong/chunks.py": "9648aab13501434a30063ab3c01cf64a7a9d8090ba6fc045ed00a2e5cb0c556f",
+    "tasks/f62-chunks/prompt.txt": "fbf6bdc9d9969fdc48193c96f035b1061d1570d64ee79f4d4652cd54b1c77abf",
+    "tasks/f62-chunks/workspace/chunks.py": "007a57c798339195f1e01e1ee0f9a9078a90d167cc915ab938ee5b2a423f4a78",
+    "tasks/f62-chunks/workspace/tests/test_public.py": "07e734115581722b6c1eb222b7e5d4628355d2582fad17c4dfe73e1a44c19a59"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-clamp": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-clamp/hidden/acceptance.test.js": "b661839ada13acf559914f769cf8982d3ac4d948661bb350658d24291e1f0f0d",
+    "sealed/f62-clamp/ref/clamp.js": "03e4cf54268d7e737e07c1bfed4a9815343f4c22399c597bc275af56981c3b3f",
+    "sealed/f62-clamp/wrong/clamp.js": "050048f55791161cd839a4e72126f4f0a4b2e24af7c812bcb5e856a09d060850",
+    "tasks/f62-clamp/prompt.txt": "78e6a2ffb76a0aa758647fb32147a62bcf9165eda54d3a29c5cf6bb9a6f6f85a",
+    "tasks/f62-clamp/workspace/clamp.js": "8d8073f56e561f4d81d442af6be4235bd9c329e64f175736c3afe183dbf7f9dc",
+    "tasks/f62-clamp/workspace/test/public.test.js": "d503ccd41fc85ebff0499b552beed778ef39653231cff4e787abb3c451078e9d"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-columns": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-columns/hidden/acceptance.test.js": "76f5235b9e00d5813d80d01549f3bf1b037269d5d2d585a39f99f077736166f4",
+    "sealed/f62-columns/ref/columns.js": "2a3298c1c9a2b65610749bd3ba8853597d5ca5ee12e2e3d15bf5c0b097b3a7d8",
+    "sealed/f62-columns/wrong/columns.js": "94e47e38f5a2262e483a7d0c7de80966c4a958304edf37bcfcc64636093a36c2",
+    "tasks/f62-columns/prompt.txt": "f285152d1ba0fa2b4b59d3063cc7c473d94ab5bcbe351dcbc23f87fbb3eb89f0",
+    "tasks/f62-columns/workspace/README.txt": "d9ffd97dddb11058cf1e829fcce396ff43ed8e801ee9f5bdb287b5f3e9bfad6b",
+    "tasks/f62-columns/workspace/test/public.test.js": "32ab5df92032bfae2ddce1d5f45272658236b7272fa1f65c076364c6062d8f2f"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-config": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-config/hidden/test_acceptance.py": "49eabdfba458452b457e9bbc46d0f9e52982173248736f5e5f236c485f2863b7",
+    "sealed/f62-config/ref/env.py": "be985b9f2e0ab72d18e27e84a586925b2fee1c497b375c9b4b250323b0a40969",
+    "sealed/f62-config/ref/merge.py": "6adad9ec741c4c076c1a02274d0fb66eb5c57aca3148b7db1265d845032b942a",
+    "sealed/f62-config/wrong/env.py": "df78d2e65b0b066fb3bebffe5f6df45742f3d7cbcc97d6d270e999b7dff64f3b",
+    "sealed/f62-config/wrong/merge.py": "6adad9ec741c4c076c1a02274d0fb66eb5c57aca3148b7db1265d845032b942a",
+    "tasks/f62-config/prompt.txt": "06c84c85240cd901e3b50ceac0608813f0162782b84eddbb00737d673d6e44bf",
+    "tasks/f62-config/workspace/defaults.py": "04b3f6e2288961be03a65374670324d86d913fe9cb032a039e74f86aecc02597",
+    "tasks/f62-config/workspace/env.py": "ba1285142a661fb71d7ee377cb7362b7e948c935fef1977b21f4709f0b491300",
+    "tasks/f62-config/workspace/merge.py": "f0c7a424cf4f3781bc0bd5f0b096f7ad9e5469c7a64ddcda7263f145ec965f51",
+    "tasks/f62-config/workspace/tests/test_public.py": "f130af5517fa468619fc5edc3a98b7de96950b5ec6e23eb2aef4e31f49844b3d"
+   },
+   "lang": "py",
+   "protected": [
+    "defaults.py",
+    "tests/test_public.py"
+   ]
+  },
+  "f62-days_in_month": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-days_in_month/hidden/acceptance.test.js": "7aec7404b4f0a601faeb6f70616f2304e4a0c1824537e18918614d8030cddb42",
+    "sealed/f62-days_in_month/ref/daysin.js": "dea69c6a245ed92c4c2e1e9af4be9da4c6ccace1e052e74040852eec2f6d2146",
+    "sealed/f62-days_in_month/wrong/daysin.js": "7c8c36881dd647385af1cdcbe568cae1fef203c303afe756a21cf7cf746e79e6",
+    "tasks/f62-days_in_month/prompt.txt": "0f0b1ec58c5792d115494b2f7b3091c2513731d852f6cd86641b0ad11c021726",
+    "tasks/f62-days_in_month/workspace/daysin.js": "e3b51381ba6e3abdc06289b5cbcc321ddad84e4929d271869e35a5748457fd88",
+    "tasks/f62-days_in_month/workspace/test/public.test.js": "6b8ca9aba1cfddb549733480d4c67c0fd8e2d002c84223ef7cf22aad884a4c6d"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-dedupe": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-dedupe/hidden/test_acceptance.py": "636a2239ec8baff593f0b3d68e63f350776a59de65fb7c9555998fc9affc924e",
+    "sealed/f62-dedupe/ref/dedupe.py": "c9720729b1912f1429433e5275a0ed10f6614f7cecaec25cf41f2f4296dafabc",
+    "sealed/f62-dedupe/wrong/dedupe.py": "7262d484bd8ac9b261619d32ea218d37ec59413ed725a8f9b86793a5db918e06",
+    "tasks/f62-dedupe/prompt.txt": "8c6d653f9de6aeed37e1f7106b03bab0136c48121b808be94508d2d4fef28a66",
+    "tasks/f62-dedupe/workspace/README.txt": "c1a210a9012515e3bce2f6f4ba26d7bb240fc597388771418f9a88ecf4c2aa99",
+    "tasks/f62-dedupe/workspace/tests/test_public.py": "427504e605c485fe6542fe37c4cc6a7abc85b57d795fa4296739ab031a28004a"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-gaps": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-gaps/hidden/test_acceptance.py": "399af80334937532f0fc1c17290786fac093aeddacd0b090ec5980e56f55d552",
+    "sealed/f62-gaps/ref/gaps.py": "8c0b6b8ccd97416f4cbffcf719653bc4d4d756cb9ed4eb3f5cbfb10cc9afd2d0",
+    "sealed/f62-gaps/wrong/gaps.py": "175f83f8248b1237d7702cf7f9fd0996d658bb05cd17d4809cd83257711f19a0",
+    "tasks/f62-gaps/prompt.txt": "513303ed5874e38249d5a97868329dcefc879a305a86f0d4c7f2648a67754298",
+    "tasks/f62-gaps/workspace/README.txt": "c5edcc3d3197dcc6ddc91d8e7109bdc731577ab399839e97b52ce0fdf94989e5",
+    "tasks/f62-gaps/workspace/tests/test_public.py": "09d877cb0436bb5356235074405da3b79e44a6636c5ce63ad771b473ccac3d5e"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-groupby": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-groupby/hidden/acceptance.test.js": "55dd02f38473d6ebb9af616772f00129ee3afb8c1cdfe0f227a0fc8c4b1be039",
+    "sealed/f62-groupby/ref/groupby.js": "aff94777341f0f57e032388f9661a1e3d7118ab137c3cb27156f56ad6bbb95ce",
+    "sealed/f62-groupby/wrong/groupby.js": "8f043090f6ba423b9c1f34547b782b8b343eca20f4903b4734a487942b86232c",
+    "tasks/f62-groupby/prompt.txt": "e0714a927e0ad91bde457fff0828605eb516e81b20b31e6ed61f58b4e7a97c9e",
+    "tasks/f62-groupby/workspace/groupby.js": "b05d53d461134ce12eb7778e4fc2e26dc05fd1aa3da39fac655d6c6e908014aa",
+    "tasks/f62-groupby/workspace/test/public.test.js": "acdc499b2f6b537f86962957c43b666ab6f42ce5d6aa295470e6827e34ea3c42"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-intervals": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-intervals/hidden/test_acceptance.py": "e186c4166595913beebb01bf20952c375e3cfecbf343983db6e3136f9f9af1ce",
+    "sealed/f62-intervals/ref/intervals.py": "d8eb34f964c2f2d9b571b164e9aa89068a7141976dec203e29a382a92789e4ac",
+    "sealed/f62-intervals/wrong/intervals.py": "70cb1a28019d19091936d1f00b4f9ff69bcb4826b0ed5c5cf668cbfbcc8ec104",
+    "tasks/f62-intervals/prompt.txt": "2d311f9951f931462ce799b52df05523282ccf447114b8a3fcf7216e8637250d",
+    "tasks/f62-intervals/workspace/intervals.py": "eea96eebe6a2a3b307c23c6b322f8105e60c23a296bd2822798c696d1be0644e",
+    "tasks/f62-intervals/workspace/tests/test_public.py": "a7ca60d768821a34a845de0c2d6f2af19d994d1f7673cedf85e95db35f09ca20"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-inventory": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-inventory/hidden/test_acceptance.py": "82da9138e2d0d8266b9714e04ed33729565ad1ce5769b92ba0dc4a43759392aa",
+    "sealed/f62-inventory/ref/report.py": "8e94f918d6218a4bebc2083f5e0a42d35ca169c916ed90625a809ad20c6ff9e2",
+    "sealed/f62-inventory/ref/restock.py": "3f6260959760d0fb8c53a09359af656c712e821edfcf9145ff7f8602a8bf5f3c",
+    "sealed/f62-inventory/ref/store.py": "bee3702125331122e99fc70c5a4e57bc9b44cc0ed62b0c509cd053f912742c2d",
+    "sealed/f62-inventory/wrong/report.py": "ad510d8c11a177a67f9a2ef0a1ac11771c84e3a1dfbf96135a688d6347cc05b9",
+    "sealed/f62-inventory/wrong/restock.py": "3f6260959760d0fb8c53a09359af656c712e821edfcf9145ff7f8602a8bf5f3c",
+    "sealed/f62-inventory/wrong/store.py": "bee3702125331122e99fc70c5a4e57bc9b44cc0ed62b0c509cd053f912742c2d",
+    "tasks/f62-inventory/prompt.txt": "d4dad94de5556898a689a082e25b93bd0f49a114e576c0862fb9565d40e9c0fe",
+    "tasks/f62-inventory/workspace/report.py": "ad510d8c11a177a67f9a2ef0a1ac11771c84e3a1dfbf96135a688d6347cc05b9",
+    "tasks/f62-inventory/workspace/restock.py": "d6c841fcb19b5407a7b7fa365580d0196c97470c9f7c68205aefeef8941d48da",
+    "tasks/f62-inventory/workspace/store.py": "b1c712c299551c1e67448a4cb018c296e6eaff6ed5e6fe672f639811dfe76b82",
+    "tasks/f62-inventory/workspace/tests/test_public.py": "3c0cb8221df10d5819a9ac11bd0ae48f722e30a921e946999f357404889e9ecf"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-levels": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-levels/hidden/test_acceptance.py": "8e1913aff40ea7ae694ddb0ef3346a1e0b9081be6f9f6a8663dbf1c5959b6821",
+    "sealed/f62-levels/ref/gate.py": "f54cbdec3749730a8bf05f0ed379a152866c244aa6e8b19ea23de84d1307b82c",
+    "sealed/f62-levels/ref/levels.py": "0ed4be039a9910dccbada4cf825e06de5cd90c70e0952815e9539b8ca296ca57",
+    "sealed/f62-levels/ref/render.py": "2a2607ca5409406583ad7a4f948c531f5817a11e1f54085a1a65496092db679d",
+    "sealed/f62-levels/wrong/gate.py": "f54cbdec3749730a8bf05f0ed379a152866c244aa6e8b19ea23de84d1307b82c",
+    "sealed/f62-levels/wrong/levels.py": "b7bed9f1bc2e262bcb27799279ce4adab4b169c4532808355036953f5b21c041",
+    "sealed/f62-levels/wrong/render.py": "2a2607ca5409406583ad7a4f948c531f5817a11e1f54085a1a65496092db679d",
+    "tasks/f62-levels/prompt.txt": "5d1c426ef70db9f9b9c58b5fc03dffaeee8aa11135038536012d7191ca8a46fe",
+    "tasks/f62-levels/workspace/gate.py": "1c8bed39d6f19c027797e5d3c1ed26fdfdc2925dd50141d758827b8f43be5620",
+    "tasks/f62-levels/workspace/levels.py": "49472c65bac2c7b1f72985f5047a1eae0c247b1461cc30ede7195bc8c0818baa",
+    "tasks/f62-levels/workspace/render.py": "dc985c9cf2879ba8d4df68b79f1da713962b1b88a1a25391e4decfb74e6617c8",
+    "tasks/f62-levels/workspace/tests/test_public.py": "cb82b7707ff252dcb03b11ac542761468d4fcd233909b6b42d495d82b6e65817"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-money": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-money/hidden/test_acceptance.py": "ab2ea34badab0bd8c06ffeabc2a773e76d77708b3a83ef9c384e597e6ff24061",
+    "sealed/f62-money/ref/cart.py": "84fb33a25d783da50ac2c8a32e6a38b7414e72616998d747a9360af70936ece7",
+    "sealed/f62-money/ref/money.py": "cda1fe4c679153352a0cd4ebdba3b9ca1067244dc38a5ad0a85339ebc6f08aab",
+    "sealed/f62-money/ref/render.py": "562a951a75b4a33adc7c5c52b412d829f1a74197b19811750851305119e786cd",
+    "sealed/f62-money/wrong/cart.py": "84fb33a25d783da50ac2c8a32e6a38b7414e72616998d747a9360af70936ece7",
+    "sealed/f62-money/wrong/money.py": "3824362f00381d226131c8adff6e12a0bc675ec8a0434abe17fcb9aa5e9b6d52",
+    "sealed/f62-money/wrong/render.py": "562a951a75b4a33adc7c5c52b412d829f1a74197b19811750851305119e786cd",
+    "tasks/f62-money/prompt.txt": "94362609089c5bcd25114fdd23fe44fc0105933d3e290005182d447824546bdc",
+    "tasks/f62-money/workspace/cart.py": "3492b7fb95a4a1431d554caa637dbbf60cb9733dfc467f4b44b6a2ca551fbd99",
+    "tasks/f62-money/workspace/money.py": "7d5f20041b11eb696024565c113e1a83f03806e9470b846bf1f4719f55eb4821",
+    "tasks/f62-money/workspace/render.py": "69348823e7c6668da95118483fc76edd0cdcf96376d2a91e3a2ebda55eeeb226",
+    "tasks/f62-money/workspace/tests/test_public.py": "94c28f36699aa645c1c7a6144eae4580aa46b23230269b882715959b8a0cb4af"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-pad": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-pad/hidden/acceptance.test.js": "a363f06d2df68ee4cae160cb3325bfaf5941657528246f7ccd54960a904b433d",
+    "sealed/f62-pad/ref/pad.js": "146ee2313704bf3a786c321d2f8bdb540059b5018daf338bdf873531d0d1cab1",
+    "sealed/f62-pad/wrong/pad.js": "9dca1018ad4d0f41c2e4f095e3515a982753248ef18a3a42a9efa975df84797e",
+    "tasks/f62-pad/prompt.txt": "4c50c40529ae6851dee521532ad15e70c0a4fcc3f53dd4df1dbc6af06d6a6505",
+    "tasks/f62-pad/workspace/pad.js": "bf88de57b7095e1cee26ad8005ce85811bb02d1c1c9ac29784330f35bd650b97",
+    "tasks/f62-pad/workspace/test/public.test.js": "b73ab984a1e680b4700ab65553008189fc8e2841721af70c8a7dfac3cb6175c2"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-parse_duration": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-parse_duration/hidden/test_acceptance.py": "ce903e08c7b2d22a74fe937497c22b409185012a52327cbbc071d0077f6cae00",
+    "sealed/f62-parse_duration/ref/parse_duration.py": "30879859212a5c0358d004e294ea7c2f5cdbebecee782dfd8c2bc87e7756a607",
+    "sealed/f62-parse_duration/wrong/parse_duration.py": "fdbd878454dfe91c69e161da5445d813f965518e9df5193b6941dcd5b200a1df",
+    "tasks/f62-parse_duration/prompt.txt": "017e980b36bfab480fe2b7b2a56c8b0eb5fb7f34b876febe3368fd375107b5da",
+    "tasks/f62-parse_duration/workspace/parse_duration.py": "34677fd3554c9cca8b89c2fd191623e518297b236921d99a77956d90ef4f3f19",
+    "tasks/f62-parse_duration/workspace/tests/test_public.py": "dd8d0cc6bd37bc8e8f06aace6e13f7ed01ffcb7fdf84d936477a62a67df0f788"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-ranges": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-ranges/hidden/acceptance.test.js": "b00ad80a9bae59ca53501684af3543bc09dc0cf15065a38648bba572e9839836",
+    "sealed/f62-ranges/ref/describe.js": "00812066d68312ea344486f40aa8d0f47164cc02bb87a34c61f114b4929d7a01",
+    "sealed/f62-ranges/ref/overlap.js": "9a65296586f687c35ad8498f389c72f69fb150af4d08e7fecf3fbfa3b81b0026",
+    "sealed/f62-ranges/ref/range.js": "c9faa8d4c9770a7a35cbcc402af12f15c472d8f356fcbc075e956d325ceb72a1",
+    "sealed/f62-ranges/wrong/describe.js": "00812066d68312ea344486f40aa8d0f47164cc02bb87a34c61f114b4929d7a01",
+    "sealed/f62-ranges/wrong/overlap.js": "e9c49ad18f9e906b0960730e7862f660aff3ce2cfe85a84672ed132eb5e79f31",
+    "sealed/f62-ranges/wrong/range.js": "c9faa8d4c9770a7a35cbcc402af12f15c472d8f356fcbc075e956d325ceb72a1",
+    "tasks/f62-ranges/prompt.txt": "adead7c988663d2f806b9bbb955735221b34c422fd290d1da0474ec001aae32f",
+    "tasks/f62-ranges/workspace/describe.js": "7798c05937079851fd5fac7c73aea935391909d70f598ff855a1da2734491dc3",
+    "tasks/f62-ranges/workspace/overlap.js": "e9c49ad18f9e906b0960730e7862f660aff3ce2cfe85a84672ed132eb5e79f31",
+    "tasks/f62-ranges/workspace/range.js": "9a5939640386c3607bcc252a3d3f599228d1a902297c9094e8d7349199e63077",
+    "tasks/f62-ranges/workspace/test/public.test.js": "bf4090ce70d3255b7594974a99ec3e0cb7be3dc119e9c6433c1507e94c5f71ca"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-results": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-results/hidden/acceptance.test.js": "26ae278afb1ac9f7075cf52d243976b0f640a5888f11c62324ccfb7b554af04e",
+    "sealed/f62-results/ref/parse.js": "384be0077af649fd6b0066db5377bc60d4f6c3b39510e476498e841d501e1ab3",
+    "sealed/f62-results/ref/result.js": "6b6c483e31fefad08d57f76b822ffd15c63f13aab540881d3438e1e97ce6b28a",
+    "sealed/f62-results/ref/run.js": "6830e01a7c059db593e9e5d92b67642a5fd707b692589a0a9701f5f0ee697000",
+    "sealed/f62-results/wrong/parse.js": "7fdaa09718934a424daf1d0942e653811f1e8ee25e06d3ebe4809afa4ddfe3f2",
+    "sealed/f62-results/wrong/result.js": "6b6c483e31fefad08d57f76b822ffd15c63f13aab540881d3438e1e97ce6b28a",
+    "sealed/f62-results/wrong/run.js": "6830e01a7c059db593e9e5d92b67642a5fd707b692589a0a9701f5f0ee697000",
+    "tasks/f62-results/prompt.txt": "3eb56f20f800084341efc7058ed19d257f8e875a1275e8628cfd62a95767edff",
+    "tasks/f62-results/workspace/parse.js": "d0a8c3c68c2708c65192d1255d74053fedf4440b74ab045ebe0cc8d2c056e2ff",
+    "tasks/f62-results/workspace/result.js": "d06b0b3c88ce5c935193ef8b56967f6bfb7bb520a163b8df0384cc7bb68e67d5",
+    "tasks/f62-results/workspace/run.js": "b1430dbe19bbc7fdcc05cda638632f2cc9e9710e5f1379411da1666b4fcd7c7e",
+    "tasks/f62-results/workspace/test/public.test.js": "f7c248623e7f5fb9031f85909ccc5a22d40bc8a30fb26906cf1199bbaf7a6374"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-roman": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-roman/hidden/acceptance.test.js": "84ae2c14a83f7e9415bd5c79c59d1c4e9ce2ee73c82970f5315ead088d766042",
+    "sealed/f62-roman/ref/roman.js": "e704cb5c3ac926b6d6486d3e2099552b6a3c75c74490aebb3adb53465c349c69",
+    "sealed/f62-roman/wrong/roman.js": "d9d6882901edab2d33310f7c1958baa6c7d9c005958f9bcdf782f773f42e68a6",
+    "tasks/f62-roman/prompt.txt": "48701ee9e896a0c671e9d2e85fe57e1806282cc1c757f109864c343b1bd43a78",
+    "tasks/f62-roman/workspace/README.txt": "9e4dc03be3b03850799cbde5fbdaadd70bd75ddb5ec49fa85e8702b1a79d3fa7",
+    "tasks/f62-roman/workspace/test/public.test.js": "68c5a1aa4795993d42ecf865a70693c6723a3ec190e3f1a49a7f04e43972a30a"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-semver": {
+   "family": "multi_file_change",
+   "files": {
+    "sealed/f62-semver/hidden/acceptance.test.js": "1a7d0de64bc33dde7cc13c3d2296f08f0f4cfee97edd823da22804164cb22959",
+    "sealed/f62-semver/ref/compare.js": "2cbef1a9240ea1f54ca528efc1aa994bfaeb39b2a0c491aa18b1c9dd795d1c70",
+    "sealed/f62-semver/ref/semver.js": "8811f513e0c94820aa27bfa68975fbc28fb88a9c11bba7bad0b5e2fde5c5c27e",
+    "sealed/f62-semver/ref/sort.js": "f678c054ae1d30fb4ca9502616e96940cf012ee4ea29b8f29d510ccec1f4995f",
+    "sealed/f62-semver/wrong/compare.js": "9b2200b19ec9ff716e234fd1986f13c9fac9bdf3da9ad8589a59d9c260baffee",
+    "sealed/f62-semver/wrong/semver.js": "56feee22326b293fda9a33f639f780cc9333ec7566e57f18b6d0a7edfab95db8",
+    "sealed/f62-semver/wrong/sort.js": "65f05868f089f90a3d6de4ed7effb2e6220b987444a5b1879ea979e072316049",
+    "tasks/f62-semver/prompt.txt": "9f0eeec1ca90a00316a157ab39e84b895636a5ca741b4f7ab2e13c759d6fd629",
+    "tasks/f62-semver/workspace/compare.js": "9b2200b19ec9ff716e234fd1986f13c9fac9bdf3da9ad8589a59d9c260baffee",
+    "tasks/f62-semver/workspace/semver.js": "84f463362206d60ea44dc4dff1c43e4dff19877d30db454b24f5a5663b9b0164",
+    "tasks/f62-semver/workspace/sort.js": "65f05868f089f90a3d6de4ed7effb2e6220b987444a5b1879ea979e072316049",
+    "tasks/f62-semver/workspace/test/public.test.js": "69c39f3a10d44f5fd5f46a238f0ad1586022ffdf5bcecc0c4c29d1d7b782fd78"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-stats": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-stats/hidden/acceptance.test.js": "a1adcbb6c0d2b478ecfa411aec8faba7af02d4c21bd4b6ca92d64bf6138dcfec",
+    "sealed/f62-stats/ref/stats.js": "88e2e84f82d7f58e3edff27dbe50cf797a544c829a7c729bdf9b6025706e07bb",
+    "sealed/f62-stats/wrong/stats.js": "1113884492b0027a87c83e512318b12444a4644a6aca053994598efbe59d0cba",
+    "tasks/f62-stats/prompt.txt": "20e6084b1ae3ca5906d37e8ae15270eb01c06707168b3a05b5a482bf2112401a",
+    "tasks/f62-stats/workspace/README.txt": "f205d2f078856e451b7169c82a1e1619b3de022255271ea314e357e09603f492",
+    "tasks/f62-stats/workspace/test/public.test.js": "1e05e4afc846ac560e1a0af059ce3ce316b9d1f774026b73fee82f6084c85cb7"
+   },
+   "lang": "js",
+   "protected": [
+    "test/public.test.js"
+   ]
+  },
+  "f62-tally": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-tally/hidden/test_acceptance.py": "ea61708a272c44f29d040bf6064a458e93144bb9e9f5e78dba76560f944c4bed",
+    "sealed/f62-tally/ref/tally.py": "8f468be9da004ce995cfec8403b15c288c3e08e8f5aa76e3de98bb4542a369c4",
+    "sealed/f62-tally/wrong/tally.py": "803fcf84473cbb8eac4839e4bd117617ffa934cca6a69d716c61b1d77ca71a0e",
+    "tasks/f62-tally/prompt.txt": "cd8a0ca9538a06d68c5756962acf2d1951956877e7fa28a74689472a5329204e",
+    "tasks/f62-tally/workspace/README.txt": "51c4ada33b752655426094ef0fa0856cefe6d3997319cd25424eda10e8a2f9d2",
+    "tasks/f62-tally/workspace/tests/test_public.py": "8e551da6fa38c540a3ca34727d8255dd5e055a669a2d1aaef8e952cfe5e098df"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-wordfreq": {
+   "family": "single_file_repair",
+   "files": {
+    "sealed/f62-wordfreq/hidden/test_acceptance.py": "f52e531d209f1d9b9fcfd4d779cb99607990d85a9ac5f4d3dbf86028425255a0",
+    "sealed/f62-wordfreq/ref/wordfreq.py": "a3fcbd59066cfd657e1890c4768785c5cca8be0f16bc29af8f77bfe2e7c85bb8",
+    "sealed/f62-wordfreq/wrong/wordfreq.py": "3607eacace41a1daa2198f1b55ab537af922f68048d8852d16d9cfba463fe239",
+    "tasks/f62-wordfreq/prompt.txt": "21491b708ed84262dc6eb1cd29806bb74cfa47ecf041ff7dc8129d93dbce1723",
+    "tasks/f62-wordfreq/workspace/tests/test_public.py": "58e286d7a588b950d5918d62acfd5fc6248239db491df46ac77cb9f387fc0ca9",
+    "tasks/f62-wordfreq/workspace/wordfreq.py": "6bc453051d991c847c5a23e1d9f1a7c166fee19b63e09001e5e83bfb0373372b"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  },
+  "f62-wrapcols": {
+   "family": "new_script",
+   "files": {
+    "sealed/f62-wrapcols/hidden/test_acceptance.py": "50881709ec5c681a439bde340b483cb051eac39e5c00add5470e3c1ebb0474fa",
+    "sealed/f62-wrapcols/ref/wrapcols.py": "e6165b4cf647fb7286a34d5737d726bf760376da51aada5343582e02552987f2",
+    "sealed/f62-wrapcols/wrong/wrapcols.py": "c6b546cb9462f02f25437f81a52cf09282fc5d9583c11fa239ddb0ced0f3cdd3",
+    "tasks/f62-wrapcols/prompt.txt": "ecb9004fb2b39a7d93214bb88733f4c318a09da6089250ec4d69ff1b013ac40c",
+    "tasks/f62-wrapcols/workspace/README.txt": "a7f6edade176d14f051182f1f81eca5ae5801e61a61f073f1beabf1d27b035c8",
+    "tasks/f62-wrapcols/workspace/tests/test_public.py": "da14cc10a64de44558d19c604ef6fad5b43df4ad308695f387b7316934bcf04b"
+   },
+   "lang": "py",
+   "protected": [
+    "tests/test_public.py"
+   ]
+  }
+ }
+}

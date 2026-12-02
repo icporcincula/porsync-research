@@ -8,9 +8,9 @@
 
 [E63 package](docs/small-evals/e63-2026-12-02/README.md): closed before any run on 2026-12-01 as `no_supported_16gb_path`; no scores. Documented CUDA setup uses vLLM with 48 GB+ guidance; low-bit results use Apple MLX. Original closure evidence survives only in the draft and tracker row; a new pinned-text recheck records sources, hashes, corrections and limits. Historical draft remains unfrozen/closed. No model, weights or upstream source redistributed; nothing about whether looping helps coding. Upstream may have changed since review. E39 follow-ups remain unresolved.
 
-## E62 compatibility gate and development pilot - 2026-12-02
+## E62 coding confirmation - 2026-12-02
 
-[E62 package](docs/small-evals/e62-2026-12-02/README.md): compatibility gate and development pilot only, no coding result. All three arms returned a reply and tool call; all 108 synthetic retrieval attempts passed. Timing is descriptive, with blocked-order and cache-state limits. The 144-attempt coding confirmation has not run; no coding throughput ratio or accuracy difference is reported. 24 fresh tasks were authored and self-checked, but all confirmation material remains sealed. Selected gate/protocol, plan, upstream hash manifest, rows/ledger (including the excluded cache-leak block), offline tools/tests and path-generalized pilot method are published with source hashes and transformations. Raw logs, private runtime configs and weights withheld. One machine/model/author; A KV requested but unconfirmed; no 8 GB extrapolation, promotion or E39 follow-up closure.
+[E62 confirmation](docs/small-evals/e62-2026-12-02/confirmation/README.md): closed as inconclusive. 144 attempts; verified tasks/hour A 97.4, B 99.7, C 105.9; accuracy 33, 32, 32 of 48. All three throughput intervals include 1.0; none clears the frozen 1.10 margin. No detectable speed or accuracy difference on these short tasks; no faster/slower coding claim or router/default change. Tasks, analyzer/tests, plan, results, fixture hashes, rows and ledger now published with original hashes and path-redaction provenance. Runner is a method reference with private dependencies; no new model/GPU/API use. Tens-of-seconds tasks do not reach pilot 24K/115K inputs; 24 tasks/two repeats, one machine/model/author. E39 follow-ups unchanged.
 
 ## Included
 

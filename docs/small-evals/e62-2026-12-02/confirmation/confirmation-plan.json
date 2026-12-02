@@ -1,0 +1,129 @@
+{
+  "study": "E62",
+  "stage": "confirmation",
+  "status": "frozen",
+  "note": "FROZEN 2026-12-02 (design and decision rule signed off by delegation: 'do what you think is best'). The run is NOT authorised: the runner still needs [local-run-directory] from the user's separate go.",
+  "design": {
+    "arms": {
+      "A": "llama.cpp v1.1.0, -ctk q8_0 -ctv q8_0 -fa on -lm none, cache_prompt false (KV type confirmed in log at -lv 4: K q8_0, V q8_0, 32768 cells)",
+      "B": "HyperStrata 43d98a2fd24142f9fe02922136c121e653ed0754, --kv q8_0, --lookup 0 --window 1",
+      "C": "HyperStrata same commit, --kv q4_0, --lookup 0 --window 1"
+    },
+    "model": "Qwen3.6-35B-A3B Q4_K_M",
+    "tasks": 24,
+    "repeats": 2,
+    "attempts": 144,
+    "block_plan": [
+      [
+        "A",
+        1
+      ],
+      [
+        "B",
+        1
+      ],
+      [
+        "C",
+        1
+      ],
+      [
+        "C",
+        2
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "A",
+        2
+      ]
+    ],
+    "task_order": "seeded shuffle (6262), repeat 2 reversed",
+    "context": 32768,
+    "harness_input_budget": 24000,
+    "max_turns": 25,
+    "request_max_tokens": 8192,
+    "cumulative_output_tokens": 49152,
+    "attempt_cap_seconds": 1200,
+    "threads": 6,
+    "slots": 1,
+    "temperature": 0,
+    "seed": 6262,
+    "reasoning_policy": "thinking off for every arm (chat_template_kwargs.enable_thinking=false)",
+    "ceiling_hours": 48,
+    "no_replacement_attempts": true
+  },
+  "resource_rules": {
+    "min_available_ram_mib_to_load": 4096,
+    "stop_below_available_ram_mib": 2048,
+    "min_free_vram_mib": 1024,
+    "monitor": "[local-run-directory] heartbeat required; GUARD_STOP rows mark resource_stop"
+  },
+  "stop_rules": [
+    "setup_error",
+    "two_consecutive_server_errors_or_oom",
+    "resource_stop",
+    "monitor_stale"
+  ],
+  "evidence_so_far": {
+    "fixtures_sha256": "0b18d4d2fffa244d428839ffee4c26d5032d907ebfb8c196ffc78cc9e3be7030",
+    "scorer_dry_run_2026-12-02": "scripted model through real Patchsmith: oracle 24/24 success, no-op 0/24, wrong patch 0/24, protected-file tamper neutralised (24/24 success only after the real fix, zero violations)",
+    "tokens_2026-12-02": "largest initial prompt including tool schema 1187 tokens (schema 614) against the 24000 harness budget",
+    "arm_A_kv_2026-12-02": "llama_kv_cache: size = 340.00 MiB (32768 cells, 10 layers), K (q8_0): 170.00 MiB, V (q8_0): 170.00 MiB; visible only at -lv 4"
+  },
+  "fixtures_sha256": "0b18d4d2fffa244d428839ffee4c26d5032d907ebfb8c196ffc78cc9e3be7030",
+  "patchsmith_commit": "5984826e09acea92bbaee01c5534fd4577f01b51",
+  "hyperstrata_commit": "43d98a2fd24142f9fe02922136c121e653ed0754",
+  "frozen_files": {
+    "scripts/e62_run.py": "6c3a11ed578c0b4f408e8f38aefd684d838d6a2016659c78aba69e29a3e85b0a",
+    "scripts/e62_confirm.py": "cf142915a7ed9d69a28aacf36670a385180110b5ad010096a555f3f116500de6",
+    "scripts/e62_pool.py": "5c95dcb50825fed51ed9e2257218fb492c80838dfd4ba02ad8d458b8faaf6003",
+    "scripts/e62_base.py": "293b2ea1c396ef0f041ccb41a8d2ad2e8adea66b5e028dddd9f3649fb0d3410b",
+    "scripts/e62_tasks_a.py": "660872b2ad3dfe06fc07634d4a8e6ced92135ac75d4273f87c801e06894c2a73",
+    "scripts/e62_tasks_b.py": "619101e7ed9ee5a03709b3163fde5b562a1125408b98d9280980db960b86ca38",
+    "scripts/e62_tasks_c.py": "3b9fae3dfb7bec1af1c9f2151098f8ad99a7fefe971d39af53e59f02850f7a03",
+    "scripts/e57_run.py": "8a31315c68b3b1e12707743ebbcb39a946568faa573e48bb4650c1dd55f27d4f",
+    "scripts/e57_pool.py": "320023e7d410bf88b848a0f5fb2e27e2a4edb67f3805c39a638fcb4eb7c1f1a3",
+    "scripts/e57_runtime.py": "19d2ad532046d2e792e5c8967ab48b7ff6a7741f4e6c7e57b8b4393c33782d78",
+    "scripts/e62_pilot.py": "7d8a75dac4adcbe18921516295deee2847762dc7525d20f938d5dd26d136973e",
+    "tmp/patchsmith-audit/__init__.py": "69cfbcd8c20c78f4cf920575ae06e714a2ea3cd91422c0b009bea13757f44dfc",
+    "tmp/patchsmith-audit/codex_mcp.py": "5de9386fabc09c0db009f355aec73ab689d790af1a47322a07458fd8474e4307",
+    "tmp/patchsmith-audit/comparison.py": "559988d67d3f6a381ef1cb91c04b78959944e111ee00dccde64addbbdea5d4b6",
+    "tmp/patchsmith-audit/ctxmgmt.py": "91e894bfa6e3acfc769c99365e9d3968265cef5e9faa5ecfa4b75fe25789a249",
+    "tmp/patchsmith-audit/guards.py": "6f1205491800ae43ac6116d87c73a697eb8f65a7995a6023ed1db6646d1b69b9",
+    "tmp/patchsmith-audit/hardware.py": "165a3c8bf501fcc0f23034aac67b97fdd63b91fe192813845005b384f08e66fa",
+    "tmp/patchsmith-audit/jobs.py": "f5684267991dbf9a342a8896a57c119bc775523b5160d3705d246a6b339d1adb",
+    "tmp/patchsmith-audit/ledger.py": "e73f4383a58d6e16c801b2b4c3f1d6954174d391b4bfcd870a5946b3dccdc035",
+    "tmp/patchsmith-audit/llm.py": "cb5f146ea58cec7ee0d3d9975a6f0a5afe7373d15ed599e4deb04c5b4a28a727",
+    "tmp/patchsmith-audit/loop.py": "c25158a6f1c4ba8b9eb08369b9ba762eca64163600d1c4e1348791ab227df149",
+    "tmp/patchsmith-audit/patches.py": "bf5feb28d59bd46b707b03197a3d63d788ebdc4e3fc16db63ef61364fc6f595d",
+    "tmp/patchsmith-audit/preflight.py": "17a07d0eb04f61c2248a01861e19315933e43ea794758d085a08028a0e47cec1",
+    "tmp/patchsmith-audit/profile_cli.py": "69bc6f306a9f50c063823b46482762399daecbcab86534820b43fd2155d80592",
+    "tmp/patchsmith-audit/profiles.py": "9599e3cbb52126990908e53904f599d705a367d4b283dc32bf4421943aa58b7e",
+    "tmp/patchsmith-audit/revision.py": "6e1083e76cf58a46431e58214daea53ca7000bcf1cb400bde6fffed94ba9bb6a",
+    "tmp/patchsmith-audit/router.py": "c3268044239b56fff5aabffb0e70074ebcae5492c8ae6c93292e7acb0208bfd0",
+    "tmp/patchsmith-audit/tools.py": "a998a9ee5654fcabc158d6eb15d11251e24d842135511e82d645301896da27ac"
+  },
+  "decision_rule": {
+    "primary": "verified tasks per hour, failed attempts counted in the time, throughput ratio",
+    "inference": "paired task-cluster bootstrap, 10000 resamples, seed 6262, 95% percentile intervals",
+    "contrasts": [
+      "B_vs_A",
+      "C_vs_A",
+      "C_vs_B"
+    ],
+    "accuracy_loss": "accuracy-difference upper bound < -0.05",
+    "slower": "ratio upper bound < 1.0",
+    "promising": "ratio lower bound > 1.10 and accuracy-difference lower bound >= -0.05",
+    "otherwise": "inconclusive",
+    "incomplete": "any missing, resource_stop or interrupted attempt: no decision"
+  },
+  "decisions_2026_12_02": {
+    "margins": "ratio 1.10, accuracy -0.05 kept",
+    "reasoning": "thinking off, all arms",
+    "boundary_violation": "scored as a failed attempt; run continues",
+    "load_time": "excluded from attempt seconds, logged in ledger",
+    "caps": "1200 s per attempt, 48 h ceiling"
+  }
+}

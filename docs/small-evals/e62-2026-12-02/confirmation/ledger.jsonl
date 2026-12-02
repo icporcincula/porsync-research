@@ -1,0 +1,7 @@
+{"event": "load", "block": 1, "arm": "A", "repeat": 1, "ready": true, "load_seconds": 20.6, "avail_mib_after": 7840, "ts": "2026-12-02T15:42:13.560403"}
+{"event": "load", "block": 2, "arm": "B", "repeat": 1, "ready": true, "load_seconds": 44.4, "avail_mib_after": 14325, "ts": "2026-12-02T15:53:25.450542"}
+{"event": "load", "block": 3, "arm": "C", "repeat": 1, "ready": true, "load_seconds": 30.3, "avail_mib_after": 14455, "ts": "2026-12-02T16:03:20.814168"}
+{"event": "load", "block": 4, "arm": "C", "repeat": 2, "ready": true, "load_seconds": 52.5, "avail_mib_after": 14529, "ts": "2026-12-02T16:13:33.909655"}
+{"event": "load", "block": 5, "arm": "B", "repeat": 2, "ready": true, "load_seconds": 29.3, "avail_mib_after": 14489, "ts": "2026-12-02T16:23:19.097497"}
+{"event": "load", "block": 6, "arm": "A", "repeat": 2, "ready": true, "load_seconds": 18.6, "avail_mib_after": 9141, "ts": "2026-12-02T16:33:56.472818"}
+{"event": "stop", "reason": "completed", "attempts": 144, "go": "User said GO DO IT on 2026-12-02 after the frozen-plan report", "ts": "2026-12-02T16:44:15.929777"}

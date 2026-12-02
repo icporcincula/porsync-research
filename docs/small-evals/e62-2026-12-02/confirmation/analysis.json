@@ -1,0 +1,75 @@
+{
+ "study": "E62",
+ "stage": "confirmation",
+ "accounting": "complete",
+ "tasks": 24,
+ "attempts": 144,
+ "resamples": 10000,
+ "seed": 6262,
+ "rule_status": "proposed_unfrozen",
+ "arms": {
+  "A": {
+   "successes": 33,
+   "attempts": 48,
+   "seconds": 1219.735,
+   "verified_tasks_per_hour": 97.39820534788295
+  },
+  "B": {
+   "successes": 32,
+   "attempts": 48,
+   "seconds": 1155.082,
+   "verified_tasks_per_hour": 99.73317911628784
+  },
+  "C": {
+   "successes": 32,
+   "attempts": 48,
+   "seconds": 1088.032,
+   "verified_tasks_per_hour": 105.8792388459163
+  }
+ },
+ "contrasts": {
+  "B_vs_A": {
+   "throughput_ratio": 1.0239734783619978,
+   "throughput_ratio_ci95": [
+    0.8445333638606065,
+    1.2110737765634219
+   ],
+   "accuracy_difference": -0.020833333333333332,
+   "accuracy_difference_ci95": [
+    -0.08333333333333333,
+    0.041666666666666664
+   ],
+   "invalid_resamples": 0,
+   "decision": "inconclusive"
+  },
+  "C_vs_A": {
+   "throughput_ratio": 1.0870758703175396,
+   "throughput_ratio_ci95": [
+    0.8804897263678798,
+    1.3575820803892071
+   ],
+   "accuracy_difference": -0.020833333333333332,
+   "accuracy_difference_ci95": [
+    -0.14583333333333334,
+    0.10416666666666667
+   ],
+   "invalid_resamples": 0,
+   "decision": "inconclusive"
+  },
+  "C_vs_B": {
+   "throughput_ratio": 1.0616250257345374,
+   "throughput_ratio_ci95": [
+    0.9269048813378921,
+    1.2262137588793627
+   ],
+   "accuracy_difference": 0.0,
+   "accuracy_difference_ci95": [
+    -0.10416666666666667,
+    0.10416666666666667
+   ],
+   "invalid_resamples": 0,
+   "decision": "inconclusive"
+  }
+ },
+ "label": "auto-accepted (test-verified); primary endpoint verified tasks/hour including failed attempts"
+}
