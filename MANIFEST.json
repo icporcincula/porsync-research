@@ -1443,11 +1443,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "de2935dba12f2989d4b7d7f5d426e4b30482cfd06075f1451a852e7d120adf49"
+      "sha256": "907bb035e067d8e7bf7917bcecbab5ac83186cbe02ecbe1e0d34ee7edc8074be"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "a4a88f4d0d66116da3c0513bb298b3481a9b2daa535c71b31f3cb0a6bdc10827"
+      "sha256": "a875b802e3e8e6f6f4f1e4a86240529189ea53060afd41098b1b105b104fb905"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -2776,58 +2776,6 @@
     {
       "path": "docs/small-evals/e63-2026-12-02/review-record.md",
       "sha256": "f4f17fcb312bc1b9b29992a8b8852f57d2b0bcf4a7f8cd28e31e90973c6950c9"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/analysis-summary.json",
-      "sha256": "dfb2c624665e4d7f91bd61a6629ccb8fa841c62878df16cff2ffc3603829663f"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/analyze.py",
-      "sha256": "40e45163fd4f23048a3fad31a181514617d41698c65f69fb97d12f2698b8cbf6"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-dev-pilot-2026-12-01.md",
-      "sha256": "02b393bea2f6f4701186299f2fa5ea51d1c3eae1c48cd6f368c80d2dded2ee43"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-edit-audit-2026-12-02.md",
-      "sha256": "262f2962666e78c64efbbbc24ed4197150ffc005e966ae7a99df6d6515ab7dfd"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6-plan.md",
-      "sha256": "e64cc4624d8a3413eec2bfdf258e1684d8efc683db475e0ffd5f40e2d9da8d02"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6-results-2026-12-02.md",
-      "sha256": "f7afc5a5cf310e1eb1548a7756f8cc1dfcc39e2fd24a8bc9711850faf37234d6"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-plan.md",
-      "sha256": "befee62007fed12a07783d11f54c7005c0d2034cbe6c90cb325a034688ebe1bf"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-results-2026-12-02.md",
-      "sha256": "5773ac08a92e00c9cb4041bbc0b526d3a226f725cc35bb577905cdbba5b85fdd"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-plan.md",
-      "sha256": "38e54b9d7db3c0d3d0528239123681acd76babf4be0464098483566505109981"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-results-2026-12-02.md",
-      "sha256": "05e55c8a7c95ead1ef512469db112f4c2efb447c20fc467603b8dc518023e57b"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/provenance.json",
-      "sha256": "46cd49ee033d7d00b3b77a24f08ca99f0c58fb0af8f3f1c67a55d1c5a83c5abc"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/README.md",
-      "sha256": "a1c3bfcd6b2f0e66586c9521c97e2d7fda97c8eb90c27f19b35c9ef22c1b35bc"
-    },
-    {
-      "path": "docs/small-evals/e64-2026-12-02/runner-method.md",
-      "sha256": "96a395cc34aa0791c44739013e46321418fc38928d02deb01ea18ff10a1b580c"
     }
   ],
   "updates": [
@@ -3350,115 +3298,5 @@
       "docs/small-evals/e63-2026-12-02/review-record.md"
     ],
     "note": "Closed before any run; no scores. Original draft/tracker hashes and pinned recheck text hashes in provenance.json; upstream code not redistributed."
-  },
-  "e64_release_2026_12_02": {
-    "package": "docs/small-evals/e64-2026-12-02",
-    "sources": [
-      {
-        "source_path": "docs/small-evals/e64-heldout6-plan.md",
-        "source_sha256": "b02fb1e4de91da0035c71661c54b39ed3628a85e2fcc2a1ab8df1b326c021724",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6-plan.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-heldout6b-plan.md",
-        "source_sha256": "88e8e9083010cc6a1db2cc45100498a7e46f4e3032166e2659ade53cb16f8c10",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-plan.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-heldout6c-plan.md",
-        "source_sha256": "b95494fc429784fea04c05fab47a0efc7b9fd5d8837c01e6ed1a09a0b078806d",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-plan.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Fixture module names, family descriptions, planted-note locations, run commands, output paths and private companion links removed/generalized; historical publication hold clarified; freeze revision and retrospective design qualification appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-heldout6-results-2026-12-02.md",
-        "source_sha256": "58adc4ba807987eef14e4f684a9632d4a6a971b53a6ed4600ac1ecbf6b0ed52c",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6-results-2026-12-02.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-heldout6b-results-2026-12-02.md",
-        "source_sha256": "8df868a34a0bd1b530aff03b552d6f7c24472cd26c05002f4a5e473e055f75b3",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6b-results-2026-12-02.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-heldout6c-results-2026-12-02.md",
-        "source_sha256": "5c6651673770d1985f8527d538dde6234e039e1b8468d0ae39f764db75231d72",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-heldout6c-results-2026-12-02.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Private raw-store paths removed; historical next-step options omitted and publication hold clarified; round 2 fixture-specific invented-class/field examples generalized; publication note appended"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-edit-audit-2026-12-02.md",
-        "source_sha256": "ba2200311a2f860bdc3ca591739744c5a3aa9e80d7590ed5d30c38db43192140",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-edit-audit-2026-12-02.md",
-        "transformations": [
-          "UTF-8 without BOM; LF line endings",
-          "Private raw-store paths removed; fixture-specific invented class name and literal README quote withheld; historical publication hold clarified"
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-dev-pilot-2026-12-01.md",
-        "source_sha256": "5f44e1a1c02561190460f8e3b9b0542bd7e45703bcf0052cb064b08133d9af6c",
-        "released_path": "docs/small-evals/e64-2026-12-02/e64-dev-pilot-2026-12-01.md",
-        "transformations": [
-          "Curated development-only synopsis, not a verbatim copy",
-          "All fixture-specific task names, conventions, planted notes, code/error examples, per-attempt details, private paths, commands and historical prospective to-do text omitted; retains development exclusions, tuning chronology, ceiling and no-separation limitations"
-        ]
-      },
-      {
-        "source_path": "scripts/e64_pilot.py",
-        "source_sha256": "f3ad7024dc102132df16d68cef0c609915a4b9c458c63b2940d2aed541de0e41",
-        "released_path": null,
-        "transformations": [
-          "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-memory-dreaming-draft.md",
-        "source_sha256": "829d775e683f699ae31e8959cc9e7324f4dd0a65d41267047763e8767af86c58",
-        "released_path": null,
-        "transformations": [
-          "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/e64-freeze-plan-draft.md",
-        "source_sha256": "b2b865495ab93e4ddf2cfa423246f6dbba18c493a0a15a3bdac8f45647656b09",
-        "released_path": null,
-        "transformations": [
-          "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
-        ]
-      },
-      {
-        "source_path": "docs/small-evals/december-tracker.md",
-        "source_sha256": "8dc19b6b30419708f25c7c16b12054ce12a072d135bfbedd24506e06aae2a520",
-        "released_path": null,
-        "transformations": [
-          "Not redistributed. Consulted for methods/status; runner contains planted-note text and convention regexes; development/design details and unrelated tracker content remain private."
-        ]
-      }
-    ],
-    "limits": "Fixtures withheld for reuse; no public inference rerun or rescoring. Original-source hashes and all transformations disclosed. No replicated benefit; round 3 revised design."
   }
 }
