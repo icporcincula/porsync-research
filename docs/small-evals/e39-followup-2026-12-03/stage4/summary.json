@@ -1,0 +1,305 @@
+{
+  "completed": 8,
+  "per_task": [
+    {
+      "name": "f01_percent",
+      "closeout": {
+        "final": true,
+        "local": false
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 384.782,
+        "decisions": [
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 12,
+          "cache_creation_input_tokens": 22426,
+          "cache_read_input_tokens": 220819,
+          "output_tokens": 983
+        }
+      }
+    },
+    {
+      "name": "f02_ttl",
+      "closeout": {
+        "final": true,
+        "local": true
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 347.062,
+        "decisions": [
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 10,
+          "cache_creation_input_tokens": 21244,
+          "cache_read_input_tokens": 170855,
+          "output_tokens": 756
+        }
+      }
+    },
+    {
+      "name": "f03_dependencies",
+      "closeout": {
+        "final": true,
+        "local": false
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 403.984,
+        "decisions": [
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 10,
+          "cache_creation_input_tokens": 22157,
+          "cache_read_input_tokens": 171839,
+          "output_tokens": 788
+        }
+      }
+    },
+    {
+      "name": "f04_routes",
+      "closeout": {
+        "final": true,
+        "local": false
+      },
+      "now": {
+        "final": true,
+        "local": false,
+        "attempted_local": true,
+        "secs": 429.64,
+        "decisions": [
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ],
+          [
+            "multifile",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 22,
+          "cache_creation_input_tokens": 27150,
+          "cache_read_input_tokens": 444821,
+          "output_tokens": 1666
+        }
+      }
+    },
+    {
+      "name": "f05_slug",
+      "closeout": {
+        "final": true,
+        "local": true
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 349.36,
+        "decisions": [
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ],
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ],
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 10,
+          "cache_creation_input_tokens": 21192,
+          "cache_read_input_tokens": 170628,
+          "output_tokens": 943
+        }
+      }
+    },
+    {
+      "name": "f06_balance",
+      "closeout": {
+        "final": true,
+        "local": true
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 355.656,
+        "decisions": [
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ],
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ],
+          [
+            "bug1",
+            "local",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 10,
+          "cache_creation_input_tokens": 21287,
+          "cache_read_input_tokens": 171020,
+          "output_tokens": 812
+        }
+      }
+    },
+    {
+      "name": "f07_query",
+      "closeout": {
+        "final": true,
+        "local": false
+      },
+      "now": {
+        "final": true,
+        "local": true,
+        "attempted_local": true,
+        "secs": 353.844,
+        "decisions": [
+          [
+            "feature",
+            "local_with_cap",
+            "category_table"
+          ],
+          [
+            "feature",
+            "local_with_cap",
+            "category_table"
+          ],
+          [
+            "feature",
+            "local_with_cap",
+            "category_table"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 10,
+          "cache_creation_input_tokens": 21835,
+          "cache_read_input_tokens": 171064,
+          "output_tokens": 1016
+        }
+      }
+    },
+    {
+      "name": "f08_manifest",
+      "closeout": {
+        "final": true,
+        "local": false
+      },
+      "now": {
+        "final": true,
+        "local": false,
+        "attempted_local": false,
+        "secs": 322.735,
+        "decisions": [
+          [
+            "unknown",
+            "frontier",
+            "unknown_category"
+          ],
+          [
+            "unknown",
+            "frontier",
+            "unknown_category"
+          ],
+          [
+            "unknown",
+            "frontier",
+            "unknown_category"
+          ]
+        ],
+        "tokens": {
+          "input_tokens": 18,
+          "cache_creation_input_tokens": 24106,
+          "cache_read_input_tokens": 321218,
+          "output_tokens": 1414
+        }
+      }
+    }
+  ],
+  "stops": [],
+  "quota_savings_percent": null,
+  "final_passes": 8,
+  "closeout_final_passes": 8,
+  "local_only_passes": 6,
+  "closeout_local_only_passes": 3,
+  "differing_tasks": [
+    "f01_percent",
+    "f03_dependencies",
+    "f07_query"
+  ],
+  "verdict": "difference_observed"
+}

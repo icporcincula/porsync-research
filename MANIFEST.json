@@ -1443,11 +1443,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "e0d9b86f52eb648f9f7ca22993b82c582ce263f03ddb20ae925bff0affbad4d3"
+      "sha256": "39631f26a35c6610e574c34fe39e4978912ca8f3795ec9af478eafd63efa24b3"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "d6123cbb973daa51d4d5a571237a579ee2a9fa47f9ba69ef6df943885d595f9a"
+      "sha256": "e7f71ba7225d1817990ee65e8454835dcdb090a6b04e47083db8b3ec164432e7"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -1568,6 +1568,42 @@
     {
       "path": "docs/small-evals/e39-closeout-2026-11-20/trials.json",
       "sha256": "474c4c5b0901b1f6ed55795047e2ea1bc7381e7c9de4b0b029619110dad55cd1"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/README.md",
+      "sha256": "4c2fa5b78c4240561882f00b156d1cde14d120140aa08406eb735333a924c0a8"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/plan.json",
+      "sha256": "448632f56bcca14562ae55b7e830621a58503dbf6b5572dd6cb3951afa782e0b"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/results.jsonl",
+      "sha256": "60440c85c1c3e19f294f2640a1f8ec9d4f7620d9466a64db2d855c1377eebdc5"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/summary.json",
+      "sha256": "5b2ed9685cdc6188a40613f085cfb134132845cbe8a14fd71b15fd1bae1bf504"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage2/plan.json",
+      "sha256": "977294c78c0d64e5b3d83ebd93f41fd142d1aadf3d2d781d6fc56d8780f7903b"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage2/results.jsonl",
+      "sha256": "c0e4e28a22babce6274cd9b786ffc71dac2d7519597626c210b1671cbdf9ee23"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage2/summary.json",
+      "sha256": "806fde93ef9aa64944136e9fc8983153ed994c32f679e220f24f082fa3070036"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage3/summary.json",
+      "sha256": "9c57ac7873e213cbc1852aaa4eca79e404c84544a4a8a340a4a9d3b2c58cfa9f"
+    },
+    {
+      "path": "docs/small-evals/e39-followup-2026-12-03/stage4/summary.json",
+      "sha256": "3acddf02f3b03c91e8a31d27534777a014409d28113c27aa21accb1220b23814"
     },
     {
       "path": "docs/small-evals/e39-local-validation/README.md",
@@ -3128,6 +3164,24 @@
         "README.md",
         "RELEASE.md"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "study": "E39 follow-up stages 1-4 and closure",
+      "publication": "user-authorized public update",
+      "files": [
+        "docs/small-evals/e39-followup-2026-12-03/stage1-r2/plan.json",
+        "docs/small-evals/e39-followup-2026-12-03/stage1-r2/summary.json",
+        "docs/small-evals/e39-followup-2026-12-03/stage1-r2/results.jsonl",
+        "docs/small-evals/e39-followup-2026-12-03/stage2/plan.json",
+        "docs/small-evals/e39-followup-2026-12-03/stage2/summary.json",
+        "docs/small-evals/e39-followup-2026-12-03/stage2/results.jsonl",
+        "docs/small-evals/e39-followup-2026-12-03/stage3/summary.json",
+        "docs/small-evals/e39-followup-2026-12-03/stage4/summary.json",
+        "docs/small-evals/e39-followup-2026-12-03/README.md",
+        "README.md",
+        "RELEASE.md"
+      ]
     }
   ],
   "e39_b0_local_draft": {
@@ -3180,7 +3234,7 @@
     "publication": "local only"
   },
   "e42_comparative_release_2026_11_23": {
-    "authorization": "User requested steps 1\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u20ac\u0161\u00c2\u00ac\u00c3\u2026\u00c2\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00e2\u20ac\u00a6\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u201c4, commit and push",
+    "authorization": "User requested steps 1ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“4, commit and push",
     "status": "completed primary plus supplementary repeat; scoped publication",
     "files": [
       "docs/small-evals/e42-results-2026-11-23/9b_llama_wsl.metrics.jsonl",
@@ -3332,7 +3386,7 @@
     "reproduction": "Saved labels and timings only; OCR aggregate-only; E43 existing package retained",
     "E39": "Outstanding follow-ups remain unresolved",
     "unrelated": "Original dirty checkout and unrelated drafts preserved",
-    "correction": "E44 publication correction: the historical prose total Aider 9/24 was an arithmetic error. Its table and saved green rows agree on **10/24 (41.7%; exact descriptive 95% interval 22.1\u00e2\u20ac\u201c63.4%)**, with 14 misses. Original text/rows remain intact; the appended report erratum and public analyzer disclose/reproduce the correction. No patch rescoring or model rerun; five fixture wins, zero losses and three ties, p=0.0625, are unchanged."
+    "correction": "E44 publication correction: the historical prose total Aider 9/24 was an arithmetic error. Its table and saved green rows agree on **10/24 (41.7%; exact descriptive 95% interval 22.1â€“63.4%)**, with 14 misses. Original text/rows remain intact; the appended report erratum and public analyzer disclose/reproduce the correction. No patch rescoring or model rerun; five fixture wins, zero losses and three ties, p=0.0625, are unchanged."
   },
   "e58_release_2026_11_27": {
     "selected_files": [
@@ -3639,5 +3693,83 @@
       }
     ],
     "note": "144 attempts; all contrasts inconclusive; no router/default change; no additional Patchsmith source"
+  },
+  "e39_followup_release_2026_12_03": {
+    "package": "docs/small-evals/e39-followup-2026-12-03",
+    "sources": [
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage1-r2/plan.json",
+        "source_sha256": "a88016713fce5e70f2f6b99233ec407f03b148a85525cb8645c083430e8d83d3",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/plan.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage1-r2/summary.json",
+        "source_sha256": "fda6d403a7e7111f3bf532ecfeab703f5455807c0cb1e803350b722e04a97505",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/summary.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage1-r2/results.jsonl",
+        "source_sha256": "9e2003156d411a447a8dbfa345e68545c543424b708b5f8b7e85959d9997306e",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage1-r2/results.jsonl",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage2/plan.json",
+        "source_sha256": "1f4d7a49cc3f80b2890af76fb2db68ecefebe1a7a8712b47c1cf368a9a94b0b9",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage2/plan.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage2/summary.json",
+        "source_sha256": "b01a5afbdcebd4e1eda570fdc424e35d819fdf59cea7b3f20ee5c8299d2eb62c",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage2/summary.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage2/results.jsonl",
+        "source_sha256": "ed052f5b30a3691ad60418eefe02ade45d2e17f10d08a2965771387157fe013d",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage2/results.jsonl",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage3/summary.json",
+        "source_sha256": "54e87f46f482edbe07715f7e7dc98a2b1e8c45937bbaf56ce6a13f4e849737db",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage3/summary.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage4/summary.json",
+        "source_sha256": "7c20ad9ab3c799a74c11a62de28f26ba9988920eee1b104c4325e4b684ff6ccd",
+        "released_path": "docs/small-evals/e39-followup-2026-12-03/stage4/summary.json",
+        "transformations": [
+          "Copied unmodified apart from LF line endings"
+        ]
+      },
+      {
+        "source_path": "tmp/e39-followup-2026-12/stage3/plan.json, results.jsonl, fixtures and stage4/plan.json, results.jsonl",
+        "source_sha256": null,
+        "released_path": null,
+        "transformations": [
+          "Not redistributed: task prompts, fixtures, per-attempt rows, patches and transcripts remain private."
+        ]
+      }
+    ],
+    "limits": "Stage 3 and 4 not re-scorable from the public repo. Closed by user decision with natural recovery unobserved and no calibrated health gate. No model run for publication."
   }
 }

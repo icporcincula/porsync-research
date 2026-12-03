@@ -1,0 +1,60 @@
+{
+  "revision": 2,
+  "stage": "1 natural operating-point characterization",
+  "model": "Edge0-120B-q3k",
+  "context": 32768,
+  "supersedes": "revision 1 (aborted: streaming client defect; hard-floor conflict with natural RAM use)",
+  "rounds": 3,
+  "long_words": [
+    4096,
+    16000,
+    28000
+  ],
+  "short_requests": [
+    [
+      "What is 1+1? Reply only with the digit.",
+      "2"
+    ],
+    [
+      "What is 2+3? Reply only with the digit.",
+      "5"
+    ],
+    [
+      "What is 9-4? Reply only with the digit.",
+      "5"
+    ],
+    [
+      "What is 3*3? Reply only with the digit.",
+      "9"
+    ],
+    [
+      "What is 8/2? Reply only with the digit.",
+      "4"
+    ],
+    [
+      "What is 7+0? Reply only with the digit.",
+      "7"
+    ]
+  ],
+  "marker": "e39-cobalt-739",
+  "sample_every_seconds": 2,
+  "optional_pressure": {
+    "hard_floor_gib": 1.0,
+    "chunk_mib": 256,
+    "note": "Added only if available - allocation >= 1 GiB; at the natural operating point this is normally infeasible and is recorded as skipped."
+  },
+  "request": {
+    "stream": false,
+    "think": false,
+    "enable_thinking": false,
+    "max_tokens": 16,
+    "temperature": 0,
+    "timeout_seconds": 900,
+    "retries": 0
+  },
+  "latency_multiple": 2.0,
+  "decision_rule": "Every request must return HTTP 200 with the correct answer. Latency for each request type may not exceed 2.0x the median of the first round (baseline) for that type. Outcome operating_range_observed if all requests across all rounds pass; the proposed floor is the minimum available RAM observed during healthy requests, rounded down to 0.25 GiB, reported as an observed operating minimum and not a proven safe threshold. Any HTTP error, timeout or server loss stops the run (nothing restarts) and the outcome is faults_observed, with the fault recorded as a natural event.",
+  "notes": "Stage 1 only. Router default unchanged. No injected faults, no deliberate OOM, no pressure below the 1 GiB hard floor.",
+  "frozen_at": "2026-12-02T11:10:06.553879+00:00",
+  "script_sha256": "43a90de8aa7b2db0e913daf7e27000b0768d6f106d70a61e6c91c60cb2b572f3"
+}

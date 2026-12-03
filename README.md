@@ -1,5 +1,9 @@
 # Porsync Research
 
+## E39 router follow-up, stages 1-4 and closure - December 3, 2026
+
+[E39 follow-up package](docs/small-evals/e39-followup-2026-12-03/README.md): four stages run once each, then closed by user decision (not because the questions were answered). Stage 1: 27/27 correct, no safe RAM floor (healthy requests ran at 0.0 GiB available). Stage 2: 72/72 correct, no natural fault, `natural_recovery_unobserved`. Stage 3: 24 paired tasks, both arms 24/24, local-only 17/24, `route_supported` with a ceiling caveat. Stage 4: 8/8 final, local-only 6 versus 3, descriptive only. Not established: natural fault recovery, a calibrated health gate, live shadow evidence, quota impact. Router default stays frontier-only. Stage 3 and 4 plans, fixtures and per-attempt rows are withheld, so those stages cannot be re-scored here.
+
 ## E64 offline memory consolidation â€” December 2, 2026
 
 [Selected package](docs/small-evals/e64-2026-12-02/README.md): mixed local result, no replicated benefit. Consolidated versus online follow-on passes: 9 vs 2, 7 vs 9, 10 vs 11 of 12; differences +7, -2, -1. Round 3 revised the support gate after an edit audit, so it is a revised-design replication. One model, one author, one attempt per cell, ceiling and regex harm-proxy limits; no router/default/product change. Fixtures and runner are withheld, so results cannot be re-run from the public repo. Released tables permit arithmetic checking only; source hashes/redactions are disclosed. Development is explicitly unscored. No new model/GPU/API use; E39 follow-ups unchanged.
@@ -47,7 +51,7 @@ The manifest records hashes and publication transformations. It establishes file
 
 Read [RELEASE.md](RELEASE.md) before interpreting reproducibility or reusing files. Questions and methodological corrections are welcome as GitHub issues; identify the study, file and claim involved.
 
-**E39 follow-up is planned:** frontier comparisons on harder and real-fix tasks, plugin token accounting, host/shadow checks, controlled RAM-health calibration, natural-fault recovery and held-out routing evaluation. The router remains frontier-only; successful local routed coding and promotion are not established. E40 does not close those gaps.
+**E39 follow-up was run and closed by user decision on 2026-12-03** (see the [follow-up package](docs/small-evals/e39-followup-2026-12-03/README.md)): RAM-health calibration, natural-fault soak, paired held-out routing and a canary. Natural-fault recovery, a calibrated health gate, live shadow evidence and quota impact remain unestablished. The router remains frontier-only; promotion is not established. E40 does not close those gaps.
 
 ## CPU-only eval evidence â€” November 17 release
 

@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## E39 router follow-up, stages 1-4 and closure - December 3, 2026
+
+[E39 follow-up package](docs/small-evals/e39-followup-2026-12-03/README.md): four stages run once each, then closed by user decision (not because the questions were answered). Stage 1: 27/27 correct, no safe RAM floor (healthy requests ran at 0.0 GiB available). Stage 2: 72/72 correct, no natural fault, `natural_recovery_unobserved`. Stage 3: 24 paired tasks, both arms 24/24, local-only 17/24, `route_supported` with a ceiling caveat. Stage 4: 8/8 final, local-only 6 versus 3, descriptive only. Not established: natural fault recovery, a calibrated health gate, live shadow evidence, quota impact. Router default stays frontier-only. Stage 3 and 4 plans, fixtures and per-attempt rows are withheld, so those stages cannot be re-scored here.
+
 ## E64 offline memory consolidation — December 2, 2026
 
 [Selected package](docs/small-evals/e64-2026-12-02/README.md): mixed local result, no replicated benefit. Consolidated versus online follow-on passes: 9 vs 2, 7 vs 9, 10 vs 11 of 12; differences +7, -2, -1. Round 3 revised the support gate after an edit audit, so it is a revised-design replication. One model, one author, one attempt per cell, ceiling and regex harm-proxy limits; no router/default/product change. Fixtures and runner are withheld, so results cannot be re-run from the public repo. Released tables permit arithmetic checking only; source hashes/redactions are disclosed. Development is explicitly unscored. No new model/GPU/API use; E39 follow-ups unchanged.

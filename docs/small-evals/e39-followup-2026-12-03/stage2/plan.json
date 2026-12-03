@@ -1,0 +1,94 @@
+{
+  "stage": "2 natural faults and recovery (soak at natural operating point)",
+  "model": "Edge0-120B-q3k",
+  "context": 32768,
+  "deviation_from_draft": "No proposed floor exists (stage 1 rev 2: incomplete_or_latency_exceeded, healthy requests at 0.0 GiB available), so there is no floor or margin step; soak runs at the natural operating point with RAM floor 0. Earlier 24-round soak task list not located; the stage-1 request mix is used instead.",
+  "rounds": 8,
+  "long_words_by_round": [
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ],
+    [
+      4096,
+      16000,
+      28000
+    ]
+  ],
+  "short_requests": [
+    [
+      "What is 1+1? Reply only with the digit.",
+      "2"
+    ],
+    [
+      "What is 2+3? Reply only with the digit.",
+      "5"
+    ],
+    [
+      "What is 9-4? Reply only with the digit.",
+      "5"
+    ],
+    [
+      "What is 3*3? Reply only with the digit.",
+      "9"
+    ],
+    [
+      "What is 8/2? Reply only with the digit.",
+      "4"
+    ],
+    [
+      "What is 7+0? Reply only with the digit.",
+      "7"
+    ]
+  ],
+  "marker": "e39-cobalt-739",
+  "sample_every_seconds": 2,
+  "request": {
+    "stream": false,
+    "think": false,
+    "enable_thinking": false,
+    "max_tokens": 16,
+    "temperature": 0,
+    "timeout_seconds": 900,
+    "retries": 0
+  },
+  "stall_multiple": 3.0,
+  "fault_cap": 2,
+  "recovery_wait_seconds": 300,
+  "probe_seconds": 900,
+  "decision_rule": "natural_recovery_unobserved if all requests return HTTP 200 and correct (stalls over 3.0x the round-0 median are recorded but are not faults). A fault is any non-200, timeout, wrong answer or server loss; it is recorded with server liveness, a wait of up to 300 s, and one short probe request to see whether the server recovers by itself. Nothing is restarted. The run stops after 2 faults or on server loss. Outcome natural_fault_observed (with recovered or not_recovered) if any fault occurs. No router behaviour is exercised: the router is not in the path, so no router decision can be recorded.",
+  "notes": "Stage 2 only. Router default unchanged. No injected faults, no deliberate OOM, no pressure.",
+  "frozen_at": "2026-12-03T01:02:42.491591+00:00",
+  "script_sha256": "730cd0cfb73d2153c999c0c53a2d5569da563a46ce73baca91e6d739b5b737f9"
+}
