@@ -1,0 +1,48 @@
+{
+    "files": [
+        {
+            "path": "analysis.json",
+            "sha256": "702b4e2b55ef4514ce8a4ab4a83687a338611ffe13e1f947806dd8ac9a779670"
+        },
+        {
+            "path": "brief-steps.jsonl",
+            "sha256": "3190239eabbc861396540831486a2315954b59eb86390391e54a086a1c1154ee"
+        },
+        {
+            "path": "plan.json",
+            "sha256": "c68ab92878c70114d65cb4bde03629ac3344e6fef7dac2d5f7598f23ef9c2e8d"
+        },
+        {
+            "path": "PROVENANCE.json",
+            "sha256": "5d184108bd0bb23d51567f848dca6b1fc3e0d51d9f551a007b88c236c96de682"
+        },
+        {
+            "path": "README.md",
+            "sha256": "28b92777033a8030e20bc6a27c79f059e64905c19f752095f74ed16781a1f155"
+        },
+        {
+            "path": "results.md",
+            "sha256": "b2cbb5085cf2613065c4ecc97faff8ac8c29fd2ea80060eb7fec2194ca0d1edb"
+        },
+        {
+            "path": "review-steps.jsonl",
+            "sha256": "b3697073603998e0b6ce3ec938598a569438718dc06cb2336bdb4fd1e349eaee"
+        },
+        {
+            "path": "rows-voided-A3.jsonl",
+            "sha256": "acc50543b29f0e01fc50dc870de75732e32de128de1eab48e8b291ae36df0632"
+        },
+        {
+            "path": "rows.jsonl",
+            "sha256": "8e3dae4aba8a7c3b9148870e21fe8f4bc7db7098eb970da90400c97fe1e35bd6"
+        },
+        {
+            "path": "scripts/analyze.py",
+            "sha256": "ecb18303632af429a95d4d5184ff27bb3019494fc2a321f113f537c472d31a68"
+        },
+        {
+            "path": "verify.py",
+            "sha256": "7b726be369bf27640bdc8f4c1bc7be4869d5ccc08a23639a644d8929c0dc6fe6"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+ "n_tasks": 48,
+ "repeats": [
+  1,
+  2,
+  3
+ ],
+ "successes": {
+  "N": 76,
+  "P": 113,
+  "O": 123,
+  "PR": 24
+ },
+ "contrasts": {
+  "P-O": {
+   "n_tasks": 48,
+   "point": -0.069,
+   "ci95": [
+    -0.139,
+    -0.007
+   ]
+  },
+  "P-N": {
+   "n_tasks": 48,
+   "point": 0.257,
+   "ci95": [
+    0.139,
+    0.382
+   ]
+  },
+  "O-N": {
+   "n_tasks": 48,
+   "point": 0.326,
+   "ci95": [
+    0.201,
+    0.451
+   ]
+  },
+  "PR-P": {
+   "n_tasks": 48,
+   "point": 0.028,
+   "ci95": [
+    -0.007,
+    0.069
+   ]
+  }
+ },
+ "q1": "pi_worse",
+ "brief_effect_claimed": true,
+ "q2": "inconclusive",
+ "reviewer": {
+  "reviews": 144,
+  "revise": 31,
+  "revise_rate": 0.215,
+  "p_failed": 31,
+  "recall_on_failed": 0.355,
+  "precision": 0.355,
+  "no_verdict": 0
+ },
+ "weight_descriptive": {
+  "total_tokens": {
+   "median_P": 35676.0,
+   "median_O": 237730.5,
+   "ratio": 0.15
+  },
+  "uncached_tokens": {
+   "median_P": 8591.5,
+   "median_O": 33668.0,
+   "ratio": 0.255
+  },
+  "secs": {
+   "median_P": 20.1,
+   "median_O": 53.8,
+   "ratio": 0.374
+  },
+  "tools": {
+   "median_P": 7.0,
+   "median_O": 25.5,
+   "ratio": 0.275
+  },
+  "requests": {
+   "median_P": 7.0,
+   "median_O": 13.0,
+   "ratio": 0.538
+  }
+ },
+ "brief_validity": {
+  "P": 144,
+  "O": 144,
+  "PR": 31
+ }
+}
