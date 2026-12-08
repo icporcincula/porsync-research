@@ -1,0 +1,146 @@
+{
+ "study": "pi harness studies 2026-12-08 (three unnumbered private studies, four runs)",
+ "prepared": "2026-12-08",
+ "sources": [
+  {
+   "source": "[private brief-t66h store]/plan.json",
+   "source_sha256": "a420a380f48d2b58952e86c5772d7f98367bb9cd5a8de9b8fb4533b155d009e0",
+   "released_path": "brief-t66h/plan.json",
+   "transformation": "JSON reserialized UTF-8/LF; absolute paths generalized, values unchanged",
+   "released_sha256": "7128c31b8387c186e7dcb6b82ae48583a214e8ee29f86b8d28d194938be785c7"
+  },
+  {
+   "source": "[private brief-t66h store]/summary.json",
+   "source_sha256": "ddb8cdf059f5d6095c030cecb13a3575ee9c47d644a21e4cd96e092ca24ba773",
+   "released_path": "brief-t66h/summary.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "b88f52f0880aaaf476ccc1dff77cf90c13b339942b9f5e75f70be876153f407f"
+  },
+  {
+   "source": "[private brief-t66h store]/analysis.json",
+   "source_sha256": "7900e23bdd68d8122108f612b378d5a9bac11efbaa05280757bf2fa3c1f20b04",
+   "released_path": "brief-t66h/analysis.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "a2f7e914cc4f487b6ece6be6f75bf1523fb59dcf1b4db9dc46e51ebde437fa2c"
+  },
+  {
+   "source": "[private brief-t66h store]/rows.jsonl",
+   "source_sha256": "b3a01126cd8e74e73cc5ee7609685d7bfe9a84d8311af40ecfc43bd79bec4124",
+   "released_path": "brief-t66h/rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, UTC timestamps; retained labels, task IDs, order, timing, usage and counters unchanged",
+   "released_sha256": "d9bd28722364ea18eca3820a7c37c76aafe75626b24ad8eadaa687bab45bba25"
+  },
+  {
+   "source": "[private brief-t66h store]/briefs/*.json",
+   "source_sha256": null,
+   "released_path": "brief-t66h/brief-steps.jsonl",
+   "transformation": "One line per brief step, field allowlist; brief text, error text and changed file names withheld (counts kept); sorted by task and arm",
+   "released_sha256": "c240efb832e736384ba13694cadc4c88d481d3182a1095eeeea3fd07d865b815"
+  },
+  {
+   "source": "[private brief-t66h store]/infra-failed-2026-12-08/rows-infra-failed.jsonl",
+   "source_sha256": "8f6541cbb86f06f4e5f6b54c508a84979500935b5798aec9d6ca74825b206959",
+   "released_path": "brief-t66h/rows-infra-failed.jsonl",
+   "transformation": "Same field allowlist as rows.jsonl; two infrastructure-failed attempts (server_error) archived and rerun",
+   "released_sha256": "767bcd8268f585fb41cd820bc8b20a8f249c24cc1bf32edb5e23529975aa33ce"
+  },
+  {
+   "source": "[private implementer-t66h store]/plan.json",
+   "source_sha256": "974de4f5387993697b046a696be8071b15ce98b31a0e9eaaefc1088eacced385",
+   "released_path": "implementer-t66h/plan.json",
+   "transformation": "JSON reserialized UTF-8/LF; absolute paths generalized, values unchanged",
+   "released_sha256": "b4d5e49552b78c6e4986e03f5f1fe755d4683ce5054d02b25c9c633f263249b5"
+  },
+  {
+   "source": "[private implementer-t66h store]/summary.json",
+   "source_sha256": "4a2694e9bde9197f8b55c53b844ab26806bcbe367cf72f078b6560d948ed33b5",
+   "released_path": "implementer-t66h/summary.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "0f8cc0e8439cff75b9a3d400b0d7b7e523a932f9f4cba22930eda484b5bb1741"
+  },
+  {
+   "source": "[private implementer-t66h store]/analysis.json",
+   "source_sha256": "249e2f0393d0402539f5ab7e7d62f5eec76a227c36d446f41786e2778c80898e",
+   "released_path": "implementer-t66h/analysis.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "4099f3609b2f4b2ebbd9c736d328edc968762719fcc8fd1013e958faf17bc39a"
+  },
+  {
+   "source": "[private implementer-t66h store]/rows.jsonl",
+   "source_sha256": "0970a1704fee7306a73fbec4e21b0e4c9eca45347c586bad9cfeb2f7291034b4",
+   "released_path": "implementer-t66h/rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, UTC timestamps; retained labels, task IDs, order, timing, usage and counters unchanged",
+   "released_sha256": "a0140d76d39ecb2826116b4433aaa2b8db2a06cf9f3a647fcd2b35ceea7e0dd6"
+  },
+  {
+   "source": "[private brief-fresh-1 store]/plan.json",
+   "source_sha256": "df59234ec0b886f89837c816bbc2d969f285d99b1c12a99b2d795ea24d31d292",
+   "released_path": "brief-fresh-1/plan.json",
+   "transformation": "JSON reserialized UTF-8/LF; absolute paths generalized, values unchanged",
+   "released_sha256": "533ce94bb383a7d7d51042c487c79a16b63e8ac8702f554b5dd01a333c808cce"
+  },
+  {
+   "source": "[private brief-fresh-1 store]/summary.json",
+   "source_sha256": "692c0cf13293763403c38ce64fe89405082b7fee37e33b3af571302833aa23f3",
+   "released_path": "brief-fresh-1/summary.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "5565ecb3fa9346fdcfe938413493a0fcfe755e86212e21739a4bea9dba278b26"
+  },
+  {
+   "source": "[private brief-fresh-1 store]/analysis.json",
+   "source_sha256": "117c7ca86040cdc8026195ec22e2698d17e52738a7326faebe975fda5111354b",
+   "released_path": "brief-fresh-1/analysis.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "7c367e4f72e6b292b7fd428c5fc867539d1faf6ab0b60709b5ef1f0713ae4abc"
+  },
+  {
+   "source": "[private brief-fresh-1 store]/rows.jsonl",
+   "source_sha256": "22814a4de97ca4fe85c67602ba3b08159339405bd5e2c2a693d5a1d1a8b016bc",
+   "released_path": "brief-fresh-1/rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, UTC timestamps; retained labels, task IDs, order, timing, usage and counters unchanged",
+   "released_sha256": "81c9d1b00630a9a66aed51c19d220b30e356feb1b669769923f26a8f7ead4ca5"
+  },
+  {
+   "source": "[private brief-fresh-1 store]/briefs/*.json",
+   "source_sha256": null,
+   "released_path": "brief-fresh-1/brief-steps.jsonl",
+   "transformation": "One line per brief step, field allowlist; brief text, error text and changed file names withheld (counts kept); sorted by task and arm",
+   "released_sha256": "69c1a277bb25eea8a8854f7f525efe8f08a09e4047f75452ce0f81cda731ef97"
+  },
+  {
+   "source": "[private brief-fresh-2 store]/plan.json",
+   "source_sha256": "27ed97530832e7bd267bba8840ce0b605b165a637614e0906137d70340145d18",
+   "released_path": "brief-fresh-2/plan.json",
+   "transformation": "JSON reserialized UTF-8/LF; absolute paths generalized, values unchanged",
+   "released_sha256": "4b052af6cf54ce574e6ce243d693b66d4ef820786d6504b4403ae3beb3b845d3"
+  },
+  {
+   "source": "[private brief-fresh-2 store]/summary.json",
+   "source_sha256": "015aa14a87bc30fa675186d68cc6eb1993754363e06abaafd7f8d72c8e281619",
+   "released_path": "brief-fresh-2/summary.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "0d4bf090b4cc6b298e66c6b39b8ec1305dcd1b4e1c75714164ea8bfe0ff93d20"
+  },
+  {
+   "source": "[private brief-fresh-2 store]/analysis.json",
+   "source_sha256": "aa3c632bf4ce01f1488a374285a6ab4055a16f1623f1e768b03167adaf9b50f6",
+   "released_path": "brief-fresh-2/analysis.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "2e5eb89950b26ca8d0fdf04bf0ff115d2d577319da640ec9d8fa46e535370b4d"
+  },
+  {
+   "source": "[private brief-fresh-2 store]/rows.jsonl",
+   "source_sha256": "ada70e5b5301c34a71e62a853e868031330cfa1dbfc879423b4331d02d23f7fd",
+   "released_path": "brief-fresh-2/rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, UTC timestamps; retained labels, task IDs, order, timing, usage and counters unchanged",
+   "released_sha256": "a26238b7e63606e08315b994befefd372ad5a7aa1282203afeca31d5beb2375f"
+  },
+  {
+   "source": "[private brief-fresh-2 store]/briefs/*.json",
+   "source_sha256": null,
+   "released_path": "brief-fresh-2/brief-steps.jsonl",
+   "transformation": "One line per brief step, field allowlist; brief text, error text and changed file names withheld (counts kept); sorted by task and arm",
+   "released_sha256": "efa7e9456b0b9274bbeea22ffcb2a12ae23e83f5c72d9ad5abbafc4b4dbb8d6e"
+  }
+ ]
+}

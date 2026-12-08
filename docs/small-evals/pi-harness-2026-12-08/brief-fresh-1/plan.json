@@ -1,0 +1,89 @@
+{
+ "study": "Combined pipeline on fresh tasks: pi vs opencode brief writer, Patchsmith v5 implementer (Qwen4 on Basalt). Wrapper of the e69 driver; same arms, prompt, validity rule and decision rule.",
+ "pool": "t71h fresh (16: 8 bug fixes, 8 small features, 4 py + 4 js each), authored 2026-12-08, never run by any model",
+ "order_seed": 7101,
+ "order": [
+  "t71h-lantern-grounded-count",
+  "t71h-bell-peal-cover",
+  "t71h-bee-split-hives",
+  "t71h-kiln-cooled-loads",
+  "t71h-ferry-deck-bikes",
+  "t71h-puppet-spare-strings",
+  "t71h-choir-front-row",
+  "t71h-seed-lot-germination",
+  "t71h-tool-loan-waiver",
+  "t71h-tide-datum-excess",
+  "t71h-glacier-strict-stakes",
+  "t71h-orchard-crate-bruises",
+  "t71h-lamp-dim-rotation",
+  "t71h-weir-sluice-excess",
+  "t71h-bakery-rush-trays",
+  "t71h-map-archive-sheets"
+ ],
+ "analysis_seed": 7102,
+ "arms": {
+  "O": "opencode writes a fresh BRIEF.md",
+  "P": "pi writes a fresh BRIEF.md"
+ },
+ "settings": {
+  "patchsmith": {
+   "harness": "v5",
+   "max_turns": 30,
+   "harness_input_budget": 30000,
+   "wrapper": "scripts/e52_run.py make_client_class",
+   "task_seconds": 600,
+   "request_max_tokens": 4096,
+   "sampler": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0
+   },
+   "chunk_tasks_per_server_session": 4
+  },
+  "brief_step": {
+   "prompt": "e68_pilot.ORCH_PROMPT (identical for both arms)",
+   "timeout_s": 1500,
+   "validity": "BRIEF.md exists, non-empty, no file other than BRIEF.md/opencode.json added or changed",
+   "invalid_brief": "(the orchestrator produced no brief) (arm still runs the implementer; counts against the harness)"
+  },
+  "basalt": {
+   "args": "--kv int8 --max-context 131072 --ple-io direct --max-running 1 --reasoning-effort low (server default temp=1.0 top_p=0.95 top_k=20)",
+   "alias": "e67-qwen4",
+   "port": 8096,
+   "min_free_ram_gb": 12
+  },
+  "pi_launch": "pi --mode json -p --provider strata --model e67-qwen4 --no-context-files --no-skills --no-extensions --no-session, isolated PI_CODING_AGENT_DIR with models.json, PI_OFFLINE=1, PI_TELEMETRY=0, via Git bash",
+  "opencode_launch": "opencode run --format json via Git bash; OC_CONFIG from e68_pilot (reasoningEffort low, edit/bash allow)"
+ },
+ "measures": {
+  "quality": "task success, P minus O (hidden tests, same scorer as E68)",
+  "weight": "per brief step from the Basalt log slice: first-request prompt tokens, sum prompt+generated tokens, requests, tool calls, wall-clock seconds"
+ },
+ "decision": "Task-clustered paired bootstrap, 10,000 resamples, seed 7102. P non-inferior if lower 95% bound of P-O > -0.15. pi lighter if median brief-step total tokens AND median wall-clock are both at least 25% below opencode (ratio of medians <= 0.75) and the 95% interval of the ratio excludes 1 (upper bound < 1). Switch to pi only if both hold; else opencode stays.",
+ "stops": "two consecutive server_error/oom, a setup error, a started attempt with no row, RAM below 12 GB at Basalt launch. Wrong answers and invalid briefs do not stop the run. Sampler each harness sends is not logged by Basalt: disclosed, not forced.",
+ "hashes": {
+  "scripts/e71_combined_fresh.py": "b2d1fcfc77b7a7fceb00495a73785de5ed90543eb314f10445554f59ffb93a61",
+  "scripts/e71_fresh_tasks.py": "5d94cd0f204abb6527ef7b95ed357b7f251e9617675bf4ca8816e89757436d33",
+  "scripts/e71_pool_check.py": "63acbd0a089cb034e7f0fab8e39b1536b8f59a7288d478d8d2738606ee807956",
+  "scripts/e69_pi_vs_opencode.py": "f194eeeb9d475616b1d4978c6841a7f6057a860faf3512d697d6c46b63c1fd9d",
+  "scripts/e68_pilot.py": "3bb22c29b18ae62e325fbddeaac0c371afb5f7dfa8ede067823e230cf4440119",
+  "scripts/e52_run.py": "d33bf862d071dde8ff14bcf65520c0360c26b7756fb50f69b6eb6d74b2521116",
+  "scripts/e66h_pool.py": "4055e3091f4ce05ab78b0a5e5769dc3befa6d255a65713df55ded56307ef0844",
+  "scripts/e66h_t_a.py": "99bc9b035f307f2f2af3935bb4e9cc381a4e4e34722b6998f32a82df3e59d950",
+  "scripts/e66h_t_b.py": "0d51696652c382ca1210c15287266965605ddf94c5eccd6a93f431ce780a867d",
+  "tmp/e71pool/fixtures.json": "c1694fc417f10f376897648670c33459e08a888b3ecbc9709be7d5bea847a2da"
+ },
+ "exe_hashes": {
+  "basalt_exe": "c9d42d81a71f35d9e44595df8992f3ec8c4dce7183936b02a25bfeff5d40368b",
+  "opencode_exe": "5d52d86e2c3fd2c4d51cefc893f64c9ee66bc2e9535332195802f7c646b2a3a3"
+ },
+ "pi": {
+  "version": "0.73.1",
+  "path": "/c/[global npm]/pi"
+ },
+ "basalt_pack_bytes": 34384266513,
+ "patchsmith_head": "5984826e09acea92bbaee01c5534fd4577f01b51",
+ "note": "16 tasks, one repeat: wide intervals, a sanity check not a decisive test. Tasks are 3-stage, simpler than t66h."
+}

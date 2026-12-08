@@ -1,0 +1,90 @@
+{
+ "n_pairs": 16,
+ "successes": {
+  "P": 13,
+  "O": 16
+ },
+ "discordant": {
+  "P_only": 0,
+  "O_only": 3
+ },
+ "quality": {
+  "P_minus_O": -0.188,
+  "ci95": [
+   -0.375,
+   0.0
+  ],
+  "non_inferior": false
+ },
+ "weight": {
+  "total_tokens": {
+   "median_P": 45285.0,
+   "median_O": 188252.0,
+   "ratio": 0.241,
+   "ci95": [
+    0.166,
+    0.305
+   ]
+  },
+  "uncached_tokens": {
+   "median_P": 8545.5,
+   "median_O": 21975.0,
+   "ratio": 0.389,
+   "ci95": [
+    0.256,
+    0.462
+   ]
+  },
+  "secs": {
+   "median_P": 21.8,
+   "median_O": 51.35,
+   "ratio": 0.425,
+   "ci95": [
+    0.357,
+    0.517
+   ]
+  },
+  "first_prompt_tokens": {
+   "median_P": 1730.0,
+   "median_O": 746.5,
+   "ratio": 2.317,
+   "ci95": [
+    2.306,
+    2.327
+   ]
+  },
+  "tools": {
+   "median_P": 7.0,
+   "median_O": 24.5,
+   "ratio": 0.286,
+   "ci95": [
+    0.265,
+    0.549
+   ]
+  },
+  "steps": {
+   "median_P": 8.0,
+   "median_O": 12.0,
+   "ratio": 0.667,
+   "ci95": [
+    0.538,
+    0.818
+   ]
+  },
+  "requests": {
+   "median_P": 8.0,
+   "median_O": 13.0,
+   "ratio": 0.615,
+   "ci95": [
+    0.5,
+    0.75
+   ]
+  }
+ },
+ "brief_validity": {
+  "O": 16,
+  "P": 16
+ },
+ "pi_lighter": true,
+ "switch_to_pi": false
+}

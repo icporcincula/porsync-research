@@ -1,0 +1,73 @@
+{
+ "n_tasks": 16,
+ "successes": {
+  "O": 15,
+  "P": 16
+ },
+ "per_task": {
+  "t71h-map-archive-sheets": {
+   "O": true,
+   "P": true
+  },
+  "t71h-bakery-rush-trays": {
+   "O": true,
+   "P": true
+  },
+  "t71h-weir-sluice-excess": {
+   "O": false,
+   "P": true
+  },
+  "t71h-lamp-dim-rotation": {
+   "O": true,
+   "P": true
+  },
+  "t71h-orchard-crate-bruises": {
+   "O": true,
+   "P": true
+  },
+  "t71h-glacier-strict-stakes": {
+   "O": true,
+   "P": true
+  },
+  "t71h-tide-datum-excess": {
+   "O": true,
+   "P": true
+  },
+  "t71h-tool-loan-waiver": {
+   "O": true,
+   "P": true
+  },
+  "t71h-seed-lot-germination": {
+   "O": true,
+   "P": true
+  },
+  "t71h-choir-front-row": {
+   "O": true,
+   "P": true
+  },
+  "t71h-puppet-spare-strings": {
+   "O": true,
+   "P": true
+  },
+  "t71h-ferry-deck-bikes": {
+   "O": true,
+   "P": true
+  },
+  "t71h-kiln-cooled-loads": {
+   "O": true,
+   "P": true
+  },
+  "t71h-bee-split-hives": {
+   "O": true,
+   "P": true
+  },
+  "t71h-bell-peal-cover": {
+   "O": true,
+   "P": true
+  },
+  "t71h-lantern-grounded-count": {
+   "O": true,
+   "P": true
+  }
+ }
+}

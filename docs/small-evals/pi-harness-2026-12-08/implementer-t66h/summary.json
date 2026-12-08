@@ -1,0 +1,137 @@
+{
+ "n_tasks": 32,
+ "successes": {
+  "S": 26,
+  "P": 26
+ },
+ "per_task": {
+  "t66h-crossword-thematic-bonus": {
+   "S": true,
+   "P": true
+  },
+  "t66h-agility-reset-gates": {
+   "S": true,
+   "P": true
+  },
+  "t66h-cork-panel-alternation": {
+   "S": true,
+   "P": true
+  },
+  "t66h-rope-accompanied-traverse-plan": {
+   "S": true,
+   "P": true
+  },
+  "t66h-wash-thermal-credit": {
+   "S": true,
+   "P": true
+  },
+  "t66h-mosaic-bench-gap-waiver": {
+   "S": true,
+   "P": true
+  },
+  "t66h-minigolf-scorecard-pairing-plan": {
+   "S": false,
+   "P": false
+  },
+  "t66h-clock-tooth-phase": {
+   "S": true,
+   "P": true
+  },
+  "t66h-cork-drying-shelf-plan": {
+   "S": true,
+   "P": true
+  },
+  "t66h-mint-die-quarantine": {
+   "S": true,
+   "P": true
+  },
+  "t66h-pledge-dual-control": {
+   "S": true,
+   "P": true
+  },
+  "t66h-ash-vector-sector": {
+   "S": false,
+   "P": false
+  },
+  "t66h-trowel-context-cut": {
+   "S": true,
+   "P": true
+  },
+  "t66h-mint-coin-restrike-budget": {
+   "S": true,
+   "P": true
+  },
+  "t66h-crossword-rebus-pencils": {
+   "S": true,
+   "P": true
+  },
+  "t66h-stamp-plate-pairing": {
+   "S": true,
+   "P": true
+  },
+  "t66h-fossil-slab-reassembly": {
+   "S": true,
+   "P": true
+  },
+  "t66h-fumarole-paired-probe": {
+   "S": true,
+   "P": true
+  },
+  "t66h-phonetics-prompt-pair-plan": {
+   "S": false,
+   "P": false
+  },
+  "t66h-fossil-jacket-storage-plan": {
+   "S": false,
+   "P": false
+  },
+  "t66h-phonetics-vowel-queue": {
+   "S": true,
+   "P": true
+  },
+  "t66h-minigolf-replay-status": {
+   "S": true,
+   "P": true
+  },
+  "t66h-wash-segregated-rinse": {
+   "S": false,
+   "P": false
+  },
+  "t66h-grain-weighbridge-progress": {
+   "S": true,
+   "P": true
+  },
+  "t66h-rigging-load-fuse": {
+   "S": true,
+   "P": true
+  },
+  "t66h-pledge-freeze-days": {
+   "S": true,
+   "P": true
+  },
+  "t66h-grain-silo-vent-trial": {
+   "S": true,
+   "P": true
+  },
+  "t66h-clock-chime-quiet-plan": {
+   "S": true,
+   "P": true
+  },
+  "t66h-dye-dual-bath-transfer": {
+   "S": false,
+   "P": false
+  },
+  "t66h-agility-relay-drop-leg": {
+   "S": true,
+   "P": true
+  },
+  "t66h-dye-swatch-transfer-journal": {
+   "S": true,
+   "P": true
+  },
+  "t66h-stamp-sheet-gutter": {
+   "S": true,
+   "P": true
+  }
+ }
+}

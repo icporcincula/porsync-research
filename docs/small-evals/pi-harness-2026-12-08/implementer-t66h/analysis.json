@@ -1,0 +1,59 @@
+{
+ "n_pairs": 32,
+ "successes": {
+  "P": 26,
+  "S": 26
+ },
+ "discordant": {
+  "P_only": 0,
+  "S_only": 0
+ },
+ "quality": {
+  "P_minus_S": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "non_inferior": true
+ },
+ "weight": {
+  "total_tokens": {
+   "median_P": 43009.0,
+   "median_S": 18561.0,
+   "ratio": 2.317,
+   "ci95": [
+    1.877,
+    2.712
+   ]
+  },
+  "uncached_tokens": {
+   "median_P": 7379.5,
+   "median_S": 5908.5,
+   "ratio": 1.249,
+   "ci95": [
+    1.061,
+    1.615
+   ]
+  },
+  "task_seconds": {
+   "median_P": 22.89,
+   "median_S": 8.8825,
+   "ratio": 2.577,
+   "ci95": [
+    2.164,
+    3.15
+   ]
+  },
+  "requests": {
+   "median_P": 8.0,
+   "median_S": 4.0,
+   "ratio": 2.0,
+   "ci95": [
+    1.75,
+    2.5
+   ]
+  }
+ },
+ "pi_lighter": false,
+ "replace_patchsmith": false
+}

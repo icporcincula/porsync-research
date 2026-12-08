@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-08 - pi harness studies release
+
+[Selected package](docs/small-evals/pi-harness-2026-12-08/README.md): four runs, one repeat each, Qwen4-35B-A3B on Basalt v0.7.0. Brief-writing slot, pi versus opencode: 26/32 versus 23/32 on 32 tasks (+0.094, interval -0.031 to +0.219), then two runs of 16 fresh tasks, 13/16 versus 16/16 (-0.188) and 16/16 versus 15/16 (+0.062); pi used about a fifth to a third of opencode's tokens and 0.37 to 0.50 of its wall-clock in all three. No stable quality difference. Implementer slot, pi versus Patchsmith v5: 26/32 each, the same six tasks failing, pi about 2.6x slower with 2.3x the tokens. Reduced rows, brief-step counts, frozen plans, saved analyses, an offline analyzer and original hashes are released; task text, fresh task authoring code, hidden tests, brief texts, patches and transcripts stay private. One repeat per run, ceiling effects, sampler not observable; a harness choice for speed, not a ranking. Two infrastructure-failed attempts were archived and rerun once (disclosed deviation). No new model/GPU/API use in preparation. E39 unresolved follow-ups remain open.
+
 ## E16 exploratory navigation release — 2026-12-08
 
 [Selected package](docs/small-evals/e16-2026-12-08/README.md): 11 local arms and four frontier controls complete; fresh dictionary 27/50 versus grep/glob 29/50 top-five function hits. Exploratory null, no confirmatory freeze, human scorer audit and description validation outstanding. Available reading proxies do not support the proposed saving; exact distinct-output-token metric unavailable. Reports, historical methods digest, selected configuration, aggregates, analyzer, own scorer/synthetic tests and provenance are released. No task text, gold patches, source snapshots, submissions or raw traces; no independent rescoring or inference reproduction. No new model/GPU/API use. E39 unresolved follow-ups remain open.

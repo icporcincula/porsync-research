@@ -1817,11 +1817,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "7f576124c06ac1c4c879d74c953330993861fe9e6a31e91a341160f8ac23aa2a"
+      "sha256": "2bc906231357a6f5542e51ab537f178e8355ce1bcbdffd35172a0ee559eb0354"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "1627bddceab842ed51b75853e3bb0fb416fafd9f787ac2e151c70b28f0e40802"
+      "sha256": "e1cbe17707779430ecb0aa8ee9746d478e855b6efcb75af0e705ad484594d475"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -2934,6 +2934,110 @@
     {
       "path": "docs/small-evals/e68-2026-12-08/verify.py",
       "sha256": "7e4d40326aa0b37a9112d32524cadc6720604734b955b2843c5a748be06bf899"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/FILES.json",
+      "sha256": "3aed6a1b050910ee0f00a44e0c3d193884a585ba443b1a3e151688d07026d596"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/PROVENANCE.json",
+      "sha256": "424618a7b996e1fcc6129eb45281f865db53a33ee309df4bd3899dece426a467"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/README.md",
+      "sha256": "f07c98d265899671e24619f3f372d9efe1c8bbd5cdb2f7187248a533f6cbcbfd"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-1/analysis.json",
+      "sha256": "7c367e4f72e6b292b7fd428c5fc867539d1faf6ab0b60709b5ef1f0713ae4abc"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-1/brief-steps.jsonl",
+      "sha256": "69c1a277bb25eea8a8854f7f525efe8f08a09e4047f75452ce0f81cda731ef97"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-1/plan.json",
+      "sha256": "533ce94bb383a7d7d51042c487c79a16b63e8ac8702f554b5dd01a333c808cce"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-1/rows.jsonl",
+      "sha256": "81c9d1b00630a9a66aed51c19d220b30e356feb1b669769923f26a8f7ead4ca5"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-1/summary.json",
+      "sha256": "5565ecb3fa9346fdcfe938413493a0fcfe755e86212e21739a4bea9dba278b26"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-2/analysis.json",
+      "sha256": "2e5eb89950b26ca8d0fdf04bf0ff115d2d577319da640ec9d8fa46e535370b4d"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-2/brief-steps.jsonl",
+      "sha256": "efa7e9456b0b9274bbeea22ffcb2a12ae23e83f5c72d9ad5abbafc4b4dbb8d6e"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-2/plan.json",
+      "sha256": "4b052af6cf54ce574e6ce243d693b66d4ef820786d6504b4403ae3beb3b845d3"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-2/rows.jsonl",
+      "sha256": "a26238b7e63606e08315b994befefd372ad5a7aa1282203afeca31d5beb2375f"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-fresh-2/summary.json",
+      "sha256": "0d4bf090b4cc6b298e66c6b39b8ec1305dcd1b4e1c75714164ea8bfe0ff93d20"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/analysis.json",
+      "sha256": "a2f7e914cc4f487b6ece6be6f75bf1523fb59dcf1b4db9dc46e51ebde437fa2c"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/brief-steps.jsonl",
+      "sha256": "c240efb832e736384ba13694cadc4c88d481d3182a1095eeeea3fd07d865b815"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/plan.json",
+      "sha256": "7128c31b8387c186e7dcb6b82ae48583a214e8ee29f86b8d28d194938be785c7"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/rows-infra-failed.jsonl",
+      "sha256": "767bcd8268f585fb41cd820bc8b20a8f249c24cc1bf32edb5e23529975aa33ce"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/rows.jsonl",
+      "sha256": "d9bd28722364ea18eca3820a7c37c76aafe75626b24ad8eadaa687bab45bba25"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/brief-t66h/summary.json",
+      "sha256": "b88f52f0880aaaf476ccc1dff77cf90c13b339942b9f5e75f70be876153f407f"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/implementer-t66h/analysis.json",
+      "sha256": "4099f3609b2f4b2ebbd9c736d328edc968762719fcc8fd1013e958faf17bc39a"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/implementer-t66h/plan.json",
+      "sha256": "b4d5e49552b78c6e4986e03f5f1fe755d4683ce5054d02b25c9c633f263249b5"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/implementer-t66h/rows.jsonl",
+      "sha256": "a0140d76d39ecb2826116b4433aaa2b8db2a06cf9f3a647fcd2b35ceea7e0dd6"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/implementer-t66h/summary.json",
+      "sha256": "0f8cc0e8439cff75b9a3d400b0d7b7e523a932f9f4cba22930eda484b5bb1741"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/results.md",
+      "sha256": "e6b57494664a2a74e64f00e90783e288309cb391f9e0face00d4131ca1da6130"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/scripts/analyze.py",
+      "sha256": "56c903ce1820c6ccdee36ceecef124e5ce95f5693400b7dfb965ab6e7546d8d9"
+    },
+    {
+      "path": "docs/small-evals/pi-harness-2026-12-08/verify.py",
+      "sha256": "fd04fd622e538fe3370ba39f8a3dcb8701cd3744baafc4102fe6f8dc5b7f0a14"
     },
     {
       "path": "docs/small-evals/publication-2026-11-27/PROVENANCE.json",
@@ -4510,5 +4614,12 @@
     "status": "exploratory; no freeze; human scorer audit outstanding",
     "provenance": "docs/small-evals/e16-2026-12-08/provenance.json",
     "excluded": "Third-party task and patch material, raw traces and private implementation; aggregate-only reproduction"
+  },
+  "pi_harness_release_2026_12_08": {
+    "package": "docs/small-evals/pi-harness-2026-12-08",
+    "date": "2026-12-08",
+    "provenance": "docs/small-evals/pi-harness-2026-12-08/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "Four runs, one repeat each. Brief slot pi vs opencode: 26/32 vs 23/32 (32 tasks), then 13/16 vs 16/16 and 16/16 vs 15/16 on 16 fresh tasks; pi lighter and faster in all three, quality not stably different. Implementer slot pi vs Patchsmith v5: 26/32 each, pi about 2.6x slower. Task text, fresh task authoring, hidden tests, brief texts, patches and transcripts private; sampler each harness sends not observable; one infrastructure rerun disclosed."
   }
 }
