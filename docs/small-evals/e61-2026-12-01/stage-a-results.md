@@ -1,6 +1,6 @@
 # E61 stage A: reasoning budget in the full local loop (development results, private)
 
-Run 2026-11-30 22:42 to 2026-12-01 03:21 on the shared RTX 5060 Ti, unattended, local models only. Protocol: [draft](e61-stall-budget-fullloop-protocol-draft.md) and [amendment 1](e61-amendment-1.md) (decisions, deviations and harness interruptions, all set or recorded before the affected data). **Development study on the 11 e45-v2 local-arm new-script/scorer tasks the stall was diagnosed on. Not held-out, not pooled with the sealed cohort, no confirmation claim.** No frontier call, no paid API, no publication, no push, no router change.
+Run 2026-11-30 22:42 to 2026-12-01 03:21 on the shared RTX 5060 Ti, unattended, local models only. Protocol: [draft](protocol-draft.md) and [amendment 1](amendment-1.md) (decisions, deviations and harness interruptions, all set or recorded before the affected data). **Development study on the 11 e45-v2 local-arm new-script/scorer tasks the stall was diagnosed on. Not held-out, not pooled with the sealed cohort, no confirmation claim.** No frontier call, no paid API, no publication, no push, no router change.
 
 **Analyzer decision: `promising` (development only).** Stage B (fresh tasks) was not run and needs authorization.
 

@@ -1,6 +1,6 @@
 # E61: does a reasoning budget cut local-lane stalls in the full loop? Protocol DRAFT (private)
 
-Date: 2026-11-30. **Status: draft for the user's review. Not frozen, nothing run, no GPU used.** Follows [E53](e53-results.md) (decision `promising`, replay only), which licensed "a later, separately specified full-loop or fresh-task test". Replaces the open questions in [the E45 stall draft](e45-stall-followup-draft.md) (already superseded by E48/E53). E60 stays deferred; this takes the next free id. It never edits, re-draws or re-scores an e45-v1/v2 row, the sealed cohort (`068b9a2a...`), E48, E52 or E53.
+Date: 2026-11-30. **Status: draft for the user's review. Not frozen, nothing run, no GPU used.** Follows [E53](../publication-2026-11-27/e53/report.md) (decision `promising`, replay only), which licensed "a later, separately specified full-loop or fresh-task test". Replaces the open questions in the E45 stall draft (private source; not included in this release) (already superseded by E48/E53). E60 stays deferred; this takes the next free id. It never edits, re-draws or re-scores an e45-v1/v2 row, the sealed cohort (`068b9a2a...`), E48, E52 or E53.
 
 ## Question
 

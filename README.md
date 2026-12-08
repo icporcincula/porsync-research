@@ -1,5 +1,10 @@
 # Porsync Research
 
+## E61 article alignment and verified link corrections - 2026-12-08
+
+[Existing E61 evidence](docs/small-evals/e61-2026-12-01/stage-b-results.md): Stage B remains `inconclusive_low_baseline`; success 162/180 versus 172/180 with no regression; 7 versus 1 truncations is post-hoc. Corrected six broken historical relative links: four renamed package targets, one E53 public report destination, and one unavailable E45 draft marked private. No numerical evidence, decisions or analyzer changed. Previous released and original-source hashes retained in provenance; private tasks/tests/transcripts stay withheld. No inference or GPU/API use. E39 unresolved follow-ups remain open.
+
+
 ## E66 selected publication - 2026-12-08
 
 [Released package](docs/small-evals/e66-2026-12-08/README.md). Stopped by user decision at 224/256 original Stage B rows: 96 FreeHand and 128 base-harness Patchsmith rows, zero corrective v5 rows. The launcher omitted PS_HARNESS=v5. The final Inkling block and all corrective v5 reruns were unrun after a 400 s server-restart timeout. Descriptive collection accounting only; no comparative claim. Redacted historical methods, compatibility and freeze records, aggregate counts and original hashes are released; private task material and row-level records remain withheld. No new model run, GPU use, paid API or server action for publication. E39 outstanding follow-ups remain unresolved. Earlier preparation/hold wording in source records is historical; this release supersedes it only for the selected artifacts.

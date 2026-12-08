@@ -1,63 +1,87 @@
 {
- "files": {
-  "amendment-1.md": {
-   "original_sources": {
-    "docs/small-evals/e61-amendment-1.md": "9c9988f123c23c1729237a6d60df2e698a40e2a66fb22df615488eb25dd5abf0"
-   },
-   "sha256": "04cd2991d1c95d6b2aa0eeb8a5510d40a02720444bca39647743d97bec19ce40"
+  "files": {
+    "amendment-1.md": {
+      "original_sources": {
+        "docs/small-evals/e61-amendment-1.md": "9c9988f123c23c1729237a6d60df2e698a40e2a66fb22df615488eb25dd5abf0"
+      },
+      "sha256": "8a928f90c65aecd199f5bed909693a3894ea0d4ef167437d9adf92b0ee0d8d71",
+      "previous_release_sha256": "04cd2991d1c95d6b2aa0eeb8a5510d40a02720444bca39647743d97bec19ce40"
+    },
+    "amendment-2.md": {
+      "original_sources": {
+        "docs/small-evals/e61-amendment-2.md": "779e13f537abbcbc2548c42243bccf42d92ec150ffd14f62693385c51664ab67"
+      },
+      "sha256": "0631adbeac3a2c274510afcd64e996a453f5bfabc0cc851f9062a81f9478bdf0"
+    },
+    "analyze.py": {
+      "original_sources": {
+        "scripts/e61_public_analyze.py": "74b529a027adcebdcf0d5396331ce5204aa9b3229a8389aa35a0574a4c4ce06e"
+      },
+      "sha256": "74b529a027adcebdcf0d5396331ce5204aa9b3229a8389aa35a0574a4c4ce06e"
+    },
+    "protocol-draft.md": {
+      "original_sources": {
+        "docs/small-evals/e61-stall-budget-fullloop-protocol-draft.md": "bb18fbe38e7e1b84818aca84285df6871f7616e54b90f000a126f7f72bae07ae"
+      },
+      "sha256": "ccfd1a56ed317b0a5b2aff1fbccb66d1e2a0698a23aad6c06d4ea70467d25456",
+      "previous_release_sha256": "c51f01cdeefe7df9b8e6a85d50060c320f9f5d07f5c38856224b1d5c0e5e284e"
+    },
+    "rows-stage-a.jsonl": {
+      "original_sources": {
+        "tmp/e61/results.jsonl": "692b36e2aa7b2f5986289eb395da89835627b4b8b47282421d9ff230fa32732f"
+      },
+      "sha256": "257fbe47e19f182ec492c606fa708cd300a12ebf86eeb2f3fa6435ed20d27f65"
+    },
+    "rows-stage-b.jsonl": {
+      "original_sources": {
+        "tmp/e61b/rows.jsonl": "2f752f7752bdfc1439a886164e328c9e4560f8cb16d99b2ad50208c3f6700c69"
+      },
+      "sha256": "0a5f2004eb7aa246bed934578d8bb93c86c14cbab93e85b9cc1435390f39f9f0"
+    },
+    "stage-a-proxy-summary.json": {
+      "original_sources": {
+        "tmp/e61/summary.json": "b25ef43fdc6518e0a081896a1f3419944a3c5e5976f76b06b3676550dda94b5d"
+      },
+      "sha256": "a0a5c55176e851f054f71ceefcb215f0a5d77c147c9f3c25c189fde4f9ed44b4"
+    },
+    "stage-a-results.md": {
+      "original_sources": {
+        "docs/small-evals/e61-stage-a-results.md": "91c4b58cd77998ab87df076afa0a8166dfc516804a82674bcd066dcd3e408019"
+      },
+      "sha256": "fd40d5228e6f3493362daa52654c51ed087ef835a40ac7ffda9ce1b53dedaae8",
+      "previous_release_sha256": "44ecd2f3faebde2abf7a8a8d7704bf2ba811f4dc3f0b56e4e8c4a062b5a4c89b"
+    },
+    "stage-b-results.md": {
+      "original_sources": {
+        "docs/small-evals/e61-stage-b-results.md": "249e3f1089c574cd6adb6f85869c09f64dcef315136497f94217e5ab88f9999e"
+      },
+      "sha256": "2671c88878368c9f9ecf32eba0703abf4abafca3d6100d89fba66bb4224145b3",
+      "previous_release_sha256": "d8ce1a016bd1fbd00938a3c7096cf2640eb8315dd411bb712f2838e91df07c28"
+    }
   },
-  "amendment-2.md": {
-   "original_sources": {
-    "docs/small-evals/e61-amendment-2.md": "779e13f537abbcbc2548c42243bccf42d92ec150ffd14f62693385c51664ab67"
-   },
-   "sha256": "0631adbeac3a2c274510afcd64e996a453f5bfabc0cc851f9062a81f9478bdf0"
-  },
-  "analyze.py": {
-   "original_sources": {
-    "scripts/e61_public_analyze.py": "74b529a027adcebdcf0d5396331ce5204aa9b3229a8389aa35a0574a4c4ce06e"
-   },
-   "sha256": "74b529a027adcebdcf0d5396331ce5204aa9b3229a8389aa35a0574a4c4ce06e"
-  },
-  "protocol-draft.md": {
-   "original_sources": {
-    "docs/small-evals/e61-stall-budget-fullloop-protocol-draft.md": "bb18fbe38e7e1b84818aca84285df6871f7616e54b90f000a126f7f72bae07ae"
-   },
-   "sha256": "c51f01cdeefe7df9b8e6a85d50060c320f9f5d07f5c38856224b1d5c0e5e284e"
-  },
-  "rows-stage-a.jsonl": {
-   "original_sources": {
-    "tmp/e61/results.jsonl": "692b36e2aa7b2f5986289eb395da89835627b4b8b47282421d9ff230fa32732f"
-   },
-   "sha256": "257fbe47e19f182ec492c606fa708cd300a12ebf86eeb2f3fa6435ed20d27f65"
-  },
-  "rows-stage-b.jsonl": {
-   "original_sources": {
-    "tmp/e61b/rows.jsonl": "2f752f7752bdfc1439a886164e328c9e4560f8cb16d99b2ad50208c3f6700c69"
-   },
-   "sha256": "0a5f2004eb7aa246bed934578d8bb93c86c14cbab93e85b9cc1435390f39f9f0"
-  },
-  "stage-a-proxy-summary.json": {
-   "original_sources": {
-    "tmp/e61/summary.json": "b25ef43fdc6518e0a081896a1f3419944a3c5e5976f76b06b3676550dda94b5d"
-   },
-   "sha256": "a0a5c55176e851f054f71ceefcb215f0a5d77c147c9f3c25c189fde4f9ed44b4"
-  },
-  "stage-a-results.md": {
-   "original_sources": {
-    "docs/small-evals/e61-stage-a-results.md": "91c4b58cd77998ab87df076afa0a8166dfc516804a82674bcd066dcd3e408019"
-   },
-   "sha256": "44ecd2f3faebde2abf7a8a8d7704bf2ba811f4dc3f0b56e4e8c4a062b5a4c89b"
-  },
-  "stage-b-results.md": {
-   "original_sources": {
-    "docs/small-evals/e61-stage-b-results.md": "249e3f1089c574cd6adb6f85869c09f64dcef315136497f94217e5ab88f9999e"
-   },
-   "sha256": "d8ce1a016bd1fbd00938a3c7096cf2640eb8315dd411bb712f2838e91df07c28"
+  "transformations": [
+    "rows reduced to outcome, count and timing fields (no hidden-suite output tails, notes, error text, file lists, machine paths, memory/GPU samples or timestamps)",
+    "task ids are the e45-v2 (stage A) and E57 (stage B) task ids; task sources, hidden tests, transcripts and the proxy log withheld",
+    "local server-script paths generalized in the documents; LF line endings"
+  ],
+  "link_correction_2026_12_08": {
+    "verified_errors": 6,
+    "changes": {
+      "amendment-1.md": {
+        "(e61-stall-budget-fullloop-protocol-draft.md)": "(protocol-draft.md)"
+      },
+      "stage-a-results.md": {
+        "(e61-stall-budget-fullloop-protocol-draft.md)": "(protocol-draft.md)",
+        "(e61-amendment-1.md)": "(amendment-1.md)"
+      },
+      "stage-b-results.md": {
+        "(e61-amendment-2.md)": "(amendment-2.md)"
+      },
+      "protocol-draft.md": {
+        "(e53-results.md)": "(../publication-2026-11-27/e53/report.md)",
+        "[the E45 stall draft](e45-stall-followup-draft.md)": "the E45 stall draft (private source; not included in this release)"
+      }
+    },
+    "limits": "Link destinations only; numerical content, decisions, amendments and original-source hashes unchanged."
   }
- },
- "transformations": [
-  "rows reduced to outcome, count and timing fields (no hidden-suite output tails, notes, error text, file lists, machine paths, memory/GPU samples or timestamps)",
-  "task ids are the e45-v2 (stage A) and E57 (stage B) task ids; task sources, hidden tests, transcripts and the proxy log withheld",
-  "local server-script paths generalized in the documents; LF line endings"
- ]
 }

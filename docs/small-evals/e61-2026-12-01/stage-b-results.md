@@ -1,6 +1,6 @@
 # E61 stage B: reasoning budget on the frozen E57 pool (private)
 
-Run 2026-12-01 06:35 to 17:09 on the shared RTX 5060 Ti, local models only, E57 harness and sealed suites, current Patchsmith checkout (`5984826`). Protocol: [amendment 2](e61-amendment-2.md) (set before any request). 360 attempts: 90 tasks x 2 arms x 2 repeats, block order C1, B1, B2, C2. All 360 have rows. No frontier call, no paid API, no push, no publication, no router change.
+Run 2026-12-01 06:35 to 17:09 on the shared RTX 5060 Ti, local models only, E57 harness and sealed suites, current Patchsmith checkout (`5984826`). Protocol: [amendment 2](amendment-2.md) (set before any request). 360 attempts: 90 tasks x 2 arms x 2 repeats, block order C1, B1, B2, C2. All 360 have rows. No frontier call, no paid API, no push, no publication, no router change.
 
 **Pre-registered decision: `inconclusive_low_baseline`.** The stock arm had only 1 stall attempt in the 40 pre-declared primary tasks (new_script and scorer_summary_repair), under the 6 the rule needs. The rule therefore says nothing about the budget on those families, and neither confirms nor refutes it.
 

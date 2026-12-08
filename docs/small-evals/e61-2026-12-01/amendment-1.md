@@ -1,6 +1,6 @@
 # E61 amendment 1: stage A decisions and freeze (private)
 
-Date: 2026-11-30, before any model request. The user went to sleep and said to do what is best for each step, unattended for about 8 hours. That settles the five open decisions in [the draft](e61-stall-budget-fullloop-protocol-draft.md) as follows, and authorizes the GPU time for **stage A only**. Nothing else is authorized: no stage B, no publication, no push, no paid API, no router change.
+Date: 2026-11-30, before any model request. The user went to sleep and said to do what is best for each step, unattended for about 8 hours. That settles the five open decisions in [the draft](protocol-draft.md) as follows, and authorizes the GPU time for **stage A only**. Nothing else is authorized: no stage B, no publication, no push, no paid API, no router change.
 
 1. Stage A on the 11 seen e45-v2 local-arm new-script/scorer tasks (development result, never pooled with the sealed cohort).
 2. Arm B = stock server plus startup `--reasoning-budget 2048` (`budget server script`); arm C = `stock server script`. No per-request arm, no harness change.
