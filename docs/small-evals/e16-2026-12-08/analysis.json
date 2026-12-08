@@ -1,0 +1,71 @@
+{
+  "status": "exploratory_null_no_confirmatory_freeze",
+  "human_scorer_audit": "outstanding",
+  "local_top5_hits": {
+    "B": 31,
+    "D": 27,
+    "DQ": 28,
+    "DS": 28,
+    "G": 29,
+    "J": 27,
+    "K": 30,
+    "M": 26,
+    "ORA": 20,
+    "S": 24,
+    "X": 26
+  },
+  "function_denominator": 50,
+  "reading_proxies": {
+    "D": {
+      "average_tool_output_characters_rounded": 23910,
+      "average_prompt_tokens_including_replays_rounded": 86610
+    },
+    "G": {
+      "average_tool_output_characters_rounded": 20395,
+      "average_prompt_tokens_including_replays_rounded": 73309
+    }
+  },
+  "frontier": {
+    "full-g": {
+      "attempts": 51,
+      "function_tasks": 50,
+      "function_top5_hits": 47
+    },
+    "full-s": {
+      "attempts": 51,
+      "function_tasks": 50,
+      "function_top5_hits": 48
+    },
+    "full-d": {
+      "attempts": 51,
+      "function_tasks": 50,
+      "function_top5_hits": 46
+    },
+    "full-ds": {
+      "attempts": 51,
+      "function_tasks": 50,
+      "function_top5_hits": 48
+    },
+    "rep-g": {
+      "attempts": 20,
+      "function_tasks": 19,
+      "function_top5_hits": 16
+    },
+    "rep-d": {
+      "attempts": 20,
+      "function_tasks": 19,
+      "function_top5_hits": 17
+    }
+  },
+  "repeat": {
+    "g": {
+      "function_tasks": 19,
+      "function_at1_score_changes": 3
+    },
+    "d": {
+      "function_tasks": 19,
+      "function_at1_score_changes": 2
+    }
+  },
+  "limits": "Saved aggregate accounting only; distinct-output-token endpoint unavailable; no arm ranking or independent rescoring."
+}

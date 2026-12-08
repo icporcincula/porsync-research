@@ -1,0 +1,7 @@
+# Attribution, rights review and exclusions — 2026-12-08
+
+SWE-bench Lite is by the SWE-bench authors (Jimenez et al.). Reviewed the official [SWE-bench MIT license](https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE), [repository README](https://github.com/SWE-bench/SWE-bench/blob/main/README.md) and [Lite dataset card](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/blob/main/README.md). The inspected card does not separately state a license for every collected issue and patch. The upstream software license is not treated here as blanket clearance for underlying third-party repository or issue content.
+
+This package redistributes no problem statements, hints, repository sources, gold/test patches, source inventories, descriptions or model responses. It contains the author's reports, selected method/configuration summaries, numeric aggregates and original scoring/analysis scripts with synthetic unit cases. The third-party inputs must be obtained from their owners under their own terms for any future reproduction, with a separate rights review. No model weights or third-party binaries are supplied.
+
+Credit: Qwen team; Anthropic for Sonnet 5.5; SWE-bench authors and the matplotlib, Sphinx and pytest contributors; Aider's repo-map idea; Xerj authors; Jedi and DuckDB authors; lexical BM25 and Python AST tooling. Mentioned tools are treatments, not endorsements or reproduced vendor benchmarks.

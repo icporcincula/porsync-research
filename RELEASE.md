@@ -1,5 +1,10 @@
 # Public evidence release - 2026-11-16
 
+## E16 exploratory navigation release — 2026-12-08
+
+[Selected package](docs/small-evals/e16-2026-12-08/README.md): 11 local arms and four frontier controls complete; fresh dictionary 27/50 versus grep/glob 29/50 top-five function hits. Exploratory null, no confirmatory freeze, human scorer audit and description validation outstanding. Available reading proxies do not support the proposed saving; exact distinct-output-token metric unavailable. Reports, historical methods digest, selected configuration, aggregates, analyzer, own scorer/synthetic tests and provenance are released. No task text, gold patches, source snapshots, submissions or raw traces; no independent rescoring or inference reproduction. No new model/GPU/API use. E39 unresolved follow-ups remain open.
+
+
 ## E61 article alignment and verified link corrections - 2026-12-08
 
 [Existing E61 evidence](docs/small-evals/e61-2026-12-01/stage-b-results.md): Stage B remains `inconclusive_low_baseline`; success 162/180 versus 172/180 with no regression; 7 versus 1 truncations is post-hoc. Corrected six broken historical relative links: four renamed package targets, one E53 public report destination, and one unavailable E45 draft marked private. No numerical evidence, decisions or analyzer changed. Previous released and original-source hashes retained in provenance; private tasks/tests/transcripts stay withheld. No inference or GPU/API use. E39 unresolved follow-ups remain open.
