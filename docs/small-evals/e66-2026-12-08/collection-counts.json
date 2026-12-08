@@ -1,0 +1,71 @@
+{
+  "study": "E66",
+  "status": "stopped_by_user",
+  "claim": "no_comparative_claim",
+  "planned_original_rows": 256,
+  "recorded_original_rows": 224,
+  "missing_original_rows": 32,
+  "freehand_recorded_rows": 96,
+  "patchsmith_base_recorded_rows": 128,
+  "patchsmith_v5_recorded_rows": 0,
+  "restart_timeout_s": 400,
+  "cells": [
+    {
+      "model": "bonsai",
+      "recorded_harness": "freehand",
+      "repeat": 1,
+      "rows": 32,
+      "effective_harness": "freehand"
+    },
+    {
+      "model": "bonsai",
+      "recorded_harness": "freehand",
+      "repeat": 2,
+      "rows": 32,
+      "effective_harness": "freehand"
+    },
+    {
+      "model": "bonsai",
+      "recorded_harness": "patchsmith",
+      "repeat": 1,
+      "rows": 32,
+      "effective_harness": "patchsmith_base"
+    },
+    {
+      "model": "bonsai",
+      "recorded_harness": "patchsmith",
+      "repeat": 2,
+      "rows": 32,
+      "effective_harness": "patchsmith_base"
+    },
+    {
+      "model": "inkling",
+      "recorded_harness": "freehand",
+      "repeat": 1,
+      "rows": 32,
+      "effective_harness": "freehand"
+    },
+    {
+      "model": "inkling",
+      "recorded_harness": "patchsmith",
+      "repeat": 1,
+      "rows": 32,
+      "effective_harness": "patchsmith_base"
+    },
+    {
+      "model": "inkling",
+      "recorded_harness": "patchsmith",
+      "repeat": 2,
+      "rows": 32,
+      "effective_harness": "patchsmith_base"
+    }
+  ],
+  "missing_cell": {
+    "model": "inkling",
+    "harness": "freehand",
+    "repeat": 2,
+    "rows": 32
+  },
+  "basis": "Aggregate counts recomputed offline from withheld saved rows; stopped status and harness identity from the freeze record. No outcome/timing comparison computed.",
+  "denominator_note": "256 is the original matrix, not original rows plus the planned corrective 128-row v5 rerun."
+}

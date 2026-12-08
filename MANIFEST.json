@@ -1443,11 +1443,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "b665b09468003de56f9f02560bc45b60fdfac83c305641bedb197e4187a9c62e"
+      "sha256": "2c143c146986b327cb34f44a4bd32bbcb9a49fa6fff78c0b3a07fbc7abe445b3"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "f36340f9984896bb408a42ecf0c234a854db189b9d59b1aa29402fa7c3a59f47"
+      "sha256": "f394f6e079208625a86c5756cf2fb1dc69df73359cde9e9074620ea38979e390"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -2324,6 +2324,34 @@
     {
       "path": "docs/small-evals/e64-2026-12-02/runner-method.md",
       "sha256": "96a395cc34aa0791c44739013e46321418fc38928d02deb01ea18ff10a1b580c"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/README.md",
+      "sha256": "53de824776b30dab1b376b38ced7f1f98ca715b7e6f9696aaea8ea870c30ae07"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/collection-counts.json",
+      "sha256": "127061dd78d6f8dc8b1eb478bf3482475ce3d299856406f9c74ef83445266542"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/protocol-draft.md",
+      "sha256": "a7e064869fe92906484149ab65f0842bbc5770cd34d703d01199f88f643646f4"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/provenance.json",
+      "sha256": "b0de063755610b2e483e488add786110353691058b5ce0e4b4b6b54f348c9a56"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/stage-a-compatibility.md",
+      "sha256": "afec939eda395eb829720b2484ed0f74002c6b53088d91f281ef79366b8b84a6"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/stage-b-freeze-record.md",
+      "sha256": "c4ab58170ce1c98edfb337d5dcc2f5f66dd146e74cdb18a839f1a3dbb888d51a"
+    },
+    {
+      "path": "docs/small-evals/e66-2026-12-08/verify.py",
+      "sha256": "dc56efc35422b799925f1a288bd3b1f57938dd448c57e309b26c7a55b3a99be6"
     },
     {
       "path": "docs/small-evals/e67-2026-12-08/README.md",
@@ -3405,6 +3433,22 @@
         "README.md",
         "RELEASE.md"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "study": "E66",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/e66-2026-12-08/collection-counts.json",
+        "docs/small-evals/e66-2026-12-08/protocol-draft.md",
+        "docs/small-evals/e66-2026-12-08/provenance.json",
+        "docs/small-evals/e66-2026-12-08/README.md",
+        "docs/small-evals/e66-2026-12-08/stage-a-compatibility.md",
+        "docs/small-evals/e66-2026-12-08/stage-b-freeze-record.md",
+        "docs/small-evals/e66-2026-12-08/verify.py",
+        "README.md",
+        "RELEASE.md"
+      ]
     }
   ],
   "e39_b0_local_draft": {
@@ -4008,5 +4052,12 @@
     "provenance": "docs/small-evals/e67-2026-12-08/provenance.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "Compatibility and development evidence for Qwen4-35B-A3B on Niko1221's Strata engine on one 16 GB card. IQ2_XXS fits; IQ3_XXS is partial. Stage C stopped at 34/36; the fresh low-reasoning 32K gate failed at 35/36. Later user-authorized calculator and self-compaction stages are separate development records, not repairs of those gates. Selected stage summaries, scores, rules and hashes disclose stopped/unrun work; no 1M result or capacity maximum is claimed. This evaluates this engine/quantization/gate setup, not Qwen4 generally. Private prompts, inputs, sealed keys, traces, paths, models and binaries are withheld."
+  },
+  "e66_release_2026_12_08": {
+    "package": "docs/small-evals/e66-2026-12-08",
+    "date": "2026-12-08",
+    "provenance": "docs/small-evals/e66-2026-12-08/provenance.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "Stopped by user decision at 224/256 original Stage B rows: 96 FreeHand and 128 base-harness Patchsmith rows, zero corrective v5 rows. The launcher omitted PS_HARNESS=v5. The final Inkling block and all corrective v5 reruns were unrun after a 400 s server-restart timeout. Descriptive collection accounting only; no comparative claim. Redacted historical methods, compatibility and freeze records, aggregate counts and original hashes are released; private task material and row-level records remain withheld."
   }
 }

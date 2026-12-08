@@ -1,0 +1,110 @@
+{
+  "study": "E66",
+  "prepared_date": "2026-12-08",
+  "publication_status": "local_preparation_only",
+  "sources": [
+    {
+      "source": "docs/small-evals/e66-freehand-local-harness-protocol-draft.md",
+      "source_sha256": "f35b77cf23a6f9e46b1863c3ed845de3e304e8d4f01c4737f11aab16968bd838",
+      "released_path": "protocol-draft.md",
+      "transformations": [
+        "UTF-8/LF; current stopped-study banner added; historical unfrozen status retained",
+        "Private companion links, authoring-prompt filename and stale-checkout operational handoff omitted/generalized",
+        "No task prompts, fixtures, code, hidden tests, solutions or third-party assets selected"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66-stage-a-compatibility-2026-12-03.md",
+      "source_sha256": "c648c74c56100e4a1bed64f514e4f5baa4a5062d847bedeed90a808c8ecba112",
+      "released_path": "stage-a-compatibility.md",
+      "transformations": [
+        "UTF-8/LF; current stopped-study banner added; development-only status retained",
+        "Synthetic fixture filename/defect detail, private backup and raw-store paths removed",
+        "Historical compatibility numbers retained verbatim; no raw inputs or traces released"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66-stage-b-freeze-record.md",
+      "source_sha256": "f99b5033bb9165932049c63825d947c88dcc01074f8429ab2efcea28fcdddb7a",
+      "released_path": "stage-b-freeze-record.md",
+      "transformations": [
+        "UTF-8/LF; current stopped-study banner added; original chronology/amendments retained",
+        "Private task IDs, pool implementation filenames/paths, raw-store paths and unavailable companion links generalized",
+        "Pool/source hash shorthand omitted; selected runtime hashes retained as historically recorded, not newly verified pins",
+        "No row outcomes, task content, authoring prompts, hidden tests, fixtures or solutions released"
+      ]
+    },
+    {
+      "source": "[private Stage B row store]/results.jsonl",
+      "source_sha256": "ff15d056057c99eafece01fdb32d7159de635d98f2596708aad343f780f7532f",
+      "released_path": "collection-counts.json",
+      "transformations": [
+        "Aggregate model/harness/repeat row counts only; recorded patchsmith label qualified as base harness using freeze record",
+        "All task IDs, outcomes, tokens, timings, tails, violations, paths and row-level records withheld",
+        "Missing cell/denominators derived from frozen 256-row matrix; no success rates or comparative analysis"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66h-authoring-notes.md",
+      "source_sha256": "71fc7e82182bc8533c23e977cbc7272cb2115f9310f44cdf0dab1a2a3f6f9aed",
+      "released_path": null,
+      "transformations": [
+        "Consulted for status/privacy review only; entire source withheld; no authoring prompts or task-specific information exported"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66-e67-handoff-2026-12-05.md",
+      "source_sha256": "76af43b832e9df31b8a37337e77dd0369408f561e4cbb43158d9552c9b1757f8",
+      "released_path": null,
+      "transformations": [
+        "Consulted for status/privacy review only; entire source withheld; no authoring prompts or task-specific information exported"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66-codex-prompt-30-author-32-tasks.md",
+      "source_sha256": "4a6b71f425d81ab7905e2e6d9d71e035bc5a755bfd94cca5a4a3034c2c620733",
+      "released_path": null,
+      "transformations": [
+        "Consulted for status/privacy review only; entire source withheld; no authoring prompts or task-specific information exported"
+      ]
+    },
+    {
+      "source": "docs/small-evals/e66-codex-prompt-31-author-harder-pool.md",
+      "source_sha256": "ee4534d5d39637503c29571eb417f81c7b26e831dcaf73746dc74c0dfe0af51c",
+      "released_path": null,
+      "transformations": [
+        "Consulted for status/privacy review only; entire source withheld; no authoring prompts or task-specific information exported"
+      ]
+    }
+  ],
+  "source_status": "Current private working-tree bytes; some sources uncommitted. Hashes are not runtime snapshots.",
+  "released_files": [
+    {
+      "path": "collection-counts.json",
+      "sha256": "127061dd78d6f8dc8b1eb478bf3482475ce3d299856406f9c74ef83445266542"
+    },
+    {
+      "path": "protocol-draft.md",
+      "sha256": "a7e064869fe92906484149ab65f0842bbc5770cd34d703d01199f88f643646f4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "53de824776b30dab1b376b38ced7f1f98ca715b7e6f9696aaea8ea870c30ae07"
+    },
+    {
+      "path": "stage-a-compatibility.md",
+      "sha256": "afec939eda395eb829720b2484ed0f74002c6b53088d91f281ef79366b8b84a6"
+    },
+    {
+      "path": "stage-b-freeze-record.md",
+      "sha256": "c4ab58170ce1c98edfb337d5dcc2f5f66dd146e74cdb18a839f1a3dbb888d51a"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "dc56efc35422b799925f1a288bd3b1f57938dd448c57e309b26c7a55b3a99be6"
+    }
+  ],
+  "self_hash": "provenance.json is hashed by the proposed root MANIFEST entry; not self-hashed here.",
+  "privacy_review": "Human-selected record text and count fields only. Private task material, authoring prompts and all row-level fields excluded. No third-party assets redistributed.",
+  "reproduction_limit": "Only selected file identity and collection arithmetic; no inference reproduction, independent rescoring or comparative analysis."
+}

@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## E66 selected publication - 2026-12-08
+
+[Released package](docs/small-evals/e66-2026-12-08/README.md). Stopped by user decision at 224/256 original Stage B rows: 96 FreeHand and 128 base-harness Patchsmith rows, zero corrective v5 rows. The launcher omitted PS_HARNESS=v5. The final Inkling block and all corrective v5 reruns were unrun after a 400 s server-restart timeout. Descriptive collection accounting only; no comparative claim. Redacted historical methods, compatibility and freeze records, aggregate counts and original hashes are released; private task material and row-level records remain withheld. No new model run, GPU use, paid API or server action for publication. E39 outstanding follow-ups remain unresolved. Earlier preparation/hold wording in source records is historical; this release supersedes it only for the selected artifacts.
+
 ## E67 selected publication - 2026-12-08
 
 [Released package](docs/small-evals/e67-2026-12-08/README.md). Compatibility and development evidence for Qwen4-35B-A3B on Niko1221's Strata engine on one 16 GB card. IQ2_XXS fits; IQ3_XXS is partial. Stage C stopped at 34/36; the fresh low-reasoning 32K gate failed at 35/36. Later user-authorized calculator and self-compaction stages are separate development records, not repairs of those gates. Selected stage summaries, scores, rules and hashes disclose stopped/unrun work; no 1M result or capacity maximum is claimed. This evaluates this engine/quantization/gate setup, not Qwen4 generally. Private prompts, inputs, sealed keys, traces, paths, models and binaries are withheld. No new model run, GPU use, paid API or server action for publication. E39 outstanding follow-ups remain unresolved. Earlier preparation/hold wording in source records is historical; this release supersedes it only for the selected artifacts.
