@@ -1443,11 +1443,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "39631f26a35c6610e574c34fe39e4978912ca8f3795ec9af478eafd63efa24b3"
+      "sha256": "c331bd081c3aa15d4d26f3e782f947198aa8d53f09a29ecb58c1c5f48b237134"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "e7f71ba7225d1817990ee65e8454835dcdb090a6b04e47083db8b3ec164432e7"
+      "sha256": "3a54906afc541823d46883102b8bce4ee15972d5447e7d3c31750183a50832bd"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -2326,6 +2326,74 @@
       "sha256": "96a395cc34aa0791c44739013e46321418fc38928d02deb01ea18ff10a1b580c"
     },
     {
+      "path": "docs/small-evals/e68-2026-12-08/FILES.json",
+      "sha256": "255f7cdc7b381f9803931aa5979adb1f5783de090840b3dd435ad9968e4480b4"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/PROVENANCE.json",
+      "sha256": "80e5a88ca201b5854d66b364b9ec89530968a3385f2cb48b656202d93e31fb76"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/README.md",
+      "sha256": "2bd5fbcb76caadcecc8393f354d416c454d8674e0589fa8c4d72922b99879795"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/brief-statistics.json",
+      "sha256": "954861ced002a79add675cddc37b2de1db005c0785f4120a868cda0450f41d19"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase2/analysis.json",
+      "sha256": "25716ce1dc924642d079f2dd3d35f95824ad4db646c36c94fe94dc8b4ef2aa35"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase2/plan.json",
+      "sha256": "8634e37b8e0ed9a6a60f9299e532151eceeb9f62781154ac6e19152f25eef722"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase2/rows.jsonl",
+      "sha256": "76b8c0806170fd1a16e4b542d3f7311caeb8fd09e1b08a94b31af488d2a55ee6"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase2/summary.json",
+      "sha256": "f53658a664c0dac0b643ce0e13e5c6607fcb6d0e479bba98dd2aa71348c6ff42"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase2/verdicts.json",
+      "sha256": "dfbf186046f7abda922bde431c8ee1ad4764b3be34ac749c6bdfa9cead118235"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase3/analysis.json",
+      "sha256": "32a7d7fa18c5cbd9ca46db287a77656c9b1d58903ac937a5c4a3cf1d4e9b59ea"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase3/plan.json",
+      "sha256": "d8a521d39e12c8ce699d4f99810b2788c0e09b610afbff7d6d606f5b90056a58"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase3/rows.jsonl",
+      "sha256": "e044cad1ca69412463c7bfe820d9d3164c3ec17ec9e364aad590c8217b1723a8"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/phase3/summary.json",
+      "sha256": "14304733a650adcebedfcae04b72b8380af9a3a7a8878e4c7f995804597c3343"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/results.md",
+      "sha256": "f4a31a347a052715f4c7ab283cfb61519dafb68a553828348f9bd89874ddf171"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/scripts/e68_analyze.py",
+      "sha256": "41b7f1d57970eeab6f05ed8371680b287fe78806852f67a59b36b56f5f2d6f19"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/source-verification.json",
+      "sha256": "30f625eacc0ee0cea40d7c8000902489a83a723874bf89bf01add8e6f67344af"
+    },
+    {
+      "path": "docs/small-evals/e68-2026-12-08/verify.py",
+      "sha256": "7e4d40326aa0b37a9112d32524cadc6720604734b955b2843c5a748be06bf899"
+    },
+    {
       "path": "docs/small-evals/publication-2026-11-27/PROVENANCE.json",
       "sha256": "59ee2ce2ebe9137e26611fe87f80445fd240005c9932dae0212edf3498e06dac"
     },
@@ -3182,6 +3250,32 @@
         "README.md",
         "RELEASE.md"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "study": "E68",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/e68-2026-12-08/brief-statistics.json",
+        "docs/small-evals/e68-2026-12-08/FILES.json",
+        "docs/small-evals/e68-2026-12-08/phase2/analysis.json",
+        "docs/small-evals/e68-2026-12-08/phase2/plan.json",
+        "docs/small-evals/e68-2026-12-08/phase2/rows.jsonl",
+        "docs/small-evals/e68-2026-12-08/phase2/summary.json",
+        "docs/small-evals/e68-2026-12-08/phase2/verdicts.json",
+        "docs/small-evals/e68-2026-12-08/phase3/analysis.json",
+        "docs/small-evals/e68-2026-12-08/phase3/plan.json",
+        "docs/small-evals/e68-2026-12-08/phase3/rows.jsonl",
+        "docs/small-evals/e68-2026-12-08/phase3/summary.json",
+        "docs/small-evals/e68-2026-12-08/PROVENANCE.json",
+        "docs/small-evals/e68-2026-12-08/README.md",
+        "docs/small-evals/e68-2026-12-08/results.md",
+        "docs/small-evals/e68-2026-12-08/scripts/e68_analyze.py",
+        "docs/small-evals/e68-2026-12-08/source-verification.json",
+        "docs/small-evals/e68-2026-12-08/verify.py",
+        "README.md",
+        "RELEASE.md"
+      ]
     }
   ],
   "e39_b0_local_draft": {
@@ -3771,5 +3865,12 @@
       }
     ],
     "limits": "Stage 3 and 4 not re-scorable from the public repo. Closed by user decision with natural recovery unobserved and no calibrated health gate. No model run for publication."
+  },
+  "e68_release_2026_12_08": {
+    "package": "docs/small-evals/e68-2026-12-08",
+    "date": "2026-12-08",
+    "provenance": "docs/small-evals/e68-2026-12-08/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "One repeat, 32 hidden-test tasks. Bonsai alone/template/Qwen4 brief: 19/15/25 of 32; Qwen4 alone/frozen brief: 14/26 of 32. Model-written brief contrasts clear the frozen lift rule; the template and same-brief implementer contrasts are inconclusive. All 32 reviews said PASS, including seven hidden-test failures; revision never ran. Cross-phase comparisons are descriptive, samplers differ, and intervals are wide. Reduced rows, plans, summaries, offline analysis and original hashes are released; task material, brief text, patches and transcripts stay private. The local baseline decision is Qwen4 on Basalt writing a brief then implementing; this is not a general ranking or equivalence result. Separate from the unrun E68 Buun lead."
   }
 }

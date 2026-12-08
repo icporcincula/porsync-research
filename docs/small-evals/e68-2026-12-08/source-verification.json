@@ -1,0 +1,42 @@
+{
+  "driver_hashes": [
+    {
+      "phase": 2,
+      "source": "scripts/e68_phase2.py",
+      "sha256": "5a11bc72f5ff6e023749eaec631f03c0ac5b73100ec9b924723a799935d6c759",
+      "matches_frozen_plan": true
+    },
+    {
+      "phase": 2,
+      "source": "scripts/e68_pilot.py",
+      "sha256": "3bb22c29b18ae62e325fbddeaac0c371afb5f7dfa8ede067823e230cf4440119",
+      "matches_frozen_plan": true
+    },
+    {
+      "phase": 2,
+      "source": "scripts/e52_run.py",
+      "sha256": "d33bf862d071dde8ff14bcf65520c0360c26b7756fb50f69b6eb6d74b2521116",
+      "matches_frozen_plan": true
+    },
+    {
+      "phase": 3,
+      "source": "scripts/e68_phase3.py",
+      "sha256": "ea02b8f6fee9ddb89fce2aca06947811ac5f8b983a973440d2f503f68bdbc0d0",
+      "matches_frozen_plan": true
+    },
+    {
+      "phase": 3,
+      "source": "scripts/e68_pilot.py",
+      "sha256": "3bb22c29b18ae62e325fbddeaac0c371afb5f7dfa8ede067823e230cf4440119",
+      "matches_frozen_plan": true
+    },
+    {
+      "phase": 3,
+      "source": "scripts/e52_run.py",
+      "sha256": "d33bf862d071dde8ff14bcf65520c0360c26b7756fb50f69b6eb6d74b2521116",
+      "matches_frozen_plan": true
+    }
+  ],
+  "phase2_summary_pin_matches": true,
+  "brief_pins_verified": 32
+}

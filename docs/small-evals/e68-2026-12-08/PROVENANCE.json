@@ -1,0 +1,337 @@
+{
+  "study": "E68 coding brief study; unrelated E68 Buun lead remains unrun and excluded",
+  "prepared": "2026-12-08",
+  "source_state": "Selected local uncommitted source records and external run artifacts; no private history exported",
+  "sources": [
+    {
+      "source": "[private phase2 store]/plan.json",
+      "source_sha256": "481d9cc170d5bd754ba6064ad79a463d9c05b33ed558687f57eeaba252462e2e",
+      "released_path": "phase2/plan.json",
+      "transformation": "JSON reserialized UTF-8/LF; absolute model paths and private pool artifact paths generalized; settings, order and hash values unchanged",
+      "released_sha256": "8634e37b8e0ed9a6a60f9299e532151eceeb9f62781154ac6e19152f25eef722"
+    },
+    {
+      "source": "[private phase2 store]/rows.jsonl",
+      "source_sha256": "8373f96bfe8ff07afa47c617f497a5f011b24af07966d21643100a5afe776de7",
+      "released_path": "phase2/rows.jsonl",
+      "transformation": "Explicit field allowlist; removed attempt IDs, raw arm aliases, free-text note/reason/status/setup_error, file names, violation details, hidden test output, absolute/embedded private paths and UTC timestamps; retained labels, task IDs, sequence, timing, usage and counters unchanged",
+      "released_sha256": "76b8c0806170fd1a16e4b542d3f7311caeb8fd09e1b08a94b31af488d2a55ee6"
+    },
+    {
+      "source": "[private phase2 store]/summary.json",
+      "source_sha256": "37db61c0cb043aaaaa754d0f13cf9e7df9010e15f9d3618b8e24a9853f839f7b",
+      "released_path": "phase2/summary.json",
+      "transformation": "JSON reserialized UTF-8/LF; values unchanged; aggregate speed metrics are saved observations, not reconstructed from logs",
+      "released_sha256": "f53658a664c0dac0b643ce0e13e5c6607fcb6d0e479bba98dd2aa71348c6ff42"
+    },
+    {
+      "source": "[private phase2 store]/analysis.json",
+      "source_sha256": "25716ce1dc924642d079f2dd3d35f95824ad4db646c36c94fe94dc8b4ef2aa35",
+      "released_path": "phase2/analysis.json",
+      "transformation": "JSON reserialized UTF-8/LF; values unchanged; aggregate speed metrics are saved observations, not reconstructed from logs",
+      "released_sha256": "25716ce1dc924642d079f2dd3d35f95824ad4db646c36c94fe94dc8b4ef2aa35"
+    },
+    {
+      "source": "[private phase2 store]/verdicts.json",
+      "source_sha256": "f342a83483188ed8abfcbe614fc4995be3ef8c36d810a1761e81e051cbe12dc4",
+      "released_path": "phase2/verdicts.json",
+      "transformation": "Retained task IDs and verdict labels; reviewer text replaced by withholding marker; UTF-8/LF",
+      "released_sha256": "dfbf186046f7abda922bde431c8ee1ad4764b3be34ac749c6bdfa9cead118235"
+    },
+    {
+      "source": "[private phase3 store]/plan.json",
+      "source_sha256": "d21f09b2885b15e4f7ae02f03bdfab98ed2f19cba140091e7c315ec3fa124119",
+      "released_path": "phase3/plan.json",
+      "transformation": "JSON reserialized UTF-8/LF; absolute model paths and private pool artifact paths generalized; settings, order and hash values unchanged",
+      "released_sha256": "d8a521d39e12c8ce699d4f99810b2788c0e09b610afbff7d6d606f5b90056a58"
+    },
+    {
+      "source": "[private phase3 store]/rows.jsonl",
+      "source_sha256": "b075585ce9fe2badbbba0bfad32702abee6fbb9d3614f851562eca73aec8585e",
+      "released_path": "phase3/rows.jsonl",
+      "transformation": "Explicit field allowlist; removed attempt IDs, raw arm aliases, free-text note/reason/status/setup_error, file names, violation details, hidden test output, absolute/embedded private paths and UTC timestamps; retained labels, task IDs, sequence, timing, usage and counters unchanged",
+      "released_sha256": "e044cad1ca69412463c7bfe820d9d3164c3ec17ec9e364aad590c8217b1723a8"
+    },
+    {
+      "source": "[private phase3 store]/summary.json",
+      "source_sha256": "5fe678cbe0ac62b52961a53d9f2fceb9290aabd85ebaa52b2c7aef7cff568107",
+      "released_path": "phase3/summary.json",
+      "transformation": "JSON reserialized UTF-8/LF; values unchanged; aggregate speed metrics are saved observations, not reconstructed from logs",
+      "released_sha256": "14304733a650adcebedfcae04b72b8380af9a3a7a8878e4c7f995804597c3343"
+    },
+    {
+      "source": "[private phase3 store]/analysis.json",
+      "source_sha256": "32a7d7fa18c5cbd9ca46db287a77656c9b1d58903ac937a5c4a3cf1d4e9b59ea",
+      "released_path": "phase3/analysis.json",
+      "transformation": "JSON reserialized UTF-8/LF; values unchanged; aggregate speed metrics are saved observations, not reconstructed from logs",
+      "released_sha256": "32a7d7fa18c5cbd9ca46db287a77656c9b1d58903ac937a5c4a3cf1d4e9b59ea"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-agility-relay-drop-leg.md",
+      "source_sha256": "f2652e6c5348958cc8c2c6145a557d60197da35f9cf70aaa074eb4bec386f560",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-agility-reset-gates.md",
+      "source_sha256": "6d61481946e9d09acfe87b1679dd1da9f83148b53b1654bd4eee9153e78db8aa",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-ash-vector-sector.md",
+      "source_sha256": "a742d7adfec7905351ef353ad5168f865fdda5cd0d5960ee937d49d3f1e0c88f",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-clock-chime-quiet-plan.md",
+      "source_sha256": "fad9dcc825224ae3e7d4c74387e1ebefe6990d3313f63cca6523b260d6a31ce4",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-clock-tooth-phase.md",
+      "source_sha256": "96c011d2d842dd9cb3fc410b97548b7e034de50b4310181dd5d89950188e4acc",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-cork-drying-shelf-plan.md",
+      "source_sha256": "dea2075282012f70ea78fb52c4baba88993f49f9c9af57c10e051de587e9fe37",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-cork-panel-alternation.md",
+      "source_sha256": "b010240df075012f5cc71ff95044d2b81e5a7704cffd882be3d1fd639a6242ce",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-crossword-rebus-pencils.md",
+      "source_sha256": "3b713f5d729b6bf30b024ceaa181803d7682efbc76020e091eceb1eeb2d86b0a",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-crossword-thematic-bonus.md",
+      "source_sha256": "d0cd2bf64f53082c3066704f4300e82e816cda261b8f56994eb1d24087a4c9c2",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-dye-dual-bath-transfer.md",
+      "source_sha256": "126ecfa1c55b83e32ad55297ad245c596202a3c902693ef5150bbd8f07784c84",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-dye-swatch-transfer-journal.md",
+      "source_sha256": "e5eb134eed7d3f22949a068c866676807e7650a8ce98a3594ee519f30f385ad6",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-fossil-jacket-storage-plan.md",
+      "source_sha256": "e03cb4fca6dda380e937df51dc0f8418f40dc018a73427cf4f63b3f367f72431",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-fossil-slab-reassembly.md",
+      "source_sha256": "ec1fafea60c35eaf52e1a04f8e7258ec8bb31dbf18635194fb7421f1516d60e4",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-fumarole-paired-probe.md",
+      "source_sha256": "8aaea42aa52bf52469480285f26a0149d2a2c1f0b0b169295abeb41e98ab0327",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-grain-silo-vent-trial.md",
+      "source_sha256": "95bf447ba844186b56fdbfbdca42d6555da01e276fea52bd363635c177b7cd13",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-grain-weighbridge-progress.md",
+      "source_sha256": "caa3a1d274702620648f1db0291cac8835f5d09c4932c41d1041922551258960",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-minigolf-replay-status.md",
+      "source_sha256": "d3f75e8fbbb67b5d01723b053be66564598230e2dbf96c568495e9f13aad2f5d",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-minigolf-scorecard-pairing-plan.md",
+      "source_sha256": "79569bc27a3d40072622df174f6cda4b36d1bcd45c2cf282cf95b802818f63f2",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-mint-coin-restrike-budget.md",
+      "source_sha256": "7982f88c089c34bbd664a8897efafd30bce6bdcc91fbb062a947a5d9627ff2ad",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-mint-die-quarantine.md",
+      "source_sha256": "1becd991be0e2fee4b6ee8a5e65bb317e5bac9adbf2593459ef2349711e50870",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-mosaic-bench-gap-waiver.md",
+      "source_sha256": "3437a79348fe2e2e1929eb8189439eed943331cafe7020baa4fc65b6ab9167d7",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-phonetics-prompt-pair-plan.md",
+      "source_sha256": "cc7f1dd36b7eb4e383feb467991532d9b63301c988a74b08d042cd3e4c2e2e3b",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-phonetics-vowel-queue.md",
+      "source_sha256": "85d27bb19ccdcc94af5b21a6bf87b4c2720b47d19e484cf724eb957df34ddc36",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-pledge-dual-control.md",
+      "source_sha256": "fc4ce9f162e35b05720f70e8358e6005ca38cf6d10216945f51edcaa109977c7",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-pledge-freeze-days.md",
+      "source_sha256": "c46a2360830f4baa67fe94429f12a4e95c6ad0cdbeeab06be7248fa0ed8da07d",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-rigging-load-fuse.md",
+      "source_sha256": "31e4d0475de0278a063049d07f41a9d71841bab3512589428c0db1c176078d3b",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-rope-accompanied-traverse-plan.md",
+      "source_sha256": "81710471b90d171f160febd93f26fd05870bae661d2cdd2683edcbf5101f11a0",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-stamp-plate-pairing.md",
+      "source_sha256": "47c4f8cdf9c279fc04762e266c06a480f716041f7114f8ed16208f4417f5563b",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-stamp-sheet-gutter.md",
+      "source_sha256": "65ab49e49d85e18c89a203365242db5a9637b589cfcbd17db065f7e6adcb9bdd",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-trowel-context-cut.md",
+      "source_sha256": "8d54e38c2514a5fb86b45993dd356c24eec4d0a6c6d7c8463a0caa838f88cb6f",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-wash-segregated-rinse.md",
+      "source_sha256": "c242ee32615b9f0d26fcd8a7b9451bd23ced374a57e22410a118e7af9bec3f28",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "[private phase2 briefs]/t66h-wash-thermal-credit.md",
+      "source_sha256": "f3763a65f117d1b74363328371f411f83fb2576b506a083cca4004cab6f42e5c",
+      "released_path": null,
+      "transformation": "Withheld in full; original hash only. Character counts aggregated in brief-statistics.json"
+    },
+    {
+      "source": "docs/small-evals/e68-phase2-3-results-draft.md",
+      "source_sha256": "656ac5c4a8aabd9c9f1a062246feb7405fc820079dd1f856d0e3661665e03f8b",
+      "released_path": "results.md",
+      "transformation": "UTF-8/LF; preparation banner and title; frozen-plan absolute paths replaced by package paths; private pending-work section omitted; ambiguous D equals B1 clarified as inconclusive 26 vs 25, not numerical equality; source result numbers preserved",
+      "released_sha256": "f4a31a347a052715f4c7ab283cfb61519dafb68a553828348f9bd89874ddf171"
+    },
+    {
+      "source": "docs/small-evals/e68-qwen4-orchestrator-known-harness-draft.md",
+      "source_sha256": "e5b740acc17be8a999c8d11d75e3e23f3145e9f43db968c703a418016aca49ed",
+      "released_path": null,
+      "transformation": "Read as historical governance/design context; not released: superseded proposals and private operational/task details. Frozen selected plans govern scored runs."
+    },
+    {
+      "source": "docs/small-evals/e68-phase2-freeze-plan-draft.md",
+      "source_sha256": "89465ba1dcc8d26c0e5f048f49837adcaffd7439066be2086f4fc7be7171bc6c",
+      "released_path": null,
+      "transformation": "Read as historical governance/design context; not released: superseded proposals and private operational/task details. Frozen selected plans govern scored runs."
+    },
+    {
+      "source": "scripts/e68_analyze.py",
+      "source_sha256": "ea44fe8f0222266daba43747c0798eb187ed65ac62d18b2d3a40523094a8c483",
+      "released_path": "scripts/e68_analyze.py",
+      "transformation": "Portable package-relative defaults; validate frozen task sets, reduced rows, review labels and saved summary consistency before analysis; original boot/vec, resampling seeds, rounding, quantile selection and lift rule unchanged; UTF-8/LF",
+      "released_sha256": "41b7f1d57970eeab6f05ed8371680b287fe78806852f67a59b36b56f5f2d6f19"
+    },
+    {
+      "source": "docs/small-evals/e67-qwen4-strata-16gb-protocol-draft.md",
+      "source_sha256": "94ec91e60ac6efa24371053583eb32fa2e1114dabac0560283726ffdcbbedeb8",
+      "released_path": null,
+      "transformation": "Read for Basalt attribution: source records upstream owner jesdga95. Document not selected for E68 release."
+    }
+  ],
+  "source_verification": {
+    "driver_hashes": [
+      {
+        "phase": 2,
+        "source": "scripts/e68_phase2.py",
+        "sha256": "5a11bc72f5ff6e023749eaec631f03c0ac5b73100ec9b924723a799935d6c759",
+        "matches_frozen_plan": true
+      },
+      {
+        "phase": 2,
+        "source": "scripts/e68_pilot.py",
+        "sha256": "3bb22c29b18ae62e325fbddeaac0c371afb5f7dfa8ede067823e230cf4440119",
+        "matches_frozen_plan": true
+      },
+      {
+        "phase": 2,
+        "source": "scripts/e52_run.py",
+        "sha256": "d33bf862d071dde8ff14bcf65520c0360c26b7756fb50f69b6eb6d74b2521116",
+        "matches_frozen_plan": true
+      },
+      {
+        "phase": 3,
+        "source": "scripts/e68_phase3.py",
+        "sha256": "ea02b8f6fee9ddb89fce2aca06947811ac5f8b983a973440d2f503f68bdbc0d0",
+        "matches_frozen_plan": true
+      },
+      {
+        "phase": 3,
+        "source": "scripts/e68_pilot.py",
+        "sha256": "3bb22c29b18ae62e325fbddeaac0c371afb5f7dfa8ede067823e230cf4440119",
+        "matches_frozen_plan": true
+      },
+      {
+        "phase": 3,
+        "source": "scripts/e52_run.py",
+        "sha256": "d33bf862d071dde8ff14bcf65520c0360c26b7756fb50f69b6eb6d74b2521116",
+        "matches_frozen_plan": true
+      }
+    ],
+    "phase2_summary_pin_matches": true,
+    "brief_pins_verified": 32
+  },
+  "reproduction_boundary": "Saved-label analysis only; private tasks/hidden tests/patches cannot be independently rescored; no inference or service action."
+}

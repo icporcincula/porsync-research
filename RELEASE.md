@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## E68 selected publication - 2026-12-08
+
+[Released package](docs/small-evals/e68-2026-12-08/README.md). One repeat, 32 hidden-test tasks. Bonsai alone/template/Qwen4 brief: 19/15/25 of 32; Qwen4 alone/frozen brief: 14/26 of 32. Model-written brief contrasts clear the frozen lift rule; the template and same-brief implementer contrasts are inconclusive. All 32 reviews said PASS, including seven hidden-test failures; revision never ran. Cross-phase comparisons are descriptive, samplers differ, and intervals are wide. Reduced rows, plans, summaries, offline analysis and original hashes are released; task material, brief text, patches and transcripts stay private. The local baseline decision is Qwen4 on Basalt writing a brief then implementing; this is not a general ranking or equivalence result. Separate from the unrun E68 Buun lead. No new model run, GPU use, paid API or server action for publication. E39 outstanding follow-ups remain unresolved. Earlier preparation/hold wording in source records is historical; this release supersedes it only for the selected artifacts.
+
 ## E39 router follow-up, stages 1-4 and closure - December 3, 2026
 
 [E39 follow-up package](docs/small-evals/e39-followup-2026-12-03/README.md): four stages run once each, then closed by user decision (not because the questions were answered). Stage 1: 27/27 correct, no safe RAM floor (healthy requests ran at 0.0 GiB available). Stage 2: 72/72 correct, no natural fault, `natural_recovery_unobserved`. Stage 3: 24 paired tasks, both arms 24/24, local-only 17/24, `route_supported` with a ceiling caveat. Stage 4: 8/8 final, local-only 6 versus 3, descriptive only. Not established: natural fault recovery, a calibrated health gate, live shadow evidence, quota impact. Router default stays frontier-only. Stage 3 and 4 plans, fixtures and per-attempt rows are withheld, so those stages cannot be re-scored here.

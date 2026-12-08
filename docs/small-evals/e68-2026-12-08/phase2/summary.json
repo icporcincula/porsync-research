@@ -1,0 +1,284 @@
+{
+  "n_tasks": 32,
+  "successes": {
+    "A": 19,
+    "C": 15,
+    "B1": 25,
+    "B_final": 25
+  },
+  "per_task": {
+    "t66h-crossword-thematic-bonus": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-agility-reset-gates": {
+      "A": true,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-cork-panel-alternation": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-rope-accompanied-traverse-plan": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-wash-thermal-credit": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-mosaic-bench-gap-waiver": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-minigolf-scorecard-pairing-plan": {
+      "A": false,
+      "C": true,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-clock-tooth-phase": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-cork-drying-shelf-plan": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-mint-die-quarantine": {
+      "A": true,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-pledge-dual-control": {
+      "A": true,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-ash-vector-sector": {
+      "A": false,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-trowel-context-cut": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-mint-coin-restrike-budget": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-crossword-rebus-pencils": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-stamp-plate-pairing": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-fossil-slab-reassembly": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-fumarole-paired-probe": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-phonetics-prompt-pair-plan": {
+      "A": false,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-fossil-jacket-storage-plan": {
+      "A": false,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-phonetics-vowel-queue": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-minigolf-replay-status": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-wash-segregated-rinse": {
+      "A": false,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-grain-weighbridge-progress": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-rigging-load-fuse": {
+      "A": true,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-pledge-freeze-days": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-grain-silo-vent-trial": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-clock-chime-quiet-plan": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-dye-dual-bath-transfer": {
+      "A": false,
+      "C": false,
+      "B1": false,
+      "B2": null,
+      "B_final": false,
+      "verdict": "PASS"
+    },
+    "t66h-agility-relay-drop-leg": {
+      "A": true,
+      "C": true,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-dye-swatch-transfer-journal": {
+      "A": false,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    },
+    "t66h-stamp-sheet-gutter": {
+      "A": true,
+      "C": false,
+      "B1": true,
+      "B2": null,
+      "B_final": true,
+      "verdict": "PASS"
+    }
+  },
+  "basalt_speed": {
+    "p2-briefs": {
+      "requests": 469,
+      "prompt_tokens": 9501673,
+      "gen_tokens": 270847,
+      "decode_tps": 182.4,
+      "prefill_tps": 6180
+    },
+    "p2-review": {
+      "requests": 352,
+      "prompt_tokens": 5219477,
+      "gen_tokens": 185418,
+      "decode_tps": 174.5,
+      "prefill_tps": 4858
+    }
+  },
+  "bonsai_tps_mean": 48.7
+}

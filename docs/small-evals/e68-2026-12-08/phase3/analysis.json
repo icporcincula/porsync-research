@@ -1,0 +1,54 @@
+{
+ "phase2_successes": {
+  "A": 19,
+  "C": 15,
+  "B1": 25,
+  "B_final": 25
+ },
+ "phase2_B-A": {
+  "point": 0.1875,
+  "lo95": 0.0312,
+  "hi95": 0.3438,
+  "verdict": "lift"
+ },
+ "phase2_B-C": {
+  "point": 0.3125,
+  "lo95": 0.125,
+  "hi95": 0.5,
+  "verdict": "lift"
+ },
+ "phase2_C-A": {
+  "point": -0.125,
+  "lo95": -0.2812,
+  "hi95": 0.0,
+  "verdict": "inconclusive"
+ },
+ "phase3_successes": {
+  "D0": 14,
+  "D": 26
+ },
+ "phase3_D-D0": {
+  "point": 0.375,
+  "lo95": 0.2188,
+  "hi95": 0.5625,
+  "verdict": "lift"
+ },
+ "phase3_D0-A": {
+  "point": -0.1562,
+  "lo95": -0.2812,
+  "hi95": -0.0312,
+  "verdict": "inconclusive"
+ },
+ "phase3_D-B1": {
+  "point": 0.0312,
+  "lo95": 0.0,
+  "hi95": 0.0938,
+  "verdict": "inconclusive"
+ },
+ "phase3_D-A": {
+  "point": 0.2188,
+  "lo95": 0.0938,
+  "hi95": 0.375,
+  "verdict": "lift"
+ }
+}

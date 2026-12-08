@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "path": "brief-statistics.json",
+      "sha256": "954861ced002a79add675cddc37b2de1db005c0785f4120a868cda0450f41d19"
+    },
+    {
+      "path": "phase2/analysis.json",
+      "sha256": "25716ce1dc924642d079f2dd3d35f95824ad4db646c36c94fe94dc8b4ef2aa35"
+    },
+    {
+      "path": "phase2/plan.json",
+      "sha256": "8634e37b8e0ed9a6a60f9299e532151eceeb9f62781154ac6e19152f25eef722"
+    },
+    {
+      "path": "phase2/rows.jsonl",
+      "sha256": "76b8c0806170fd1a16e4b542d3f7311caeb8fd09e1b08a94b31af488d2a55ee6"
+    },
+    {
+      "path": "phase2/summary.json",
+      "sha256": "f53658a664c0dac0b643ce0e13e5c6607fcb6d0e479bba98dd2aa71348c6ff42"
+    },
+    {
+      "path": "phase2/verdicts.json",
+      "sha256": "dfbf186046f7abda922bde431c8ee1ad4764b3be34ac749c6bdfa9cead118235"
+    },
+    {
+      "path": "phase3/analysis.json",
+      "sha256": "32a7d7fa18c5cbd9ca46db287a77656c9b1d58903ac937a5c4a3cf1d4e9b59ea"
+    },
+    {
+      "path": "phase3/plan.json",
+      "sha256": "d8a521d39e12c8ce699d4f99810b2788c0e09b610afbff7d6d606f5b90056a58"
+    },
+    {
+      "path": "phase3/rows.jsonl",
+      "sha256": "e044cad1ca69412463c7bfe820d9d3164c3ec17ec9e364aad590c8217b1723a8"
+    },
+    {
+      "path": "phase3/summary.json",
+      "sha256": "14304733a650adcebedfcae04b72b8380af9a3a7a8878e4c7f995804597c3343"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "sha256": "80e5a88ca201b5854d66b364b9ec89530968a3385f2cb48b656202d93e31fb76"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2bd5fbcb76caadcecc8393f354d416c454d8674e0589fa8c4d72922b99879795"
+    },
+    {
+      "path": "results.md",
+      "sha256": "f4a31a347a052715f4c7ab283cfb61519dafb68a553828348f9bd89874ddf171"
+    },
+    {
+      "path": "scripts/e68_analyze.py",
+      "sha256": "41b7f1d57970eeab6f05ed8371680b287fe78806852f67a59b36b56f5f2d6f19"
+    },
+    {
+      "path": "source-verification.json",
+      "sha256": "30f625eacc0ee0cea40d7c8000902489a83a723874bf89bf01add8e6f67344af"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "7e4d40326aa0b37a9112d32524cadc6720604734b955b2843c5a748be06bf899"
+    }
+  ],
+  "note": "Self-excluded; parent root manifest should hash FILES.json too."
+}

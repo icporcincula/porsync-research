@@ -1,0 +1,196 @@
+{
+  "n_tasks": 32,
+  "successes": {
+    "D0": 14,
+    "D": 26
+  },
+  "per_task": {
+    "t66h-crossword-thematic-bonus": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-agility-reset-gates": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-cork-panel-alternation": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-rope-accompanied-traverse-plan": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-wash-thermal-credit": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-mosaic-bench-gap-waiver": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-minigolf-scorecard-pairing-plan": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-clock-tooth-phase": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-cork-drying-shelf-plan": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-mint-die-quarantine": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-pledge-dual-control": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-ash-vector-sector": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-trowel-context-cut": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-mint-coin-restrike-budget": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-crossword-rebus-pencils": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-stamp-plate-pairing": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-fossil-slab-reassembly": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-fumarole-paired-probe": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-phonetics-prompt-pair-plan": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-fossil-jacket-storage-plan": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-phonetics-vowel-queue": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-minigolf-replay-status": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-wash-segregated-rinse": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-grain-weighbridge-progress": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-rigging-load-fuse": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-pledge-freeze-days": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-grain-silo-vent-trial": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-clock-chime-quiet-plan": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-dye-dual-bath-transfer": {
+      "D0": false,
+      "D": false
+    },
+    "t66h-agility-relay-drop-leg": {
+      "D0": true,
+      "D": true
+    },
+    "t66h-dye-swatch-transfer-journal": {
+      "D0": false,
+      "D": true
+    },
+    "t66h-stamp-sheet-gutter": {
+      "D0": true,
+      "D": true
+    }
+  },
+  "basalt_speed": {
+    "p3-c0": {
+      "requests": 48,
+      "prompt_tokens": 206486,
+      "gen_tokens": 12164,
+      "decode_tps": 212.7,
+      "prefill_tps": 10146
+    },
+    "p3-c1": {
+      "requests": 46,
+      "prompt_tokens": 141751,
+      "gen_tokens": 7409,
+      "decode_tps": 199.4,
+      "prefill_tps": 7066
+    },
+    "p3-c2": {
+      "requests": 41,
+      "prompt_tokens": 162756,
+      "gen_tokens": 5870,
+      "decode_tps": 212.0,
+      "prefill_tps": 14713
+    },
+    "p3-c3": {
+      "requests": 42,
+      "prompt_tokens": 136285,
+      "gen_tokens": 5148,
+      "decode_tps": 200.4,
+      "prefill_tps": 9755
+    },
+    "p3-c4": {
+      "requests": 40,
+      "prompt_tokens": 173826,
+      "gen_tokens": 10149,
+      "decode_tps": 211.3,
+      "prefill_tps": 6801
+    },
+    "p3-c5": {
+      "requests": 29,
+      "prompt_tokens": 167043,
+      "gen_tokens": 9467,
+      "decode_tps": 203.3,
+      "prefill_tps": 8647
+    },
+    "p3-c6": {
+      "requests": 40,
+      "prompt_tokens": 166813,
+      "gen_tokens": 8657,
+      "decode_tps": 215.2,
+      "prefill_tps": 10726
+    },
+    "p3-c7": {
+      "requests": 38,
+      "prompt_tokens": 210829,
+      "gen_tokens": 10430,
+      "decode_tps": 194.9,
+      "prefill_tps": 11474
+    }
+  },
+  "qwen4_tps_mean": 139.0
+}
