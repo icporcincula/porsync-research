@@ -1,0 +1,31 @@
+{
+  "engine": "Niko1221's Strata engine",
+  "qwen4_engine_version": "0.1.75.1 CUDA",
+  "control_version": "0.1.75.2",
+  "model": "Qwen4-35B-A3B Strata Compact + Q4 PLE",
+  "engine_sha256": "af1872b84fdc3b372bcf4bffacc71ea1a866d510a95266d012186f2255c32e34",
+  "source": "private-run/calc-gate/plan.json (hash in provenance.json)",
+  "assets": [
+    {
+      "name": "Qwen4-35B-A3B-Compact.strata",
+      "sha256": "57bd0ebba1813cbbc0677803fe63ea35a09bb6131273da765a8a2dde979a4829"
+    },
+    {
+      "name": "Qwen4-35B-A3B-PLE-Q4.gguf",
+      "sha256": "2d98fe1c307fa80497dfc5e10ac47afddee0154a210f420431fe51831cda2c60"
+    },
+    {
+      "name": "tokenizer.json",
+      "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    },
+    {
+      "name": "chat_template.jinja",
+      "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+    },
+    {
+      "name": "run.py",
+      "sha256": "4e7df2b016cd0969abf6c0d94a2032ad2a36bbbcb00a9b9d30669e53e49c7396"
+    }
+  ],
+  "note": "Pinned identities from original frozen plan; private paths replaced by basenames; assets not redistributed or freshly loaded."
+}

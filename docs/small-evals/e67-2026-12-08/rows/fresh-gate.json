@@ -1,0 +1,119 @@
+[
+  {
+    "kv": "int8",
+    "effort": "low",
+    "length": "long",
+    "seconds": 15.467999999997119,
+    "first_visible_seconds": 13.78099999999904,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30720,
+      "completion_tokens": 268,
+      "total_tokens": 30988,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116
+      }
+    },
+    "token_count_valid": true,
+    "expected_tokens": 30720,
+    "row": 1,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    }
+  },
+  {
+    "kv": "int8",
+    "effort": "low",
+    "length": "long",
+    "seconds": 15.360000000000582,
+    "first_visible_seconds": 13.6720000000023,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30710,
+      "completion_tokens": 255,
+      "total_tokens": 30965,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 102
+      }
+    },
+    "token_count_valid": true,
+    "expected_tokens": 30710,
+    "row": 2,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    }
+  },
+  {
+    "kv": "int8",
+    "effort": "low",
+    "length": "long",
+    "seconds": 15.171999999998661,
+    "first_visible_seconds": 13.46900000000096,
+    "finish": "stop",
+    "correct": 11,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30704,
+      "completion_tokens": 238,
+      "total_tokens": 30942,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85
+      }
+    },
+    "token_count_valid": true,
+    "expected_tokens": 30704,
+    "row": 3,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 2,
+        "total": 3
+      }
+    }
+  }
+]

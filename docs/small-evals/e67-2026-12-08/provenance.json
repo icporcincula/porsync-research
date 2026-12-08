@@ -1,0 +1,417 @@
+{
+  "study": "E67",
+  "prepared": "2026-12-08",
+  "status": "prepared locally; publication by parent pending",
+  "source_identity": "Hashes are of original bytes at selection time, including uncommitted local records. No private history exported.",
+  "reproduction_boundary": "Reduced observations permit saved-score arithmetic and file identity checks only; no independent rescoring, input generation, inference reproduction or independent tool-expression audit.",
+  "excluded": [
+    "Raw prompts and inputs",
+    "Expected-answer values and sealed gate keys",
+    "Seed/order mappings",
+    "Calculator expression/result text",
+    "Raw responses and reasoning",
+    "Transcripts, requests and engine logs",
+    "Hidden tests, fixtures, reference/wrong solutions, private code",
+    "Credentials, machine paths, process identifiers",
+    "Third-party model weights, binaries and source",
+    "Later direct-PLE/KV addendum: configurations, score rows and conclusions outside the user-selected publication scope; not characterized as unrun."
+  ],
+  "sources": [
+    {
+      "source": "private-records/e67-calc-128k-2026-12-06.md",
+      "source_sha256": "0718694e89d56ee2e4b869d4a213b1916f1529b8df397095a8ff1ebe2807d453",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-calc-256k-2026-12-06.md",
+      "source_sha256": "86ffc30e7384f627f2a4b483693b006bad6965f74bf2a6663a2083b85951e96c",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-calc-512k-2026-12-06.md",
+      "source_sha256": "7496ee2bde029bf30c0044ba27133edcc8eeea4aab00386b5affe71c6aa79c9d",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-calc-64k-2026-12-06.md",
+      "source_sha256": "41590f54ca198a6cdebacb2511be75e922acf41dfab08c089ce317cb6793a7d1",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-calc-gate-2026-12-06.md",
+      "source_sha256": "a266bb24b52d3ee3ba4c4c32047e90c175d08b989379e89aa18ad32d3f7d6493",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-calc-tool-2026-12-06.md",
+      "source_sha256": "0a30cba5b82da7324260b7aee1752add16ac7eb90cff3d6835af37cdfead0f4f",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-diagnostic-2026-12-06.md",
+      "source_sha256": "7aeb1b67b754a317896c14502fa4a1a97bd492e6b848f81830eff09df86d705d",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-effort-ladder-2026-12-06.md",
+      "source_sha256": "9ed93536818dd31d67c45061e6513af04a66d7baae9a5da4ea93fc90d8549c2d",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-fresh-32k-gate-2026-12-06.md",
+      "source_sha256": "965931c6c75c99a3c1fd8cb8ac679d76e2dfc240aaba9c926056093b344858fe",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-qwen4-self-compaction-draft.md",
+      "source_sha256": "7c6e9fd05b191f451662b5117e289e0271050cad41b4b2f0af2f66ebc765c83c",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-qwen4-strata-16gb-protocol-draft.md",
+      "source_sha256": "94ec91e60ac6efa24371053583eb32fa2e1114dabac0560283726ffdcbbedeb8",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-self-compaction-2026-12-06.md",
+      "source_sha256": "b48aed2e31bb00fb5fb5b802702061f77ae01711e5f5932c32acb02fc2bd1209",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-stage-c-2026-12-06.md",
+      "source_sha256": "126ca0b826c83fc3347da2698c4acc38214be175f3052e91e8d1557ca46e045c",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e67-strata-repeat-2026-12-06.md",
+      "source_sha256": "3f1bc86ac21aac2c37f87709f54f2e36e88967ac32daa577c7425652d2dadbbb",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-records/e66-e67-handoff-2026-12-05.md",
+      "source_sha256": "76af43b832e9df31b8a37337e77dd0369408f561e4cbb43158d9552c9b1757f8",
+      "transformation": "Curated synopsis in report.md; original not redistributed. Removed prompts, expected values, seeds, private paths, task names, commands and unrelated study details. Historical status banners are not current outcomes."
+    },
+    {
+      "source": "private-run/stage-c/plan.json",
+      "source_sha256": "8a17fdb1dab2239829812b4739f70ca6bd46e3c224c219dc74686c9a415f566c",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/stage-c/results.jsonl",
+      "source_sha256": "f7133251faf771aef8b1d24a12fe33eac13825d1d82a21e65f62d527b24bad8e",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/stage-c/status.json",
+      "source_sha256": "8f895d4cdc9120fe37478ec555579360d1e38e0f55cbe978b1c69f9730ff34af",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/stage-c/ledger.jsonl",
+      "source_sha256": "6957298a2ff6d7b6ccc6de68a4172ccb6adde686a576af53154762c03837fcef",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/diagnostic/plan.json",
+      "source_sha256": "7f0052f2adf2186a75020689aa10baaddb4118e48fd20c534ae8244d20da9427",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/diagnostic/results.jsonl",
+      "source_sha256": "1ec5e5c839c35c249097dd2fdcca9fb2c522d3ff483dc0df35d1a4f26e2420ac",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/diagnostic/status.json",
+      "source_sha256": "3ffb5ba3a25fb57765dc9c89a83aa87f2de7da37c580a33cc1fdaf85d87a7265",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/diagnostic/ledger.jsonl",
+      "source_sha256": "2f473815c01eab08b0d1773457ead287c1c5e92df2ae61fb8dedf86d84a233b2",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/fresh-gate/plan.json",
+      "source_sha256": "0b96a21993068f287d72ffd532bebe806de93c053fc82e6f260ed836a6f7a417",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/fresh-gate/results.jsonl",
+      "source_sha256": "7a556bb61fbbcab51be6e13806b6bd94db413d02b4ab9f72a43179e5db7a7b0a",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/fresh-gate/status.json",
+      "source_sha256": "133933296ea1c9e582609bca4a169771b209fc7d9f6db91908c5007bf8cd7db7",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/fresh-gate/ledger.jsonl",
+      "source_sha256": "628dd15d6d23c834c8888f0029bd1c3ac264d7feb331e6307dfcdf06f0de843b",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/effort-ladder/plan.json",
+      "source_sha256": "e88b037be55f667a5376e1f75e05efd04a51e87eb914056eaa8292c574bdde09",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/effort-ladder/results.jsonl",
+      "source_sha256": "fdf90243c986f98a7d91f835c0a19d7d1d63febee691425289f3f923792072d1",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/effort-ladder/status.json",
+      "source_sha256": "8ec2e0fd614afe07249363cd6fc872a4df5296e52c7643da47fd282faed73420",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/effort-ladder/ledger.jsonl",
+      "source_sha256": "9483bd7f47313ec0da059ad4d01433a5547cb020f477791f6897cee26da4dfe0",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-tool/plan.json",
+      "source_sha256": "3faa06fe5f31ff25ff5d310cd7d54e7723f35b5c7e6cb8e9456a1b6a4e389414",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-tool/results.jsonl",
+      "source_sha256": "1cf4dddb9efe7f41aa853e0f8b2668828046a00ee07b63651d569625b36753bb",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-tool/status.json",
+      "source_sha256": "939619d2bad19e937e9f2cba889bd7c59029ea54cd0c978c65599e5fc9c92769",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-tool/ledger.jsonl",
+      "source_sha256": "4d64694abf695c655930a98d8f53c586fec3937f3047ef0497aa6f2d2f44c4ee",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-gate/plan.json",
+      "source_sha256": "1a0ea7220004a76a8e534423bb79d79bbf50f5da23680cb8fcae30029721a55e",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-gate/results.jsonl",
+      "source_sha256": "26c6612111254c2473e28f1ae1c035d744ab37534b7cb2790d85bae216c4d4fe",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-gate/status.json",
+      "source_sha256": "9587e761f10b8d83ca22bd70d417de7964040d370ad2140268389c2b20be9006",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-gate/ledger.jsonl",
+      "source_sha256": "6377498717d421cb3d372c566fac00446a6d600828a8003550b93ef973c627eb",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-64k/plan.json",
+      "source_sha256": "6755cc03d0129ddedea45c32ce65110fe94aa2dba68f11e7389d1d32033df561",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-64k/results.jsonl",
+      "source_sha256": "724d861d820d0aed9eeff69a6252523ce5c5f62fb7d3be424f721999fa2274a9",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-64k/status.json",
+      "source_sha256": "ddcda395581e903dc0fbab5d9bc31a0e9c0e265deeeec992beec44b7331f5bd6",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-64k/ledger.jsonl",
+      "source_sha256": "dbe79c593a7fa9440d2c66b9b92462a852c5e3b5f62483db099cba4668b65d8a",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-128k/plan.json",
+      "source_sha256": "2b976419227857b627ffa6f90ca8dad02e2e90013cf8e9a6e2eb0ae9f23ceaef",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-128k/results.jsonl",
+      "source_sha256": "22d3d4d3ecccb5ea6f83974dd788df02e4fd0aa345fa9ad1830f0a85091ea473",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-128k/status.json",
+      "source_sha256": "f2591b5fba15ff6721795bbc06534285081979f0356a295b54fe896f7d4544d3",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-128k/ledger.jsonl",
+      "source_sha256": "5f942a3904dab0b55132de8a3e848bc48168d7914885487b9412ee5f902a4d9f",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-256k/plan.json",
+      "source_sha256": "11d95e0c8c465e2feb2afcd4fcffa038f90a0e319a81dd7c2c4ef746b0178fde",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-256k/results.jsonl",
+      "source_sha256": "3a873a09778df5e6ab3ea66ec2afa52136e53df16b2eb9f1d908ecad52105d92",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-256k/status.json",
+      "source_sha256": "3dc497655b87d9e469397c206091ee963019c28e9e12a38470531b04f2638ba6",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-256k/ledger.jsonl",
+      "source_sha256": "1ff49141667a9f74ce73e448b97753577a9cd32703b63d3fb9f57930245b2e03",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-512k/plan.json",
+      "source_sha256": "cccdcb6cfc29d3c0c1b2c7eb8782fa533046d14c7e03c4f2bb9fc6cf5433d294",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-512k/results.jsonl",
+      "source_sha256": "2be6c522db58cfe9a40e65b8c318ba2ccd11b5214f80d8460c9fd6bc78f1cdcc",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-512k/status.json",
+      "source_sha256": "4764a65cc014dc93d13fd52170154f30c9b5a537ad74c5b6caf4733da5b938fe",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-512k/ledger.jsonl",
+      "source_sha256": "b3b87eb62fb7ce7b7601fc098f7cb6e90745ec0e8eaa5363f470d1304232b61e",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-512k/run.out",
+      "source_sha256": "c85f9f7ed12988bb459f318a1b025e0db31b931dd8273f8a8d850b1e589cca66",
+      "transformation": "Withheld raw operational log; stop reason summarized in report.md; no paths, process identifiers or raw prompts released."
+    },
+    {
+      "source": "private-run/calc-32k-direct/plan.json",
+      "source_sha256": "538a08aad7cd1e2beb37521f558ee38585c5b712c67f24b6b2c75df5d22469cd",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-32k-direct/results.jsonl",
+      "source_sha256": "46375b880fe176bcd658e7653a9fcdeac2a617c49b04e6ff147090bab97475b5",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-32k-direct/status.json",
+      "source_sha256": "08be174e4ddb926ffd56fe1ac305e242efa674385d735a6cfa012dbdd8b33bb5",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-32k-direct/ledger.jsonl",
+      "source_sha256": "db139285fb4e682676b2999374bfd959309f9e45ee23aa04ce12bca4e01b35dd",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-512k-direct/plan.json",
+      "source_sha256": "3d7a6d0e01ab95ddab96ecf3c9299e9378e298c6878d9a8c2bf1fcb18b83b3af",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-512k-direct/results.jsonl",
+      "source_sha256": "005ce56074b6496010e9cf1f2f50dd21b8e30b05efb5d54a82ca01480c00a9b4",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-512k-direct/status.json",
+      "source_sha256": "dcd09a2a0dbdb427669cb51f5e7e25025a9a56d08468822b84d9d4d2ff268cc9",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-512k-direct/ledger.jsonl",
+      "source_sha256": "0f5af9b6b102a55fd48382a22e09ea5f80973b162a1615108d6278ab8f8db1e3",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-compact-pilot/plan.json",
+      "source_sha256": "7ed1bfd807b80020964fee1ea567863829d42c955a8018e974b961129d050c62",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-compact-pilot/results.jsonl",
+      "source_sha256": "de0d865d1ab941a69a18738d051ec1ad2f20d9882fe5ced7a1c40b073ca8e87e",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-compact-pilot/status.json",
+      "source_sha256": "72d4032c57d1836235b41b4da58924d07dc0a1d5ce153e3528f4b741402ccfc2",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-compact-pilot/ledger.jsonl",
+      "source_sha256": "32925a47d097b0210256555ead80549ab5db29bf3a85c7deb2ea9291e8c19b62",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "private-run/calc-compact/plan.json",
+      "source_sha256": "0c11cc397cac4302098be097999074b07bc8764297336876a63ff611cabdd11f",
+      "transformation": "Selected scalar runtime settings, sampler and rule text only in configurations.json; no inputs, seeds, ordering IDs, expected answers, authorization quotes, commands or local paths. Original full-plan hash retained."
+    },
+    {
+      "source": "private-run/calc-compact/results.jsonl",
+      "source_sha256": "51d18b292c6ea7a032cf6dcaf609c5e18c07bf4ca16c44c479b269fd7789641c",
+      "transformation": "Reduced rows; IDs replaced by stage-local ordinal; seeds, raw content, answer values, tool expressions/results, input filenames and per-key check names omitted. Numeric scores, timing, usage and stop labels retained. Aborted 512K row explicitly unscored; pilot explicitly unscored."
+    },
+    {
+      "source": "private-run/calc-compact/status.json",
+      "source_sha256": "d79d717495b57bbe9f3f697176923d0450d2754ed2a3810a80478ce49e861a97",
+      "transformation": "Withheld; consulted for completed/stopped status, summarized in report.md."
+    },
+    {
+      "source": "private-run/calc-compact/ledger.jsonl",
+      "source_sha256": "caaa1512f2e716cea16c0ac955847b459920b41763097536962b66a52fb34c82",
+      "transformation": "Withheld; consulted offline for freeze-before-start and unique started IDs; no seed/order mapping or operational timestamps released."
+    },
+    {
+      "source": "prior-local-selection/trials.json",
+      "source_sha256": "64b4f93595c1439adc65a00f7a811df190674f068fc3053aea2b00f08df85b94",
+      "transformation": "Development outcome/timing rows retained; attempt IDs replaced by ordinal; no tasks, patches, code or hidden tests. Prior local selection is a secondary source, not a fresh inference run."
+    },
+    {
+      "source": "prior-local-selection/historical-llama-trials.json",
+      "source_sha256": "a6e95ff77568b4e10806ab89a734e9cb537585e0b8c585bc3bfffbbf8abf0222",
+      "transformation": "Development outcome/timing rows retained; attempt IDs replaced by ordinal; no tasks, patches, code or hidden tests. Prior local selection is a secondary source, not a fresh inference run."
+    },
+    {
+      "source": "private-run/calc-compact/cfg.json",
+      "source_sha256": "365503a99bdc2115f8c7e7772a5f72080792aed0744957152590d02d341e980b",
+      "transformation": "Frozen design text and numeric caps extracted; authorization quote, seed IDs and private paths omitted. This actual configuration differs from the prospective draft instinct label."
+    }
+  ],
+  "row_counts": {
+    "stage-c": 3,
+    "diagnostic": 32,
+    "fresh-gate": 3,
+    "effort-ladder": 18,
+    "calc-tool": 6,
+    "calc-gate": 24,
+    "calc-64k": 24,
+    "calc-128k": 24,
+    "calc-256k": 12,
+    "calc-512k": 1,
+    "calc-32k-direct": 8,
+    "calc-512k-direct": 8,
+    "calc-compact-pilot": 4,
+    "calc-compact": 16
+  },
+  "publication_scope_2026_12_08": {
+    "included": "Compatibility, original failed gates, calculator stages through 512K, self-compaction",
+    "excluded": "Later configuration addendum; omission does not establish unrun status",
+    "transformation": "Removed later-addendum section and associated selected rows/configurations; retained hashes of shared original source records that also contain out-of-scope material."
+  }
+}

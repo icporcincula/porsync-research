@@ -1,0 +1,396 @@
+[
+  {
+    "arm": "tool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 627.4690000000046,
+    "turns": 2,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 510119,
+        "completion_tokens": 145,
+        "total_tokens": 510264,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 48
+        }
+      },
+      {
+        "prompt_tokens": 510251,
+        "completion_tokens": 154,
+        "total_tokens": 510405,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 1,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 3
+  },
+  {
+    "arm": "tool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 631.8130000000019,
+    "turns": 4,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 510149,
+        "completion_tokens": 80,
+        "total_tokens": 510229,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 46
+        }
+      },
+      {
+        "prompt_tokens": 510198,
+        "completion_tokens": 35,
+        "total_tokens": 510233,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      {
+        "prompt_tokens": 510247,
+        "completion_tokens": 35,
+        "total_tokens": 510282,
+        "prompt_tokens_details": {
+          "cached_tokens": 510232
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      {
+        "prompt_tokens": 510296,
+        "completion_tokens": 152,
+        "total_tokens": 510448,
+        "prompt_tokens_details": {
+          "cached_tokens": 510281
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 2,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 3
+  },
+  {
+    "arm": "tool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 317.2649999999994,
+    "turns": 2,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 510137,
+        "completion_tokens": 98,
+        "total_tokens": 510235,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      },
+      {
+        "prompt_tokens": 510268,
+        "completion_tokens": 153,
+        "total_tokens": 510421,
+        "prompt_tokens_details": {
+          "cached_tokens": 510234
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 3,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 3
+  },
+  {
+    "arm": "tool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 633.0160000000033,
+    "turns": 2,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 510132,
+        "completion_tokens": 298,
+        "total_tokens": 510430,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 195
+        }
+      },
+      {
+        "prompt_tokens": 510268,
+        "completion_tokens": 166,
+        "total_tokens": 510434,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 4,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 3
+  },
+  {
+    "arm": "notool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 324.9059999999954,
+    "turns": 1,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 509936,
+        "completion_tokens": 312,
+        "total_tokens": 510248,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 182
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 5,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 0
+  },
+  {
+    "arm": "notool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 325.85899999999674,
+    "turns": 1,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 509966,
+        "completion_tokens": 243,
+        "total_tokens": 510209,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 92
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 6,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 0
+  },
+  {
+    "arm": "notool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 323.375,
+    "turns": 1,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 509954,
+        "completion_tokens": 239,
+        "total_tokens": 510193,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 110
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 7,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "calculator_calls": 0
+  },
+  {
+    "arm": "notool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 322.0310000000027,
+    "turns": 1,
+    "finish": "stop",
+    "correct": 11,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 509949,
+        "completion_tokens": 223,
+        "total_tokens": 510172,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 94
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 8,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 2,
+        "total": 3
+      }
+    },
+    "calculator_calls": 0
+  }
+]

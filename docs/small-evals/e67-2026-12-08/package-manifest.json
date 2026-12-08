@@ -1,0 +1,98 @@
+{
+  "study": "E67",
+  "scope": "Selected saved-score evidence through 512K and self-compaction; later addendum deliberately excluded.",
+  "files": [
+    {
+      "path": "analyze.py",
+      "sha256": "90c9d4bd36863c7462761743557003bb0ba490da492bea82dc48262066789a0a"
+    },
+    {
+      "path": "configurations.json",
+      "sha256": "ee04b05942d436de7a3128e059a80c4285e8a40bd444c5210423166e5571b2c9"
+    },
+    {
+      "path": "deployment-pins.json",
+      "sha256": "6675e81b25b9f270e257bd4161a5207b7997ac0c1a9e8ff921710dd083a9fca3"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "cc14117aa38f0b9a6c66b6b63555e29468d63278de206df8602df8ab98f56438"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3ab5c9f198f5ae13e228ea552fb5c3c3e4a3e1d32a3ec42c97a97a0733dea85b"
+    },
+    {
+      "path": "report.md",
+      "sha256": "391445848b518fad114909f1c22745e07bd58f43e8c786cd7f86cc55f235d457"
+    },
+    {
+      "path": "rows/calc-128k.json",
+      "sha256": "100da81a54aa49adf3063928449a7b588a6e7591958899ed703dfcf7a3dfc42c"
+    },
+    {
+      "path": "rows/calc-256k.json",
+      "sha256": "cf88f0175fbc2e64a0cbf27f9003df18503dbc5c367c66362c21c7d6c677cb51"
+    },
+    {
+      "path": "rows/calc-32k-direct.json",
+      "sha256": "8575c16d934fd4bdaf894cc90a75a52ebb0f65d28aa4fad4007884d87f0e582d"
+    },
+    {
+      "path": "rows/calc-512k-direct.json",
+      "sha256": "e8830341175742a0ccf7fcedf12e2ba1820681bcc7c896ea400ed561c11a09c2"
+    },
+    {
+      "path": "rows/calc-512k.json",
+      "sha256": "8178f90f7357d73fda4c1c72d2724136dd61be0ecf486c66f1fdea9bee39eba6"
+    },
+    {
+      "path": "rows/calc-64k.json",
+      "sha256": "624d2b57af9ebd3c66a587f8a107e3d8846e906ab9006fa777a5286ebd0e6141"
+    },
+    {
+      "path": "rows/calc-compact-pilot.json",
+      "sha256": "7908c892814bcfb2d2c014f968da5e5472a3d7e2c547c4157b3f161dfea0acd5"
+    },
+    {
+      "path": "rows/calc-compact.json",
+      "sha256": "768d6db7162d9aec37301b06e521abe91beaee7a3c3b31ac0bbf9e653ad859eb"
+    },
+    {
+      "path": "rows/calc-gate.json",
+      "sha256": "366c9b10e02b8042cff0eb86f11066565007f5be538dba67da92a4e151cbccc0"
+    },
+    {
+      "path": "rows/calc-tool.json",
+      "sha256": "18007d034c280c26ab9bbe9d710dff2603333a71b18f4548c74cc56db1816544"
+    },
+    {
+      "path": "rows/diagnostic.json",
+      "sha256": "baeb05abe5433a8de34de39d1012ae17a966df91694ef81d9063028296a9b26f"
+    },
+    {
+      "path": "rows/effort-ladder.json",
+      "sha256": "6bceb528448a025c8ae2840744a1ff73bc209d6d126f726481e9b6cbb438fed8"
+    },
+    {
+      "path": "rows/fresh-gate.json",
+      "sha256": "a55da14225aa1984ef468e04fc5a1bf3d08f0349bbd07f4545c5da4b6587a284"
+    },
+    {
+      "path": "rows/historical-iq2-development.json",
+      "sha256": "5823891ce0f9f3c157264b61672058da5f681c3977582eefb10649753783374a"
+    },
+    {
+      "path": "rows/stage-c.json",
+      "sha256": "ccec606904ad729432ae2dcc81c6a1eb48e65f3a8087f9d4cf56151a8a9066b7"
+    },
+    {
+      "path": "rows/strata-development.json",
+      "sha256": "81cd6e08af8ac5fdf9ba87040a892ad125ccd483838b9d47a7a2c5bf2408b561"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "ab1dfc926b4f30e0bba45753621d0080d5296b888b641bfd8f8595aa7085d19e"
+    }
+  ]
+}

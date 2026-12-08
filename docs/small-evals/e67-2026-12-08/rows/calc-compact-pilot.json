@@ -1,0 +1,134 @@
+[
+  {
+    "arm": "N",
+    "seconds": 65.25,
+    "turns": 8,
+    "code": "context_budget",
+    "correct": 0,
+    "total": 12,
+    "distinct_reads": 8,
+    "calc_calls": 0,
+    "collapses": 0,
+    "retrievals": 0,
+    "collapse_errors": 0,
+    "elided_stubs": 0,
+    "max_prompt": 64343,
+    "note_texts": 0,
+    "row": 1,
+    "scored": false,
+    "exclusion": "Development pilot, never included in scored compaction results.",
+    "check_counts": {
+      "retrieval": {
+        "correct": 0,
+        "total": 6
+      },
+      "revision": {
+        "correct": 0,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 0,
+        "total": 3
+      }
+    }
+  },
+  {
+    "arm": "C",
+    "seconds": 225.82800000000134,
+    "turns": 19,
+    "code": "context_budget",
+    "correct": 0,
+    "total": 12,
+    "distinct_reads": 20,
+    "calc_calls": 3,
+    "collapses": 2,
+    "retrievals": 0,
+    "collapse_errors": 0,
+    "elided_stubs": 0,
+    "max_prompt": 66441,
+    "note_texts": 1,
+    "row": 2,
+    "scored": false,
+    "exclusion": "Development pilot, never included in scored compaction results.",
+    "check_counts": {
+      "retrieval": {
+        "correct": 0,
+        "total": 6
+      },
+      "revision": {
+        "correct": 0,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 0,
+        "total": 3
+      }
+    }
+  },
+  {
+    "arm": "C",
+    "seconds": 209.06300000000192,
+    "turns": 25,
+    "code": "answered",
+    "correct": 12,
+    "total": 12,
+    "distinct_reads": 20,
+    "calc_calls": 3,
+    "collapses": 4,
+    "retrievals": 0,
+    "collapse_errors": 1,
+    "elided_stubs": 0,
+    "max_prompt": 58158,
+    "note_texts": 1,
+    "row": 3,
+    "scored": false,
+    "exclusion": "Development pilot, never included in scored compaction results.",
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    }
+  },
+  {
+    "arm": "N",
+    "seconds": 43.96800000000076,
+    "turns": 2,
+    "code": "context_budget",
+    "correct": 0,
+    "total": 12,
+    "distinct_reads": 8,
+    "calc_calls": 0,
+    "collapses": 0,
+    "retrievals": 0,
+    "collapse_errors": 0,
+    "elided_stubs": 0,
+    "max_prompt": 64297,
+    "note_texts": 0,
+    "row": 4,
+    "scored": false,
+    "exclusion": "Development pilot, never included in scored compaction results.",
+    "check_counts": {
+      "retrieval": {
+        "correct": 0,
+        "total": 6
+      },
+      "revision": {
+        "correct": 0,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 0,
+        "total": 3
+      }
+    }
+  }
+]

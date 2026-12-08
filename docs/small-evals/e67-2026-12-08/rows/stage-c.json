@@ -1,0 +1,116 @@
+[
+  {
+    "kv": "int8",
+    "context": 32768,
+    "seconds": 14.390999999999622,
+    "first_visible_seconds": 12.359000000000378,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30714,
+      "completion_tokens": 182,
+      "total_tokens": 30896,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "token_count_valid": true,
+    "local_tokens": 30714,
+    "row": 1,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    }
+  },
+  {
+    "kv": "int8",
+    "context": 32768,
+    "seconds": 14.406000000000859,
+    "first_visible_seconds": 12.375,
+    "finish": "stop",
+    "correct": 12,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30698,
+      "completion_tokens": 183,
+      "total_tokens": 30881,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "token_count_valid": true,
+    "local_tokens": 30698,
+    "row": 2,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 3,
+        "total": 3
+      }
+    }
+  },
+  {
+    "kv": "int8",
+    "context": 32768,
+    "seconds": 14.406000000000859,
+    "first_visible_seconds": 12.375,
+    "finish": "stop",
+    "correct": 10,
+    "total": 12,
+    "usage": {
+      "prompt_tokens": 30707,
+      "completion_tokens": 182,
+      "total_tokens": 30889,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "token_count_valid": true,
+    "local_tokens": 30707,
+    "row": 3,
+    "scored": true,
+    "check_counts": {
+      "retrieval": {
+        "correct": 6,
+        "total": 6
+      },
+      "revision": {
+        "correct": 3,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 1,
+        "total": 3
+      }
+    }
+  }
+]

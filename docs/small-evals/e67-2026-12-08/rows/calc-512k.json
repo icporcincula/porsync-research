@@ -1,0 +1,44 @@
+[
+  {
+    "arm": "tool",
+    "kv": "int8",
+    "effort": "low",
+    "seconds": 62.84300000000076,
+    "turns": 1,
+    "finish": "stop",
+    "correct": 0,
+    "total": 12,
+    "usage": [
+      {
+        "prompt_tokens": 510120,
+        "completion_tokens": 0,
+        "total_tokens": 510120,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    ],
+    "final_answered": true,
+    "row": 1,
+    "scored": false,
+    "exclusion": "Aborted by resource guard; empty response and zero completion tokens; stored 0/12 is not an accuracy miss.",
+    "check_counts": {
+      "retrieval": {
+        "correct": 0,
+        "total": 6
+      },
+      "revision": {
+        "correct": 0,
+        "total": 3
+      },
+      "calculation": {
+        "correct": 0,
+        "total": 3
+      }
+    },
+    "calculator_calls": 0
+  }
+]

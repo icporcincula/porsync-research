@@ -1443,11 +1443,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "c331bd081c3aa15d4d26f3e782f947198aa8d53f09a29ecb58c1c5f48b237134"
+      "sha256": "b665b09468003de56f9f02560bc45b60fdfac83c305641bedb197e4187a9c62e"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "3a54906afc541823d46883102b8bce4ee15972d5447e7d3c31750183a50832bd"
+      "sha256": "f36340f9984896bb408a42ecf0c234a854db189b9d59b1aa29402fa7c3a59f47"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -2324,6 +2324,102 @@
     {
       "path": "docs/small-evals/e64-2026-12-02/runner-method.md",
       "sha256": "96a395cc34aa0791c44739013e46321418fc38928d02deb01ea18ff10a1b580c"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/README.md",
+      "sha256": "3ab5c9f198f5ae13e228ea552fb5c3c3e4a3e1d32a3ec42c97a97a0733dea85b"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/analyze.py",
+      "sha256": "90c9d4bd36863c7462761743557003bb0ba490da492bea82dc48262066789a0a"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/configurations.json",
+      "sha256": "ee04b05942d436de7a3128e059a80c4285e8a40bd444c5210423166e5571b2c9"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/deployment-pins.json",
+      "sha256": "6675e81b25b9f270e257bd4161a5207b7997ac0c1a9e8ff921710dd083a9fca3"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/package-manifest.json",
+      "sha256": "de69b80ef39c9bbeb0ff748aca7586b85c3d33bec0879db92dba96a4c8b49a92"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/provenance.json",
+      "sha256": "cc14117aa38f0b9a6c66b6b63555e29468d63278de206df8602df8ab98f56438"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/report.md",
+      "sha256": "391445848b518fad114909f1c22745e07bd58f43e8c786cd7f86cc55f235d457"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-128k.json",
+      "sha256": "100da81a54aa49adf3063928449a7b588a6e7591958899ed703dfcf7a3dfc42c"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-256k.json",
+      "sha256": "cf88f0175fbc2e64a0cbf27f9003df18503dbc5c367c66362c21c7d6c677cb51"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-32k-direct.json",
+      "sha256": "8575c16d934fd4bdaf894cc90a75a52ebb0f65d28aa4fad4007884d87f0e582d"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-512k-direct.json",
+      "sha256": "e8830341175742a0ccf7fcedf12e2ba1820681bcc7c896ea400ed561c11a09c2"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-512k.json",
+      "sha256": "8178f90f7357d73fda4c1c72d2724136dd61be0ecf486c66f1fdea9bee39eba6"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-64k.json",
+      "sha256": "624d2b57af9ebd3c66a587f8a107e3d8846e906ab9006fa777a5286ebd0e6141"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-compact-pilot.json",
+      "sha256": "7908c892814bcfb2d2c014f968da5e5472a3d7e2c547c4157b3f161dfea0acd5"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-compact.json",
+      "sha256": "768d6db7162d9aec37301b06e521abe91beaee7a3c3b31ac0bbf9e653ad859eb"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-gate.json",
+      "sha256": "366c9b10e02b8042cff0eb86f11066565007f5be538dba67da92a4e151cbccc0"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/calc-tool.json",
+      "sha256": "18007d034c280c26ab9bbe9d710dff2603333a71b18f4548c74cc56db1816544"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/diagnostic.json",
+      "sha256": "baeb05abe5433a8de34de39d1012ae17a966df91694ef81d9063028296a9b26f"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/effort-ladder.json",
+      "sha256": "6bceb528448a025c8ae2840744a1ff73bc209d6d126f726481e9b6cbb438fed8"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/fresh-gate.json",
+      "sha256": "a55da14225aa1984ef468e04fc5a1bf3d08f0349bbd07f4545c5da4b6587a284"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/historical-iq2-development.json",
+      "sha256": "5823891ce0f9f3c157264b61672058da5f681c3977582eefb10649753783374a"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/stage-c.json",
+      "sha256": "ccec606904ad729432ae2dcc81c6a1eb48e65f3a8087f9d4cf56151a8a9066b7"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/rows/strata-development.json",
+      "sha256": "81cd6e08af8ac5fdf9ba87040a892ad125ccd483838b9d47a7a2c5bf2408b561"
+    },
+    {
+      "path": "docs/small-evals/e67-2026-12-08/summary.json",
+      "sha256": "ab1dfc926b4f30e0bba45753621d0080d5296b888b641bfd8f8595aa7085d19e"
     },
     {
       "path": "docs/small-evals/e68-2026-12-08/FILES.json",
@@ -3276,6 +3372,39 @@
         "README.md",
         "RELEASE.md"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "study": "E67",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/e67-2026-12-08/analyze.py",
+        "docs/small-evals/e67-2026-12-08/configurations.json",
+        "docs/small-evals/e67-2026-12-08/deployment-pins.json",
+        "docs/small-evals/e67-2026-12-08/package-manifest.json",
+        "docs/small-evals/e67-2026-12-08/provenance.json",
+        "docs/small-evals/e67-2026-12-08/README.md",
+        "docs/small-evals/e67-2026-12-08/report.md",
+        "docs/small-evals/e67-2026-12-08/rows/calc-128k.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-256k.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-32k-direct.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-512k-direct.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-512k.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-64k.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-compact-pilot.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-compact.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-gate.json",
+        "docs/small-evals/e67-2026-12-08/rows/calc-tool.json",
+        "docs/small-evals/e67-2026-12-08/rows/diagnostic.json",
+        "docs/small-evals/e67-2026-12-08/rows/effort-ladder.json",
+        "docs/small-evals/e67-2026-12-08/rows/fresh-gate.json",
+        "docs/small-evals/e67-2026-12-08/rows/historical-iq2-development.json",
+        "docs/small-evals/e67-2026-12-08/rows/stage-c.json",
+        "docs/small-evals/e67-2026-12-08/rows/strata-development.json",
+        "docs/small-evals/e67-2026-12-08/summary.json",
+        "README.md",
+        "RELEASE.md"
+      ]
     }
   ],
   "e39_b0_local_draft": {
@@ -3872,5 +4001,12 @@
     "provenance": "docs/small-evals/e68-2026-12-08/PROVENANCE.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "One repeat, 32 hidden-test tasks. Bonsai alone/template/Qwen4 brief: 19/15/25 of 32; Qwen4 alone/frozen brief: 14/26 of 32. Model-written brief contrasts clear the frozen lift rule; the template and same-brief implementer contrasts are inconclusive. All 32 reviews said PASS, including seven hidden-test failures; revision never ran. Cross-phase comparisons are descriptive, samplers differ, and intervals are wide. Reduced rows, plans, summaries, offline analysis and original hashes are released; task material, brief text, patches and transcripts stay private. The local baseline decision is Qwen4 on Basalt writing a brief then implementing; this is not a general ranking or equivalence result. Separate from the unrun E68 Buun lead."
+  },
+  "e67_release_2026_12_08": {
+    "package": "docs/small-evals/e67-2026-12-08",
+    "date": "2026-12-08",
+    "provenance": "docs/small-evals/e67-2026-12-08/provenance.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "Compatibility and development evidence for Qwen4-35B-A3B on Niko1221's Strata engine on one 16 GB card. IQ2_XXS fits; IQ3_XXS is partial. Stage C stopped at 34/36; the fresh low-reasoning 32K gate failed at 35/36. Later user-authorized calculator and self-compaction stages are separate development records, not repairs of those gates. Selected stage summaries, scores, rules and hashes disclose stopped/unrun work; no 1M result or capacity maximum is claimed. This evaluates this engine/quantization/gate setup, not Qwen4 generally. Private prompts, inputs, sealed keys, traces, paths, models and binaries are withheld."
   }
 }
