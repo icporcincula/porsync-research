@@ -1,0 +1,48 @@
+{
+ "study": "Brief writer on a larger, mixed-difficulty pool (unnumbered private study, 2026-12-09 to 2026-12-10)",
+ "prepared": "2026-12-10",
+ "sources": [
+  {
+   "source": "[private store]/rows.jsonl",
+   "source_sha256": "e90bb9e64a1cf0f1e7bae1e912396990bafd067b03ba4886658599c7bc3d986b",
+   "released_path": "rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, UTC timestamps; added the author tier label; retained labels, task IDs, repeat, order, timing, usage and counters unchanged; sorted by repeat, task, arm",
+   "released_sha256": "9e8bff8ddb7af76302bcb9892a4575272a10f5c54c21fec20f8972093afc03aa"
+  },
+  {
+   "source": "[private store]/briefs/*.json",
+   "source_sha256": null,
+   "released_path": "brief-steps.jsonl",
+   "transformation": "One line per brief step (P and O), field allowlist; brief text, error text and changed file names withheld (counts kept); sorted by repeat, task, arm",
+   "released_sha256": "b9be4c84a81a7d3fd09941d17e4efb89de9b1cd9455b4f4955a2e16cca9c77dc"
+  },
+  {
+   "source": "[private store]/voided-restart-2026-12-10/*.json",
+   "source_sha256": null,
+   "released_path": "brief-steps-voided.jsonl",
+   "transformation": "Same allowlist as brief-steps.jsonl; the one brief killed by a Windows Update restart and voided; the unfinished attempt had no row",
+   "released_sha256": "2890dfb69cf71964d42de86337768c859309b69e4cc8f13c73c2fbe7d539a5b3"
+  },
+  {
+   "source": "[private store]/taxonomy_mechanical.json",
+   "source_sha256": "6709ca047d7a68dd8be2f8eb9818df4dac822997434af8e8391ed8169f2000d5",
+   "released_path": "failure-sorting.jsonl",
+   "transformation": "Mechanical file/edit-site comparison of each failed patch with the private reference fix, computed blind to arm; attempt IDs removed; patches and reference fixes withheld",
+   "released_sha256": "96bce3d834f803980b2339e0a2cc207057537992e9d042c8674437f1c4a84a24"
+  },
+  {
+   "source": "[private store]/plan.json",
+   "source_sha256": "f7688cc6fd27fe43a38a520063cbe174161bfa1d5054365b006ceac2ea394155",
+   "released_path": "plan.json",
+   "transformation": "JSON reserialized UTF-8/LF; absolute pi path removed, values unchanged",
+   "released_sha256": "053d09cdb1ce15c42f906609d0610f307966a6db32357be67e7479fd6be9ef71"
+  },
+  {
+   "source": "[private store]/analysis.json",
+   "source_sha256": "281addc599aa87f259f1dc75d3a31cfd811a0be3197e0a1f1fef48a7b473274e",
+   "released_path": "analysis.json",
+   "transformation": "JSON reserialized UTF-8/LF; values unchanged",
+   "released_sha256": "dbed3df659bb00374e50c2490aed3041eff37304527adf8bb0a8a7d192d72a0b"
+  }
+ ]
+}

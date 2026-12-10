@@ -1817,11 +1817,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "4e677a5b9306b0bb3ba9036f63889eedd35ae87199394083e3d711d49f8bc170"
+      "sha256": "f20fa880722287fc866a025699f01cc82b24f0b34f9b68de9abeee3da9fc3a22"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "37791c6376161c0d85b4123667401320ec7236dd2dfaecc845ba06d2720afd01"
+      "sha256": "c26b0abf6da36060d7c5ca05d07ffc72213f61bbc6102b69bd0949d08b557b31"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -1942,6 +1942,54 @@
     {
       "path": "docs/small-evals/brief-review-2026-12-09/verify.py",
       "sha256": "7b726be369bf27640bdc8f4c1bc7be4869d5ccc08a23639a644d8929c0dc6fe6"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/FILES.json",
+      "sha256": "2eee3b83e4406c7e1d7c867fdfe41c2cb184bdd954c5d7eb9ad0053ad499c005"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/PROVENANCE.json",
+      "sha256": "87f73c8fa78e4b72e86b22dda61df8f6031ea7a61a660d611e04ed7fcab27926"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/README.md",
+      "sha256": "288d79498011df7099aa7dcca5a81f7c29ae0861f4dc9d226a4b247c882ea777"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/analysis.json",
+      "sha256": "dbed3df659bb00374e50c2490aed3041eff37304527adf8bb0a8a7d192d72a0b"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/brief-steps-voided.jsonl",
+      "sha256": "2890dfb69cf71964d42de86337768c859309b69e4cc8f13c73c2fbe7d539a5b3"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/brief-steps.jsonl",
+      "sha256": "b9be4c84a81a7d3fd09941d17e4efb89de9b1cd9455b4f4955a2e16cca9c77dc"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/failure-sorting.jsonl",
+      "sha256": "96bce3d834f803980b2339e0a2cc207057537992e9d042c8674437f1c4a84a24"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/plan.json",
+      "sha256": "053d09cdb1ce15c42f906609d0610f307966a6db32357be67e7479fd6be9ef71"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/results.md",
+      "sha256": "ab1dcd3ba9c8533152a740660c6335342aafaec67f458bd59bd741fe1485639e"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/rows.jsonl",
+      "sha256": "9e8bff8ddb7af76302bcb9892a4575272a10f5c54c21fec20f8972093afc03aa"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/scripts/analyze.py",
+      "sha256": "a400caf4ce0453ef928aa23529fc1b7044b796a633d69613b6406b02deb42c07"
+    },
+    {
+      "path": "docs/small-evals/brief-writer-larger-pool-2026-12-10/verify.py",
+      "sha256": "d05671229d53fd87c0e0dddac7dd6ac14fcb3e86ce1af12030f0a7b09de660e1"
     },
     {
       "path": "docs/small-evals/e07-results.md",
@@ -4054,6 +4102,27 @@
         "README.md",
         "RELEASE.md"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "study": "Brief writer on a larger, mixed-difficulty pool",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/FILES.json",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/PROVENANCE.json",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/README.md",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/analysis.json",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/brief-steps-voided.jsonl",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/brief-steps.jsonl",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/failure-sorting.jsonl",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/plan.json",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/results.md",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/rows.jsonl",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/scripts/analyze.py",
+        "docs/small-evals/brief-writer-larger-pool-2026-12-10/verify.py",
+        "README.md",
+        "RELEASE.md"
+      ]
     }
   ],
   "e39_b0_local_draft": {
@@ -4697,5 +4766,12 @@
     "provenance": "docs/small-evals/brief-review-2026-12-09/PROVENANCE.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "One run, 48 tasks x 3 repeats. A brief lifts success +0.26 to +0.33. pi minus opencode brief -0.069 (interval -0.139 to -0.007), marginal; reviewer step +0.028 (-0.007 to +0.069), inconclusive. Task text, task authoring, hidden tests, brief and reviewer texts, patches and transcripts private; sampler each harness sends not observable; pi at ceiling on dev tasks, 16 harder tasks not calibrated; amendments A1 to A3 disclosed."
+  },
+  "brief_writer_release_2026_12_10": {
+    "package": "docs/small-evals/brief-writer-larger-pool-2026-12-10",
+    "date": "2026-12-10",
+    "provenance": "docs/small-evals/brief-writer-larger-pool-2026-12-10/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "One run, 72 tasks x 3 repeats, no review step. Both briefs lift success (+0.130 pi, +0.102 opencode over none). pi minus opencode brief +0.028 (interval -0.065 to +0.120), pi_noninferior, neither writer shown ahead; the earlier opencode lead was not reproduced. Failure sorting is mechanical (file and edit site), not one-reader. Task text, task authoring, hidden tests, brief texts, patches, transcripts and dev calibration private; sampler each harness sends not observable; calibration gate missed after three pool adjustments; two interruptions each rerun once, disclosed."
   }
 }

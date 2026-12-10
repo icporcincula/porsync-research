@@ -1,0 +1,158 @@
+{
+ "n_tasks": 72,
+ "repeats": [
+  1,
+  2,
+  3
+ ],
+ "successes": {
+  "N": 78,
+  "P": 106,
+  "O": 100
+ },
+ "attempts": {
+  "N": 216,
+  "P": 216,
+  "O": 216
+ },
+ "by_tier": {
+  "easy-moderate": {
+   "N": [
+    33,
+    72
+   ],
+   "P": [
+    41,
+    72
+   ],
+   "O": [
+    47,
+    72
+   ]
+  },
+  "moderate": {
+   "N": [
+    29,
+    72
+   ],
+   "P": [
+    29,
+    72
+   ],
+   "O": [
+    23,
+    72
+   ]
+  },
+  "hard": {
+   "N": [
+    16,
+    72
+   ],
+   "P": [
+    36,
+    72
+   ],
+   "O": [
+    30,
+    72
+   ]
+  }
+ },
+ "contrasts": {
+  "P-O": {
+   "n_tasks": 72,
+   "point": 0.028,
+   "ci95": [
+    -0.065,
+    0.12
+   ]
+  },
+  "P-N": {
+   "n_tasks": 72,
+   "point": 0.13,
+   "ci95": [
+    0.037,
+    0.222
+   ]
+  },
+  "O-N": {
+   "n_tasks": 72,
+   "point": 0.102,
+   "ci95": [
+    0.005,
+    0.199
+   ]
+  }
+ },
+ "q1": {
+  "o_better": false,
+  "pi_noninferior": true
+ },
+ "brief_effect_claimed": true,
+ "q2_exploratory_P-O": {
+  "easy-moderate": {
+   "n_tasks": 24,
+   "point": -0.083,
+   "ci95": [
+    -0.194,
+    0.028
+   ]
+  },
+  "moderate": {
+   "n_tasks": 24,
+   "point": 0.083,
+   "ci95": [
+    -0.097,
+    0.278
+   ]
+  },
+  "hard": {
+   "n_tasks": 24,
+   "point": 0.083,
+   "ci95": [
+    -0.069,
+    0.25
+   ]
+  },
+  "easy-moderate+moderate": {
+   "n_tasks": 48,
+   "point": -0.0,
+   "ci95": [
+    -0.111,
+    0.111
+   ]
+  }
+ },
+ "weight_descriptive": {
+  "total_tokens": {
+   "median_P": 47659.0,
+   "median_O": 240297.0,
+   "ratio": 0.198
+  },
+  "uncached_tokens": {
+   "median_P": 9379.5,
+   "median_O": 27581.0,
+   "ratio": 0.34
+  },
+  "secs": {
+   "median_P": 36.85,
+   "median_O": 91.4,
+   "ratio": 0.403
+  },
+  "tools": {
+   "median_P": 10.0,
+   "median_O": 17.0,
+   "ratio": 0.588
+  },
+  "requests": {
+   "median_P": 8.0,
+   "median_O": 13.0,
+   "ratio": 0.615
+  }
+ },
+ "brief_validity": {
+  "P": 211,
+  "O": 215
+ }
+}
