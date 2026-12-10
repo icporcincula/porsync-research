@@ -1,0 +1,40 @@
+{
+    "files": [
+        {
+            "path": "PROVENANCE.json",
+            "sha256": "e983a6ddc78ff3733f174cb69b741b597925c7d4be2051bf53ca18e26f3d3180"
+        },
+        {
+            "path": "README.md",
+            "sha256": "43924be56dbd9a6c0623e6ac1f0e2928ee0ea524ce9ad4ea5723f2f2ccc11cd5"
+        },
+        {
+            "path": "analysis.json",
+            "sha256": "0a01b381f303914b4378ea25a0f52580cb07fa7467d5a9d3d7c3c7c0e72781a9"
+        },
+        {
+            "path": "phases.jsonl",
+            "sha256": "eb5d24ab030c7ce87f3e04edb33ded33a37ae9aa03933207eae2ea45dc63986e"
+        },
+        {
+            "path": "plan.json",
+            "sha256": "5dfaa0a291ed3fa46fdf8f504b516926756ca1d6946e46858d685bc27e58461b"
+        },
+        {
+            "path": "results.md",
+            "sha256": "ae310f6994e6b681a9165dc81cc6c304857a5460d2004f1177e95cd77c5a740f"
+        },
+        {
+            "path": "rows.jsonl",
+            "sha256": "78af0e59d6bddbba674afa199541d6d566a2fb08b0e1a8b84e6ef65c3499c3c0"
+        },
+        {
+            "path": "scripts/analyze.py",
+            "sha256": "0d3dd7d02d8da118de92931d2db54e2e62104c7004458918788ecd1dd01f322c"
+        },
+        {
+            "path": "verify.py",
+            "sha256": "87c70480d9235eed1b5b897a64ace41ded35b983cd4e4b1f8e4143af7cd577ef"
+        }
+    ]
+}

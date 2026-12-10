@@ -1,0 +1,51 @@
+{
+ "n_rows": {
+  "S": 144,
+  "Z": 144
+ },
+ "startup_stop_s": {
+  "S": 1524.8,
+  "Z": 1434.7
+ },
+ "passes": {
+  "S": 72,
+  "Z": 72
+ },
+ "task_seconds": {
+  "S": 1253,
+  "Z": 1618
+ },
+ "pass_per_h_incl_startup": {
+  "S": 93.31,
+  "Z": 84.91
+ },
+ "pass_per_h_task_only": {
+  "S": 206.86,
+  "Z": 160.2
+ },
+ "ratio_S_over_Z_incl_startup": [
+  1.099,
+  [
+   1.026,
+   1.178
+  ]
+ ],
+ "ratio_S_over_Z_task_only": [
+  1.291,
+  [
+   1.173,
+   1.419
+  ]
+ ],
+ "success_diff_S_minus_Z": [
+  0.0,
+  [
+   -0.028,
+   0.028
+  ]
+ ],
+ "median_secs_per_attempt": {
+  "S": 8.5,
+  "Z": 10.9
+ }
+}

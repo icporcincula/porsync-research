@@ -1,0 +1,41 @@
+{
+ "study": "Speculative decoding on or off for coding-agent work (unnumbered private study, 2026-12-10)",
+ "prepared": "2026-12-10",
+ "sources": [
+  {
+   "source": "[private store]/rows.jsonl",
+   "source_sha256": "daa4932072e3fc87a0b692f29d1c639812ee334ef327cd0c26449e0c64c43baa",
+   "released_path": "rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note/reason/status/setup_error, changed file names, violation details, hidden-test output, tool-call counts, UTC timestamps; retained labels, task IDs, repeat, order, timing, usage and counters unchanged; sorted by repeat, task, arm",
+   "released_sha256": "78af0e59d6bddbba674afa199541d6d566a2fb08b0e1a8b84e6ef65c3499c3c0"
+  },
+  {
+   "source": "[private store]/plan.json",
+   "source_sha256": "d91cf32792e73d2d8fe293f0def6cd4f07c4c967af4947c4c4bfa66af865b37e",
+   "released_path": "plan.json",
+   "transformation": "Absolute pi path removed (version kept); otherwise unchanged and frozen before the first scored attempt",
+   "released_sha256": "5dfaa0a291ed3fa46fdf8f504b516926756ca1d6946e46858d685bc27e58461b"
+  },
+  {
+   "source": "[private store]/phases.jsonl",
+   "source_sha256": "eb5d24ab030c7ce87f3e04edb33ded33a37ae9aa03933207eae2ea45dc63986e",
+   "released_path": "phases.jsonl",
+   "transformation": "Copied unchanged",
+   "released_sha256": "eb5d24ab030c7ce87f3e04edb33ded33a37ae9aa03933207eae2ea45dc63986e"
+  },
+  {
+   "source": "[private store]/analysis.json",
+   "source_sha256": "0a01b381f303914b4378ea25a0f52580cb07fa7467d5a9d3d7c3c7c0e72781a9",
+   "released_path": "analysis.json",
+   "transformation": "Copied unchanged",
+   "released_sha256": "0a01b381f303914b4378ea25a0f52580cb07fa7467d5a9d3d7c3c7c0e72781a9"
+  },
+  {
+   "source": "scripts/e74_spec_study.py (analyze function)",
+   "source_sha256": "d10c3755642ac1ef91ba713c59a2aa9e598d5adf0f1650e686f9d210e6e50a1b",
+   "released_path": "scripts/analyze.py",
+   "transformation": "analyze() and boot() adapted to read the released reduced rows; same statistic and seed; the full private driver (hash in plan.json) is not released",
+   "released_sha256": "0d3dd7d02d8da118de92931d2db54e2e62104c7004458918788ecd1dd01f322c"
+  }
+ ]
+}
