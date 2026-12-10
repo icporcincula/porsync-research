@@ -1,0 +1,41 @@
+{
+ "study": "Harness input budget sweep for the Qwen4 implementer (unnumbered private study, 2026-12-10 to 2026-12-11)",
+ "prepared": "2026-12-11",
+ "sources": [
+  {
+   "source": "[private store]/rows.jsonl",
+   "source_sha256": "c9fc32b62cc36434423ac8d6fa13d9eac6be6b08837637410759228860a28e73",
+   "released_path": "rows.jsonl",
+   "transformation": "Explicit field allowlist; removed attempt IDs, free-text note, changed file names, violation details, hidden-test output, tool-call counts, UTC timestamps; retained labels, task IDs, repeat, order, timing, usage, compaction and resource counters and the short status/reason codes unchanged; sorted by repeat, task, arm",
+   "released_sha256": "45edbac6ea193e59c75ba0e7c3308a0d8cafe5eaeeff8718eab6a07c62e80ad4"
+  },
+  {
+   "source": "[private store]/plan.json",
+   "source_sha256": "2c9a187b69ac2d7837b7c7cd93af432febc8b1eda1a4b30b7048036866ae2233",
+   "released_path": "plan.json",
+   "transformation": "Absolute pi path removed (version kept); otherwise unchanged and frozen before the first scored attempt",
+   "released_sha256": "a4586098652bb49c2303d65ed58d104a7cc7e983c39ac0c28ad45d6d050421fa"
+  },
+  {
+   "source": "[private store]/phases.jsonl",
+   "source_sha256": "d4727dec35ada8a2bb8d4a5a2c4c123e9c38a2e684a4ae7451356a2eafca0193",
+   "released_path": "phases.jsonl",
+   "transformation": "Copied unchanged",
+   "released_sha256": "d4727dec35ada8a2bb8d4a5a2c4c123e9c38a2e684a4ae7451356a2eafca0193"
+  },
+  {
+   "source": "[private store]/analysis.json",
+   "source_sha256": "a2d699922989cb90b2e0a2da781a70067d349afd02dce0de3ef04de7a258c947",
+   "released_path": "analysis.json",
+   "transformation": "Copied unchanged",
+   "released_sha256": "a2d699922989cb90b2e0a2da781a70067d349afd02dce0de3ef04de7a258c947"
+  },
+  {
+   "source": "scripts/e76_budget_study.py (analyze function)",
+   "source_sha256": "6334a858e23c1c77db3bd5908c79dff9bf926396163c64d060d842d104b199fd",
+   "released_path": "scripts/analyze.py",
+   "transformation": "analyze() and boot() adapted to read the released reduced rows; same statistic and seed; the full private driver (hash in plan.json) is not released",
+   "released_sha256": "ba916d8d609d61643a1e9fbf2d32eb16bd38fec9e52792c15b92776982d1ba44"
+  }
+ ]
+}

@@ -1817,11 +1817,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "1056d240058fc2af15d3bdb20f061a180734f5672ceee43d4476c3e4f06b9215"
+      "sha256": "f84c0587c21c0fc179cf62cbb3a08947d14cffeb8d9d340c11e831ea7caa45b9"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "9be61bde0fe543a99a422f7b92d2d21dc04c0dd5e94923cb2fc67eeac6048b33"
+      "sha256": "80a3b2e4ec73dd96bf24435402619a5520442d98bf28d72d3f8b741d07b2ab74"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -3782,6 +3782,46 @@
     {
       "path": "docs/small-evals/spec-decoding-2026-12-10/verify.py",
       "sha256": "87c70480d9235eed1b5b897a64ace41ded35b983cd4e4b1f8e4143af7cd577ef"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/FILES.json",
+      "sha256": "a39380ca474904c330dbf8c6f90fcb5e0a31b367992504fda92d720bbc58ec78"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/PROVENANCE.json",
+      "sha256": "a9e69cb05fb3d76c780fc181773b19ef00979e0816f204777e88e68bee960432"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/README.md",
+      "sha256": "13276c17dbcb0fd50800b5a89001fdb38783e676e74612ea0d49fe89fc3969cf"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/analysis.json",
+      "sha256": "a2d699922989cb90b2e0a2da781a70067d349afd02dce0de3ef04de7a258c947"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/phases.jsonl",
+      "sha256": "d4727dec35ada8a2bb8d4a5a2c4c123e9c38a2e684a4ae7451356a2eafca0193"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/plan.json",
+      "sha256": "a4586098652bb49c2303d65ed58d104a7cc7e983c39ac0c28ad45d6d050421fa"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/results.md",
+      "sha256": "8eb4f3b2d36bbab3a92444fae950a7b2ab25426c989fc61518491eb3b70bdc29"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/rows.jsonl",
+      "sha256": "45edbac6ea193e59c75ba0e7c3308a0d8cafe5eaeeff8718eab6a07c62e80ad4"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/scripts/analyze.py",
+      "sha256": "ba916d8d609d61643a1e9fbf2d32eb16bd38fec9e52792c15b92776982d1ba44"
+    },
+    {
+      "path": "docs/small-evals/context-budget-2026-12-11/verify.py",
+      "sha256": "76013617c1117006bb5839863a31462467f94d29aa65fa5052eb428324af83ef"
     }
   ],
   "updates": [
@@ -4820,5 +4860,12 @@
     "provenance": "docs/small-evals/spec-decoding-2026-12-10/PROVENANCE.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "One run, 72 tasks x 2 repeats x 2 arms; briefs reused from the larger-pool study, so the implementation step only. Drafting (S) versus --spec 0 (Z): 1.29x passes per task-hour (1.17 to 1.42), 1.10x including startup (1.03 to 1.18), success 72/144 in both arms (S minus Z 0.000, -0.028 to +0.028, non-inferior). One engine, model and drafter. Two frozen-plan label slips (pool string, pi version) disclosed; free RAM briefly near the guard with no voided attempt. Task text, hidden tests, briefs, patches and transcripts private; sampler not observable."
+  },
+  "context_budget_release_2026_12_11": {
+    "package": "docs/small-evals/context-budget-2026-12-11",
+    "date": "2026-12-11",
+    "provenance": "docs/small-evals/context-budget-2026-12-11/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "One run, 72 tasks x 2 repeats x 4 arms; briefs reused from the larger-pool study, so the implementation step only. Patchsmith input budget 8K/16K/30K/60K: passes 73/72/70/72 of 144, all level; B8 and B16 non-inferior to B30 (lower bounds 0.000 and -0.014), no time saving, B60 not shown superior; no budget stops; only B8 compacted. Short tasks (median peak prompt about 5K tokens); budgets below 8K, retrieval or oracle arms and a smaller server context untested. Two frozen-plan label slips and a logging-only harness change disclosed; one B60 timeout counted as failure. Task text, hidden tests, briefs, patches and transcripts private; sampler not observable."
   }
 }
