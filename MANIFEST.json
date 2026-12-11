@@ -1817,11 +1817,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "56fa3143da65c45242d32ddc2edb3cafd9b849bd4e067367f7df65b11a19bd94"
+      "sha256": "60854776868b3f6f4967782f9d55dcc1c059d4517d7b280a310a53d9a64c551b"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "7a0546f604b6facac790db28bb8f5548e3486620e39c8c421c25897aeb7a9db2"
+      "sha256": "02f1bf963353a971f7dd35c622bb80fa812b124c2b1071d2eeeef68c4e19bae3"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4910,5 +4910,18 @@
     "provenance": "docs/small-evals/e66-stage-b-2026-12-11/PROVENANCE.json",
     "status": "selected publication; offline verifier and secret scan pass; no new inference in preparation",
     "limits": "One run, 32 tasks x 2 repeats x 2 harnesses x 2 models (256 attempts, all recorded), FreeHand against Patchsmith v5. Inkling 45 vs 35 of 64 (+0.156, 0.000 to +0.313), Bonsai 46 vs 13 of 64 (+0.516, +0.344 to +0.672); non-inferior at the -0.10 margin, slower per success (ratio 0.70, 0.19), label inconclusive, no efficiency claim. Patchsmith v5 on Bonsai mostly stopped early. Different server settings per model; Patchsmith's own client sampling differs from E52's; no human label audit; a deleted model file delayed the v5 arm and was restored from the pinned URL with a matching hash. The 128 base-harness Patchsmith rows are not analysed as v5. Task text, hidden tests, transcripts and raw logs private. Completes the study stopped in e66-2026-12-08, which stays as the historical record."
-  }
+  },
+  "reconciliations": [
+    {
+      "date": "2026-12-11",
+      "scope": [
+        "E74",
+        "E76",
+        "E66"
+      ],
+      "numerical_changes": false,
+      "withheld": "E75 development pilot; private VRAM and streaming KV screens",
+      "provenance": "Existing source hashes and package files unchanged; index and release note added."
+    }
+  ]
 }
