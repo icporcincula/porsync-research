@@ -1,0 +1,42 @@
+{
+ "bonsai": {
+  "verdict": "inconclusive",
+  "complete": true,
+  "clusters": 32,
+  "diff_point": 0.515625,
+  "diff_ci": [
+   0.34375,
+   0.671875
+  ],
+  "ratio_point": 0.18544705996157732,
+  "ratio_lo": 0.1067444232959571,
+  "successes": {
+   "freehand": 46.0,
+   "patchsmith": 13.0
+  },
+  "wall_s": {
+   "freehand": 32364.7,
+   "patchsmith": 1696.2
+  }
+ },
+ "inkling": {
+  "verdict": "inconclusive",
+  "complete": true,
+  "clusters": 32,
+  "diff_point": 0.15625,
+  "diff_ci": [
+   0.0,
+   0.3125
+  ],
+  "ratio_point": 0.6989497803398916,
+  "ratio_lo": 0.4920595751891803,
+  "successes": {
+   "freehand": 45.0,
+   "patchsmith": 35.0
+  },
+  "wall_s": {
+   "freehand": 31747.100000000002,
+   "patchsmith": 17258.600000000002
+  }
+ }
+}

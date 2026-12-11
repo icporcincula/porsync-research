@@ -1,0 +1,36 @@
+{
+    "files": [
+        {
+            "path": "PROVENANCE.json",
+            "sha256": "f89792747649923f650de1e9415239662bcd16a98a838c73c5b7f5a85bbb81e0"
+        },
+        {
+            "path": "README.md",
+            "sha256": "23fc0ce7f37ea2011f91b8d7b86ec59d43526204ebee7f47515cc9ddb910809c"
+        },
+        {
+            "path": "analysis.json",
+            "sha256": "0341dd2a8ef07c0658afc54bff4f54cdbd7947d06df662555bbad582f9e8eb18"
+        },
+        {
+            "path": "results.md",
+            "sha256": "b90d486d8ca0e764caf256c51b11f52b5b9091375ef218005445ad29ffc48bab"
+        },
+        {
+            "path": "rows.jsonl",
+            "sha256": "61c32ae920465c3360673f83cf9d7a053ae93f9a022386827e3db609abcfe8a2"
+        },
+        {
+            "path": "scripts/e66_analyze.py",
+            "sha256": "a12918e324785e8ac520802d0460e9d5f54460beb165c1302e9d2de7647dd5d9"
+        },
+        {
+            "path": "stage-b-freeze-record.md",
+            "sha256": "0b1b7b1702ffb841df626084e34476e62d0e35453bffa75afd3d4c33524b9295"
+        },
+        {
+            "path": "verify.py",
+            "sha256": "1f3e2eaf1c2e1e03c76eda051f17d76fd2ac7dd456d3814aafe85cfad206c6bf"
+        }
+    ]
+}
