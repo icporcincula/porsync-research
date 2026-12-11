@@ -3825,7 +3825,7 @@
     },
     {
       "path": "docs/small-evals/e66-stage-b-2026-12-11/FILES.json",
-      "sha256": "bfd7b6257097460d08edab05ace16369c481dca2f28d86d2303268b24aa4c37b"
+      "sha256": "81a2f03d3d99efd8c199a366c7fa82a97adea3f47f6fd4c565a3dcf5a6010da0"
     },
     {
       "path": "docs/small-evals/e66-stage-b-2026-12-11/PROVENANCE.json",
@@ -3841,7 +3841,7 @@
     },
     {
       "path": "docs/small-evals/e66-stage-b-2026-12-11/results.md",
-      "sha256": "b90d486d8ca0e764caf256c51b11f52b5b9091375ef218005445ad29ffc48bab"
+      "sha256": "5ca5a57a8e8fbbff80762a275794ef62bd26972c0c75ce649b10c5c501e37300"
     },
     {
       "path": "docs/small-evals/e66-stage-b-2026-12-11/rows.jsonl",

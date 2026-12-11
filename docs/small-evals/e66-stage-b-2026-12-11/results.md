@@ -23,7 +23,7 @@ The difference is the mean over tasks of FreeHand success minus Patchsmith v5 su
 - By task (pooling the two repeats), FreeHand passed more than v5 on 10 of 32 tasks on Inkling and 21 of 32 on Bonsai; v5 passed more on 3 and 1 tasks.
 - By family, FreeHand passed more attempts than v5 in every family on both models (for example Bonsai refactor 13 / 16 against 0 / 16, Inkling refactor 8 / 16 against 4 / 16). Families are 16 attempts per cell, so these splits are descriptive only.
 - Bonsai under Patchsmith v5 mostly stopped early (the `max_turns` stop or a loop stop), which explains its low success count and its median wall time of about 20 s. This is observed behaviour, not removed or retried.
-- FreeHand reached the 1,200 s attempt cap in 7 of 64 attempts on each model; v5 never did. No attempt hit the 65,536 generated-token cap.
+- FreeHand reached the 1,200 s attempt cap in 7 of 64 attempts on each model; v5 never did. Capped attempts are still scored by the hidden tests on the work saved at the cap: 3 of the 14 passed, 11 failed. No attempt hit the 65,536 generated-token cap.
 - Four FreeHand rows carry a `server_error` flag (three Inkling, one Bonsai); they are valid scored attempts and are kept.
 
 ## What this does and does not show
