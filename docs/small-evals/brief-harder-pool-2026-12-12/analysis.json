@@ -1,0 +1,185 @@
+{
+ "t74x": {
+  "n_tasks": 60,
+  "repeats": [
+   1,
+   2,
+   3
+  ],
+  "successes": {
+   "N": 113,
+   "P": 129
+  },
+  "attempts": {
+   "N": 180,
+   "P": 180
+  },
+  "by_tier": {
+   "easy-moderate": {
+    "N": [
+     42,
+     54
+    ],
+    "P": [
+     43,
+     54
+    ]
+   },
+   "hard": {
+    "N": [
+     32,
+     54
+    ],
+    "P": [
+     38,
+     54
+    ]
+   },
+   "moderate": {
+    "N": [
+     39,
+     72
+    ],
+    "P": [
+     48,
+     72
+    ]
+   }
+  },
+  "P-N": {
+   "n_tasks": 60,
+   "point": 0.089,
+   "ci95": [
+    -0.006,
+    0.183
+   ]
+  },
+  "P-N_by_tier": {
+   "easy-moderate": {
+    "n_tasks": 18,
+    "point": 0.019,
+    "ci95": [
+     -0.13,
+     0.167
+    ]
+   },
+   "hard": {
+    "n_tasks": 18,
+    "point": 0.111,
+    "ci95": [
+     -0.056,
+     0.278
+    ]
+   },
+   "moderate": {
+    "n_tasks": 24,
+    "point": 0.125,
+    "ci95": [
+     -0.042,
+     0.278
+    ]
+   }
+  },
+  "median_task_seconds": {
+   "N": 13.6725,
+   "P": 7.3355
+  },
+  "per_task": {
+   "P_ahead": 23,
+   "N_ahead": 11,
+   "tied": 26,
+   "zero_of_all_in_both_arms": 1,
+   "all_in_both_arms": 14
+  },
+  "outcome_codes": {
+   "N:loop": 4,
+   "N:success": 113,
+   "N:wrong_patch": 63,
+   "P:success": 129,
+   "P:wrong_patch": 51
+  }
+ },
+ "t75x": {
+  "n_tasks": 60,
+  "repeats": [
+   1,
+   2,
+   3
+  ],
+  "successes": {
+   "N": 60,
+   "P": 86
+  },
+  "attempts": {
+   "N": 180,
+   "P": 180
+  },
+  "by_tier": {
+   "hard": {
+    "N": [
+     29,
+     126
+    ],
+    "P": [
+     51,
+     126
+    ]
+   },
+   "mid": {
+    "N": [
+     31,
+     54
+    ],
+    "P": [
+     35,
+     54
+    ]
+   }
+  },
+  "P-N": {
+   "n_tasks": 60,
+   "point": 0.144,
+   "ci95": [
+    0.061,
+    0.228
+   ]
+  },
+  "P-N_by_tier": {
+   "hard": {
+    "n_tasks": 42,
+    "point": 0.175,
+    "ci95": [
+     0.079,
+     0.278
+    ]
+   },
+   "mid": {
+    "n_tasks": 18,
+    "point": 0.074,
+    "ci95": [
+     -0.093,
+     0.241
+    ]
+   }
+  },
+  "median_task_seconds": {
+   "N": 15.406500000000001,
+   "P": 8.163499999999999
+  },
+  "per_task": {
+   "P_ahead": 27,
+   "N_ahead": 8,
+   "tied": 25,
+   "zero_of_all_in_both_arms": 12,
+   "all_in_both_arms": 3
+  },
+  "outcome_codes": {
+   "N:boundary_violation": 2,
+   "N:loop": 4,
+   "N:success": 60,
+   "N:wrong_patch": 114,
+   "P:success": 86,
+   "P:wrong_patch": 94
+  }
+ }
+}

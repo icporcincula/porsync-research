@@ -1,0 +1,48 @@
+{
+ "study": "Pi brief vs no brief on two harder pools, t74x and t75x (unnumbered private development evals, 2026-12-12)",
+ "prepared": "2026-12-12",
+ "sources": [
+  {
+   "source": "[private store]/t74x/rows.jsonl",
+   "source_sha256": "8c65416ad53c74b6ed86dd104c3a5a4062c36a60b68f5732433920ba39f26aa6",
+   "released_path": "rows-t74x.jsonl",
+   "transformation": "Explicit field allowlist; added tier from the pool definition; removed attempt IDs, free-text note, changed file names, violation details, hidden-test output, tool-call counts, test flags, UTC timestamps, swap counters; retained labels, task IDs, repeat, order, timing, usage and resource counters; sorted by repeat, task, arm",
+   "released_sha256": "aa206628fdcb1499afe5ef39df736e0b9b81b6a103d095bd0b610db026f4d7b2"
+  },
+  {
+   "source": "[private store]/t74x/plan.json",
+   "source_sha256": "ad9c776b7c61c8f76d2d94c1353a69e2486e1eb656fc1dbae9a86f3df2a90761",
+   "released_path": "plan-t74x.json",
+   "transformation": "Absolute local pi path removed (version kept); otherwise unchanged and frozen before the first scored attempt; embedded source-file hashes are of private scripts",
+   "released_sha256": "112fdbe2fd493b64b1f29c557720a3181594fd161dd3bb44d2ed7ad43e964c35"
+  },
+  {
+   "source": "[private store]/t74x/analysis.json",
+   "source_sha256": "97fd65420ca94535cd6d77b91e12d857457e26d67f1ccd556e2931ceaebe457d",
+   "released_path": "analysis.json (recomputed by scripts/analyze.py, compared with the private value)",
+   "transformation": "Not released as is; the offline analyzer recomputes these values from the reduced rows",
+   "released_sha256": null
+  },
+  {
+   "source": "[private store]/t75x/rows.jsonl",
+   "source_sha256": "f3ac88cceb671f8b52f46bdc28e303a6b4fed0ff58fa76912fac842c2987a37e",
+   "released_path": "rows-t75x.jsonl",
+   "transformation": "Explicit field allowlist; added tier from the pool definition; removed attempt IDs, free-text note, changed file names, violation details, hidden-test output, tool-call counts, test flags, UTC timestamps, swap counters; retained labels, task IDs, repeat, order, timing, usage and resource counters; sorted by repeat, task, arm",
+   "released_sha256": "f36c51e39e8973e030eaf0c3a28dd844a98f5252e8e70625771517d0c6587ecb"
+  },
+  {
+   "source": "[private store]/t75x/plan.json",
+   "source_sha256": "539399a0ee73f45270a0d209b12503c43fe59540592068093aea6c251e76c3bc",
+   "released_path": "plan-t75x.json",
+   "transformation": "Absolute local pi path removed (version kept); otherwise unchanged and frozen before the first scored attempt; embedded source-file hashes are of private scripts",
+   "released_sha256": "70c1780423c8955fe206c0d64b15068a43d8fbde2a30e1161821cdc981be606b"
+  },
+  {
+   "source": "[private store]/t75x/analysis.json",
+   "source_sha256": "e5736acb04be624f7271fec5e7b47eb03abf056c38f16f4c76e390d1b36e5d1b",
+   "released_path": "analysis.json (recomputed by scripts/analyze.py, compared with the private value)",
+   "transformation": "Not released as is; the offline analyzer recomputes these values from the reduced rows",
+   "released_sha256": null
+  }
+ ]
+}

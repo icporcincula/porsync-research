@@ -1817,11 +1817,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "60854776868b3f6f4967782f9d55dcc1c059d4517d7b280a310a53d9a64c551b"
+      "sha256": "9f02d1506e6833253e493cf2d20b52b4e3eb1765da4143dbb72d569994068dae"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "02f1bf963353a971f7dd35c622bb80fa812b124c2b1071d2eeeef68c4e19bae3"
+      "sha256": "df8e3c4e792104fcd23d276b0300e0895f926400adb890eec6adbdb3d09607d8"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -3858,6 +3858,50 @@
     {
       "path": "docs/small-evals/e66-stage-b-2026-12-11/verify.py",
       "sha256": "1f3e2eaf1c2e1e03c76eda051f17d76fd2ac7dd456d3814aafe85cfad206c6bf"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/analysis.json",
+      "sha256": "087c3c3f28ee1c91d7d090bc9e04145090a1f796cd81a1bfdadc68ee074d79b8"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/FILES.json",
+      "sha256": "48aba59efaa51dbd4641dadd6b1f65fa7c07bc636a33ba4d6c726d94f47a57b8"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/plan-t74x.json",
+      "sha256": "112fdbe2fd493b64b1f29c557720a3181594fd161dd3bb44d2ed7ad43e964c35"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/plan-t75x.json",
+      "sha256": "70c1780423c8955fe206c0d64b15068a43d8fbde2a30e1161821cdc981be606b"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/PROVENANCE.json",
+      "sha256": "6b8f130088bc218cbb0acde7d946965b6bee5508c1e50178f487f28ea19143c8"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/README.md",
+      "sha256": "ada6657ace0cbcd7181074c4a2382504c67256c8d8e0c91ea707db8a9ad7de08"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/results.md",
+      "sha256": "34d3836bc1f88e4e036d069b802789fcaa0bfbd7214c2d670bbc85352859bb26"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/rows-t74x.jsonl",
+      "sha256": "aa206628fdcb1499afe5ef39df736e0b9b81b6a103d095bd0b610db026f4d7b2"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/rows-t75x.jsonl",
+      "sha256": "f36c51e39e8973e030eaf0c3a28dd844a98f5252e8e70625771517d0c6587ecb"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/scripts/analyze.py",
+      "sha256": "ed963998c1998ce415936ad6922d1af0a06a417fd4c6f320563f5c2ca4923aca"
+    },
+    {
+      "path": "docs/small-evals/brief-harder-pool-2026-12-12/verify.py",
+      "sha256": "69b5827ae8070650684f3fe112379c5807dbb2866cdc2a1cb88b1354e33dc704"
     }
   ],
   "updates": [
@@ -4238,6 +4282,24 @@
         "docs/small-evals/brief-writer-larger-pool-2026-12-10/verify.py",
         "README.md",
         "RELEASE.md"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "study": "Pi brief vs no brief on two harder pools (t74x, t75x)",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/brief-harder-pool-2026-12-12/analysis.json",
+        "docs/small-evals/brief-harder-pool-2026-12-12/FILES.json",
+        "docs/small-evals/brief-harder-pool-2026-12-12/plan-t74x.json",
+        "docs/small-evals/brief-harder-pool-2026-12-12/plan-t75x.json",
+        "docs/small-evals/brief-harder-pool-2026-12-12/PROVENANCE.json",
+        "docs/small-evals/brief-harder-pool-2026-12-12/README.md",
+        "docs/small-evals/brief-harder-pool-2026-12-12/results.md",
+        "docs/small-evals/brief-harder-pool-2026-12-12/rows-t74x.jsonl",
+        "docs/small-evals/brief-harder-pool-2026-12-12/rows-t75x.jsonl",
+        "docs/small-evals/brief-harder-pool-2026-12-12/scripts/analyze.py",
+        "docs/small-evals/brief-harder-pool-2026-12-12/verify.py"
       ]
     }
   ],
@@ -4923,5 +4985,12 @@
       "withheld": "E75 development pilot; private VRAM and streaming KV screens",
       "provenance": "Existing source hashes and package files unchanged; index and release note added."
     }
-  ]
+  ],
+  "brief_harder_pool_release_2026_12_12": {
+    "package": "docs/small-evals/brief-harder-pool-2026-12-12",
+    "date": "2026-12-12",
+    "provenance": "docs/small-evals/brief-harder-pool-2026-12-12/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "Two unnumbered private development evals, 60 tasks x 3 repeats x 2 arms each, no claim rule. t74x (easy pool): 113 vs 129 of 180, P minus N +0.089 (-0.006 to +0.183). t75x (harder pool): 60 vs 86 of 180, +0.144 (+0.061 to +0.228), hard tier +0.175, mid tier +0.074 (includes zero). Intervals across pools overlap; one author per pool, one model and machine. t74x had one cleared and rerun half-started attempt (disclosed). Unscored dev calibrations not released. Task text, hidden tests, briefs, patches and transcripts private; sampler not observable."
+  }
 }

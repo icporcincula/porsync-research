@@ -1,0 +1,44 @@
+{
+    "files": [
+        {
+            "path": "PROVENANCE.json",
+            "sha256": "6b8f130088bc218cbb0acde7d946965b6bee5508c1e50178f487f28ea19143c8"
+        },
+        {
+            "path": "README.md",
+            "sha256": "ada6657ace0cbcd7181074c4a2382504c67256c8d8e0c91ea707db8a9ad7de08"
+        },
+        {
+            "path": "analysis.json",
+            "sha256": "087c3c3f28ee1c91d7d090bc9e04145090a1f796cd81a1bfdadc68ee074d79b8"
+        },
+        {
+            "path": "plan-t74x.json",
+            "sha256": "112fdbe2fd493b64b1f29c557720a3181594fd161dd3bb44d2ed7ad43e964c35"
+        },
+        {
+            "path": "plan-t75x.json",
+            "sha256": "70c1780423c8955fe206c0d64b15068a43d8fbde2a30e1161821cdc981be606b"
+        },
+        {
+            "path": "results.md",
+            "sha256": "34d3836bc1f88e4e036d069b802789fcaa0bfbd7214c2d670bbc85352859bb26"
+        },
+        {
+            "path": "rows-t74x.jsonl",
+            "sha256": "aa206628fdcb1499afe5ef39df736e0b9b81b6a103d095bd0b610db026f4d7b2"
+        },
+        {
+            "path": "rows-t75x.jsonl",
+            "sha256": "f36c51e39e8973e030eaf0c3a28dd844a98f5252e8e70625771517d0c6587ecb"
+        },
+        {
+            "path": "scripts/analyze.py",
+            "sha256": "ed963998c1998ce415936ad6922d1af0a06a417fd4c6f320563f5c2ca4923aca"
+        },
+        {
+            "path": "verify.py",
+            "sha256": "69b5827ae8070650684f3fe112379c5807dbb2866cdc2a1cb88b1354e33dc704"
+        }
+    ]
+}
