@@ -1808,6 +1808,34 @@
   ],
   "files": [
     {
+      "path": "packages/porsync-eval/.gitignore",
+      "sha256": "e982c1a92cf30a04a25cc753da3ccb902d964f8d4f778cb7e5a969c0bf6f85ab"
+    },
+    {
+      "path": "packages/porsync-eval/README.md",
+      "sha256": "a6d7cb3dc15f41bccce6f64d8f4d8c6e444cadf9e8d7e26ca5b312a093016b56"
+    },
+    {
+      "path": "packages/porsync-eval/pyproject.toml",
+      "sha256": "463b56ce33df5e2eb69339598a7403226a89f2ef0a54d22500b6236b1124b6cb"
+    },
+    {
+      "path": "packages/porsync-eval/src/porsync_eval/__init__.py",
+      "sha256": "a2c80ee14c44de38b0626b432d57c8dfe4287b2a73178f0cbed739ba7fad30cb"
+    },
+    {
+      "path": "packages/porsync-eval/src/porsync_eval/integrity.py",
+      "sha256": "01d81ae60cf0513d5cb28da52d8ff809bdb182850034b167513382cb81847d8b"
+    },
+    {
+      "path": "packages/porsync-eval/tests/test_core.py",
+      "sha256": "6b23df74acf861a37b27cff9aa3497ead6f8cd403edafc723d3e116bb384b988"
+    },
+    {
+      "path": "packages/porsync-eval/tests/test_releases.py",
+      "sha256": "f0059fcefa9bdfbcfd6978fe17cac7fd0d063786c588ea2c65f407e78959541d"
+    },
+    {
       "path": ".gitattributes",
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
@@ -1821,7 +1849,7 @@
     },
     {
       "path": "RELEASE.md",
-      "sha256": "df8e3c4e792104fcd23d276b0300e0895f926400adb890eec6adbdb3d09607d8"
+      "sha256": "9a9d54112fd5b16f5606db7e60b0148b78ff8b8e59e52b04c8dca56a62d1ba26"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
