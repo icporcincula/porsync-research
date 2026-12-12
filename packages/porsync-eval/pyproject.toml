@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "porsync-eval"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Offline paired analysis of released Porsync studies"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
