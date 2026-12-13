@@ -19,6 +19,10 @@
   "sol": {
    "mean_turns": 7.6,
    "passed": 14
+  },
+  "vague": {
+   "mean_turns": 10.6,
+   "passed": 13
   }
  },
  "n_tasks": 27,
@@ -57,6 +61,31 @@
    "a_only": 5,
    "b_only": 2,
    "p": 0.4531
+  },
+  "vague_vs_astra": {
+   "a_only": 3,
+   "b_only": 8,
+   "p": 0.2266
+  },
+  "vague_vs_none": {
+   "a_only": 6,
+   "b_only": 4,
+   "p": 0.7539
+  },
+  "vague_vs_opus": {
+   "a_only": 2,
+   "b_only": 10,
+   "p": 0.0386
+  },
+  "vague_vs_self": {
+   "a_only": 4,
+   "b_only": 7,
+   "p": 0.5488
+  },
+  "vague_vs_sol": {
+   "a_only": 4,
+   "b_only": 5,
+   "p": 1.0
   }
  },
  "unflagged_21_passed": {
@@ -64,6 +93,7 @@
   "none": 10,
   "opus": 18,
   "self": 13,
-  "sol": 13
+  "sol": 13,
+  "vague": 13
  }
 }

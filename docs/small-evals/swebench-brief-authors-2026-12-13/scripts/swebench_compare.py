@@ -1,6 +1,6 @@
 import json
 from math import comb
-arms={'none':'batch-2026-12-13','self':'batch-P-2026-12-13','astra':'batch-astra-2026-12-13','sol':'batch-sol-2026-12-13','opus':'batch-opus-2026-12-13'}
+arms={'none':'batch-2026-12-13','self':'batch-P-2026-12-13','astra':'batch-astra-2026-12-13','sol':'batch-sol-2026-12-13','opus':'batch-opus-2026-12-13','vague':'batch-opusvague-2026-12-13'}
 R={}
 for k,v in arms.items():
     d={}
@@ -19,6 +19,7 @@ for k in R:
     ps=[R[k].get(i,{}).get('passed') for i in valid]
     t=[R[k][i]['turns'] for i in valid if i in R[k]]
     print(k,len(valid),sum(1 for p in ps if p),'avg turns %.1f'%(sum(t)/len(t)))
-for a in ['self','astra','sol','opus']:
+for a in ['self','astra','sol','opus','vague']:
     print(a,'vs none (a-only,none-only,p):',sign(a,'none'))
 print('opus vs self',sign('opus','self'),'opus vs astra',sign('opus','astra'),'opus vs sol',sign('opus','sol'))
+print('vague vs opus',sign('vague','opus'),'vague vs self',sign('vague','self'),'vague vs astra',sign('vague','astra'),'vague vs sol',sign('vague','sol'))

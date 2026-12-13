@@ -23,9 +23,9 @@ res = {'n_tasks': len(ids), 'arms': {}, 'sign': {}}
 for a in R:
     res['arms'][a] = {'passed': sum(R[a][i]['passed'] for i in ids),
                       'mean_turns': round(sum(R[a][i]['turns'] for i in ids) / len(ids), 1)}
-for a in ['self', 'astra', 'sol', 'opus']:
+for a in ['self', 'astra', 'sol', 'opus', 'vague']:
     res['sign'][a + '_vs_none'] = sign(a, 'none')
-for a, b in [('opus', 'self'), ('opus', 'astra'), ('opus', 'sol')]:
+for a, b in [('opus', 'self'), ('opus', 'astra'), ('opus', 'sol'), ('vague', 'opus'), ('vague', 'self'), ('vague', 'astra'), ('vague', 'sol')]:
     res['sign'][a + '_vs_' + b] = sign(a, b)
 fl = ['django__django-' + n for n in '12965 14011 14034 15280 16560 16662'.split()]
 nf = [i for i in ids if i not in fl]

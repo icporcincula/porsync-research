@@ -1,8 +1,10 @@
-# Who writes the brief? SWE-bench Verified Django, five arms
+# Who writes the brief? SWE-bench Verified Django, six arms
 
-Prepared 2026-12-13. **One run, 27 valid Django tasks per arm, five arms; exploratory, no claim rule.** Local coding baseline (Qwen4-35B-A3B on Basalt v0.7.0, NVFP4, implementer Patchsmith v5, 30 turns, 30,000-token input budget). The brief is appended to the implementer prompt as `# Brief`.
+Prepared 2026-12-13. **One run, 27 valid Django tasks per arm, six arms (five plus a vague-brief arm added the same day); exploratory, no claim rule.** Local coding baseline (Qwen4-35B-A3B on Basalt v0.7.0, NVFP4, implementer Patchsmith v5, 30 turns, 30,000-token input budget). The brief is appended to the implementer prompt as `# Brief`.
 
-Arms: no brief; Qwen4 self-brief; briefs authored by `gpt-6.2-astra`, `gpt-6.1-sol` and `claude-opus-5-5`, all at medium effort. Result (passed of 27): **none 11, self 16, Astra 18, Sol 14, Opus 21.** Exact two-sided sign tests on discordant pairs, uncorrected: Opus vs none 11-1 (p=0.0063); Astra vs none 8-1 (p=0.039); self vs none 8-3 (p=0.23); Sol vs none 5-2 (p=0.45); Opus vs Sol 7-0 (p=0.016); Opus vs Astra 4-1 (p=0.38); Opus vs self 7-2 (p=0.18). See [results.md](results.md).
+Arms: no brief; Qwen4 self-brief; briefs authored by `gpt-6.2-astra`, `gpt-6.1-sol` and `claude-opus-5-5`, all at medium effort. Result (passed of 27): **none 11, self 16, Astra 18, Sol 14, Opus 21, vague 13.** Exact two-sided sign tests on discordant pairs, uncorrected: Opus vs none 11-1 (p=0.0063); Astra vs none 8-1 (p=0.039); self vs none 8-3 (p=0.23); Sol vs none 5-2 (p=0.45); Opus vs Sol 7-0 (p=0.016); Opus vs Astra 4-1 (p=0.38); Opus vs self 7-2 (p=0.18).
+
+**Vague arm** (`claude-opus-5-5`, medium effort, told to give diagnosis only: no function, class or attribute names, no plan steps; 73-91 body words): 13/27, vs none 6-4 (p=0.75), vs Opus 2-10 (p=0.039), vs self 4-7, vs Astra 3-8, vs Sol 4-5, all uncorrected. It does not beat no brief and trails the specific Opus brief, consistent with the Opus lead coming from prescriptiveness, but this is one run. Its briefs are concept-level rather than blind (django-10554 names shared-versus-copied subqueries) and django-14034's rests partly on the author's recall of the real fix. Lexical check: 0 fences, 0 verbatim gold lines, 0 new identifiers. See [results.md](results.md).
 
 ## Offline verification
 

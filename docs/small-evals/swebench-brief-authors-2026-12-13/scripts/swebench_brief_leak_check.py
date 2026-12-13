@@ -11,7 +11,7 @@ def gold(p):
         elif ln.startswith('-'): rem.append(ln[1:].strip())
     return add,rem
 idre=re.compile(r'[A-Za-z_][A-Za-z0-9_]{5,}')
-for arm in ['opus-5-5','gpt-6.2-astra','gpt-6.1-sol']:
+for arm in ['opus-5-5','gpt-6.2-astra','gpt-6.1-sol','opus-5-5-vague']:
     tot=dict(fence=0,line=0,newid=0,briefs=0,flag=0)
     for f in sorted(glob.glob(rf'C:\swb\brief-ws\out\{arm}\*.BRIEF.md')):
         iid=os.path.basename(f).split('.BRIEF')[0]
