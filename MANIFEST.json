@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "9f02d1506e6833253e493cf2d20b52b4e3eb1765da4143dbb72d569994068dae"
+      "sha256": "f35d6232369f5aeb719b8a10e40121ab5032b4290d597b8b58bd82aa49642767"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "9a9d54112fd5b16f5606db7e60b0148b78ff8b8e59e52b04c8dca56a62d1ba26"
+      "sha256": "b0d36fabec924d5e8b7ae10a854b70d96886013bba264c876e3ad70149689492"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -3930,6 +3930,46 @@
     {
       "path": "docs/small-evals/brief-harder-pool-2026-12-12/verify.py",
       "sha256": "69b5827ae8070650684f3fe112379c5807dbb2866cdc2a1cb88b1354e33dc704"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/README.md",
+      "sha256": "0559dcbae203426f38eaee5ba9fba8500753f569260d4d2725adf17bcd5ed84f"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/results.md",
+      "sha256": "7fc4f57bcc909b0bb2cd1471a74730601d52451885af33ed66136472cda0bce8"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/rows.jsonl",
+      "sha256": "d468b1b1b41a804ce0a36b9dee045d33edb96db6b131abc11c29df25f6d3855c"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/analysis.json",
+      "sha256": "e8284b5617470ffa07ae8c007b4371028e9c4608061d1817ff68b2c1c2ac353f"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/PROVENANCE.json",
+      "sha256": "84389cd61c066f20e4eb70e18e555b88eb0f200109165c7f229a6a3ef30e9b1b"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/scripts/analyze.py",
+      "sha256": "6956ebf4d26ca7633fbb29ec8a87d40c85a898f181b1c608c767e8d0aff7bdcd"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/scripts/swebench_compare.py",
+      "sha256": "31162b441a104ed42c93a1b712aae5216fab6183caea4c1ecc346e906999293d"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/scripts/swebench_brief_leak_check.py",
+      "sha256": "9ea554b2c3c1dbb6041b5a898579824e17bfe417d551c1446a31afeeaf1a4494"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/verify.py",
+      "sha256": "b193278538c2000e78cb5e1352ccc3a9a1164c1637bb4706940c32e639b87e32"
+    },
+    {
+      "path": "docs/small-evals/swebench-brief-authors-2026-12-13/FILES.json",
+      "sha256": "0abf4c530524c659372084960fba2172c03721fb505daf72891376e8617e0f9f"
     }
   ],
   "updates": [
@@ -5020,5 +5060,12 @@
     "provenance": "docs/small-evals/brief-harder-pool-2026-12-12/PROVENANCE.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "Two unnumbered private development evals, 60 tasks x 3 repeats x 2 arms each, no claim rule. t74x (easy pool): 113 vs 129 of 180, P minus N +0.089 (-0.006 to +0.183). t75x (harder pool): 60 vs 86 of 180, +0.144 (+0.061 to +0.228), hard tier +0.175, mid tier +0.074 (includes zero). Intervals across pools overlap; one author per pool, one model and machine. t74x had one cleared and rerun half-started attempt (disclosed). Unscored dev calibrations not released. Task text, hidden tests, briefs, patches and transcripts private; sampler not observable."
+  },
+  "swebench_brief_authors_release_2026_12_13": {
+    "package": "docs/small-evals/swebench-brief-authors-2026-12-13",
+    "date": "2026-12-13",
+    "provenance": "docs/small-evals/swebench-brief-authors-2026-12-13/PROVENANCE.json",
+    "status": "reviewed selected publication; no new inference",
+    "limits": "Exploratory single run, 27 Django tasks x 5 arms, no claim rule, simplified scoring (not the official harness). Passed: none 11, self 16, Astra 18, Sol 14, Opus 21; Opus vs none p=0.0063 uncorrected. Opus briefs most prescriptive; lexical gold check only. 3 invalid tasks excluded; DeepSeek/MiMo dropped. Briefs, patches, test output and transcripts private."
   }
 }

@@ -1,0 +1,43 @@
+{
+ "valid_ids": [
+  "django__django-12193",
+  "django__django-14089",
+  "django__django-15987",
+  "django__django-13741",
+  "django__django-13807",
+  "django__django-15277",
+  "django__django-15127",
+  "django__django-13089",
+  "django__django-11433",
+  "django__django-10973",
+  "django__django-16662",
+  "django__django-11149",
+  "django__django-15814",
+  "django__django-13568",
+  "django__django-13670",
+  "django__django-11728",
+  "django__django-15375",
+  "django__django-13121",
+  "django__django-14034",
+  "django__django-15525",
+  "django__django-15280",
+  "django__django-13401",
+  "django__django-12965",
+  "django__django-10554",
+  "django__django-13128",
+  "django__django-16560",
+  "django__django-14011"
+ ],
+ "excluded_invalid": [
+  "django__django-16145",
+  "django__django-13343",
+  "django__django-11138"
+ ],
+ "original_rows_sha256": {
+  "none": "22e525c64ef05027b104db5f1452969630f0bc0120dc836e0e72d76c9ce13a8a",
+  "self": "3c5fedf68a8811279b888c66f7f1cf8f7cb9786423b1459e1666a87c1f0b610c",
+  "astra": "ade6274ca2fb16ee9b4704d27ec2e7cdc3ecec39258123de5b93c891fdda63cf",
+  "sol": "a828cec3791d71cc161105df3fbb8196eb4a2393dfcbb16c77f7def153fc1f6a",
+  "opus": "55996059422ee96deb8baa37ae67336b38741dc5a3b80169e2b911b7363a0ce5"
+ }
+}
