@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "source_sha256": {
+    "worker.jsonl": "1afca0a449a0cf1fd8716a8f6615e5dd5c830767329494feafc6019ef9e1fb67",
+    "keyword.json": "e4a3d0e2845d822427c5bf42cb859fe5f3b02daae559a04cbe96425e433cae1c",
+    "plan.json": "35b06092977264b42c43eec013905cd0b982c0837a4f56ad123efc071998bd5e",
+    "export.py": "9696a6ad60e2e3eafddaff6b6142b091cf5f1fd8299b93ef765a3899cd384d03",
+    "e78-results.md": "e512473381b8b5eb8ebb48b3eb8fd8f3840d05f593f8f840b665beee26d3ef02",
+    "scores.jsonl": "417964deaad2d56bea315de556cd219b95c5d2374e35db6839f1ecd44a1a0015",
+    "summary.json": "0425ae396044e5e622887412ccd13195458b75aea2721de44a822f9ec36dc2c3",
+    "freeze.json": "d8d2df73101f724e43aa4efcfd3ecea494a57916b9fc3290248044eaf24f2526",
+    "analyze.py": "eb7a149d14028c37596e0647d8bcf7730d66e5a8e5ad4517b6e0966c582227cb"
+  },
+  "transformations": [
+    "Worker rows reduced to seed, condition, detail, score, timings and tool counts. No answer text or tool arguments.",
+    "Prepared contexts reduced to sizes, survival indicators, whole-sentence matches and timings. Times rounded by export.py.",
+    "Summary, selected scores, report, worker freeze and offline analysis copied byte for byte. No vendored code or weights."
+  ],
+  "limits": "Independent arithmetic check only. Generation, raw score validation and private harness inputs excluded."
+}

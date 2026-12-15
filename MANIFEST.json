@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f35d6232369f5aeb719b8a10e40121ab5032b4290d597b8b58bd82aa49642767"
+      "sha256": "d1de5669686669e71f6d57fe0c18135298d9f152c1c42f5bd485a7f65a500fd1"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "b0d36fabec924d5e8b7ae10a854b70d96886013bba264c876e3ad70149689492"
+      "sha256": "4f4692fab43f88ea8c1661984f91ebbd4cc636818e189009477f2aa837bfe0dc"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -3970,6 +3970,30 @@
     {
       "path": "docs/small-evals/swebench-brief-authors-2026-12-13/FILES.json",
       "sha256": "a2a712e2bcc474b33c1a0ab33175f835ab01ad60eb5ed89746e7f53704509842"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/README.md",
+      "sha256": "e512473381b8b5eb8ebb48b3eb8fd8f3840d05f593f8f840b665beee26d3ef02"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/scores.jsonl",
+      "sha256": "417964deaad2d56bea315de556cd219b95c5d2374e35db6839f1ecd44a1a0015"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/summary.json",
+      "sha256": "0425ae396044e5e622887412ccd13195458b75aea2721de44a822f9ec36dc2c3"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/freeze.json",
+      "sha256": "d8d2df73101f724e43aa4efcfd3ecea494a57916b9fc3290248044eaf24f2526"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/analyze.py",
+      "sha256": "eb7a149d14028c37596e0647d8bcf7730d66e5a8e5ad4517b6e0966c582227cb"
+    },
+    {
+      "path": "docs/small-evals/e78-foldback/PROVENANCE.json",
+      "sha256": "de76363833aacb3bba77cb5a714b0fa4fb4f176646b1a129bb7e25d1226a11cf"
     }
   ],
   "updates": [
@@ -5067,5 +5091,11 @@
     "provenance": "docs/small-evals/swebench-brief-authors-2026-12-13/PROVENANCE.json",
     "status": "reviewed selected publication; no new inference",
     "limits": "Exploratory single run, 27 Django tasks x 6 arms (incl. vague-brief arm, added same day), no claim rule, simplified scoring (not the official harness). Passed: none 11, self 16, Astra 18, Sol 14, Opus 21, vague 13 (diagnosis-only Opus brief; vs Opus 2-10 p=0.039, vs none 6-4 p=0.75); Opus vs none p=0.0063 uncorrected. Opus briefs most prescriptive; lexical gold check only. 3 invalid tasks excluded; DeepSeek/MiMo dropped. Briefs, patches, test output and transcripts private."
+  },
+  "e78_foldback_2026_12_15": {
+    "package": "docs/small-evals/e78-foldback",
+    "provenance": "docs/small-evals/e78-foldback/PROVENANCE.json",
+    "status": "Exploratory, 2160 scored probes, no exclusions",
+    "limits": "Independent arithmetic check only. Generation, raw score validation and private harness inputs excluded."
   }
 }

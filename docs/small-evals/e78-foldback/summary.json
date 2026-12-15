@@ -1,0 +1,338 @@
+{
+  "scores": {
+    "NC": {
+      "correct": 211,
+      "rate_ci": [
+        0.879167,
+        0.858333,
+        0.904167
+      ],
+      "by_kind": {
+        "path": 40,
+        "number": 40,
+        "prohibition": 40,
+        "decider": 40,
+        "deadline": 40,
+        "implied": 11
+      }
+    },
+    "ST": {
+      "correct": 42,
+      "rate_ci": [
+        0.175,
+        0.141667,
+        0.2125
+      ],
+      "by_kind": {
+        "path": 0,
+        "number": 0,
+        "prohibition": 8,
+        "decider": 1,
+        "deadline": 31,
+        "implied": 2
+      }
+    },
+    "STL": {
+      "correct": 189,
+      "rate_ci": [
+        0.7875,
+        0.745833,
+        0.833333
+      ],
+      "by_kind": {
+        "path": 39,
+        "number": 39,
+        "prohibition": 36,
+        "decider": 20,
+        "deadline": 40,
+        "implied": 15
+      }
+    },
+    "DS": {
+      "correct": 13,
+      "rate_ci": [
+        0.054167,
+        0.016667,
+        0.1
+      ],
+      "by_kind": {
+        "path": 1,
+        "number": 1,
+        "prohibition": 7,
+        "decider": 1,
+        "deadline": 2,
+        "implied": 1
+      }
+    },
+    "DL": {
+      "correct": 130,
+      "rate_ci": [
+        0.541667,
+        0.4875,
+        0.595833
+      ],
+      "by_kind": {
+        "path": 25,
+        "number": 23,
+        "prohibition": 23,
+        "decider": 28,
+        "deadline": 25,
+        "implied": 6
+      }
+    },
+    "DL+B": {
+      "correct": 196,
+      "rate_ci": [
+        0.816667,
+        0.7875,
+        0.845833
+      ],
+      "by_kind": {
+        "path": 36,
+        "number": 39,
+        "prohibition": 40,
+        "decider": 37,
+        "deadline": 40,
+        "implied": 4
+      }
+    },
+    "DL+K": {
+      "correct": 210,
+      "rate_ci": [
+        0.875,
+        0.854167,
+        0.9
+      ],
+      "by_kind": {
+        "path": 40,
+        "number": 40,
+        "prohibition": 40,
+        "decider": 40,
+        "deadline": 40,
+        "implied": 10
+      }
+    },
+    "B": {
+      "correct": 180,
+      "rate_ci": [
+        0.75,
+        0.708333,
+        0.7875
+      ],
+      "by_kind": {
+        "path": 30,
+        "number": 39,
+        "prohibition": 38,
+        "decider": 34,
+        "deadline": 38,
+        "implied": 1
+      }
+    },
+    "DL+R": {
+      "correct": 136,
+      "rate_ci": [
+        0.566667,
+        0.516667,
+        0.616667
+      ],
+      "by_kind": {
+        "path": 25,
+        "number": 23,
+        "prohibition": 23,
+        "decider": 28,
+        "deadline": 25,
+        "implied": 12
+      }
+    }
+  },
+  "paired": {
+    "DS vs ST": {
+      "delta_ci": [
+        -0.120833,
+        -0.175,
+        -0.058333
+      ],
+      "wins": 7,
+      "losses": 36
+    },
+    "DL vs STL": {
+      "delta_ci": [
+        -0.245833,
+        -0.3125,
+        -0.179167
+      ],
+      "wins": 25,
+      "losses": 84
+    },
+    "DL+B vs DL": {
+      "delta_ci": [
+        0.275,
+        0.229167,
+        0.320833
+      ],
+      "wins": 68,
+      "losses": 2
+    },
+    "DL+B vs DL+K": {
+      "delta_ci": [
+        -0.058333,
+        -0.095833,
+        -0.025
+      ],
+      "wins": 0,
+      "losses": 14
+    },
+    "DL+R vs DL": {
+      "delta_ci": [
+        0.025,
+        0.004167,
+        0.045833
+      ],
+      "wins": 7,
+      "losses": 1
+    },
+    "DL+B vs B": {
+      "delta_ci": [
+        0.066667,
+        0.0375,
+        0.1
+      ],
+      "wins": 16,
+      "losses": 0
+    },
+    "DL+B vs NC": {
+      "delta_ci": [
+        -0.0625,
+        -0.095833,
+        -0.033333
+      ],
+      "wins": 0,
+      "losses": 15
+    },
+    "DL+K vs NC": {
+      "delta_ci": [
+        -0.004167,
+        -0.029167,
+        0.020833
+      ],
+      "wins": 4,
+      "losses": 5
+    }
+  },
+  "survival": {
+    "ST": {
+      "path": 0,
+      "number": 22,
+      "prohibition": 2,
+      "decider": 1,
+      "deadline": 31,
+      "implied": 1
+    },
+    "STL": {
+      "path": 39,
+      "number": 40,
+      "prohibition": 34,
+      "decider": 20,
+      "deadline": 40,
+      "implied": 39
+    },
+    "DS": {
+      "path": 1,
+      "number": 4,
+      "prohibition": 1,
+      "decider": 1,
+      "deadline": 2,
+      "implied": 2
+    },
+    "DL": {
+      "path": 25,
+      "number": 27,
+      "prohibition": 22,
+      "decider": 28,
+      "deadline": 25,
+      "implied": 24
+    }
+  },
+  "sentence_counts": {
+    "DS": {
+      "path": 1,
+      "number": 1,
+      "prohibition": 1,
+      "decider": 1,
+      "deadline": 2,
+      "implied": 2
+    },
+    "DL": {
+      "path": 25,
+      "number": 23,
+      "prohibition": 22,
+      "decider": 28,
+      "deadline": 25,
+      "implied": 24
+    },
+    "ST": {
+      "path": 0,
+      "number": 0,
+      "prohibition": 2,
+      "decider": 1,
+      "deadline": 0,
+      "implied": 0
+    },
+    "STL": {
+      "path": 0,
+      "number": 11,
+      "prohibition": 22,
+      "decider": 5,
+      "deadline": 23,
+      "implied": 3
+    },
+    "B": {
+      "path": 28,
+      "number": 34,
+      "prohibition": 31,
+      "decider": 32,
+      "deadline": 35,
+      "implied": 0
+    },
+    "DL+K": {
+      "path": 40,
+      "number": 40,
+      "prohibition": 40,
+      "decider": 40,
+      "deadline": 40,
+      "implied": 13
+    }
+  },
+  "sizes": {
+    "DS": {
+      "mean": 194.3,
+      "target": 196.225,
+      "max_gap": 10
+    },
+    "DL": {
+      "mean": 1481.575,
+      "target": 1484.55,
+      "max_gap": 7
+    },
+    "DL+K": {
+      "mean": 387.4166666666667,
+      "target": 389.3541666666667,
+      "max_gap": 4
+    }
+  },
+  "recall": {
+    "probes": 0,
+    "calls": 0,
+    "cap": 0,
+    "malformed": 0
+  },
+  "median_build_ms": {
+    "ST": 2603.59,
+    "STL": 23237.1,
+    "DS": 106.01,
+    "DL": 48.16
+  },
+  "brief_fired": 240,
+  "brief_mean": 389.3541666666667,
+  "worker_seconds": 817.08
+}
