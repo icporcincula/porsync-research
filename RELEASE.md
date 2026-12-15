@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## 2026-12-15 - Patchsmith repair pilot and research close-outs
+
+[Report, reduced results and offline checks](docs/small-evals/patchsmith-repair-2026-12-15/README.md). Twenty seeded repairs across three Python libraries, with direct Aider and Aider via MCP. Separate archived Sprocket retry and router subset accounting. Human acceptance, natural fault recovery and calibration remain open.
+
 ## 2026-12-15 - E78 · Foldback and long summaries
 
 [Study and offline analysis](docs/small-evals/e78-foldback/README.md). One Qwen3.5-9B worker on 40 reused synthetic logs, six questions per log and nine conditions. Correct answers across the same questions included full history 211/240, long summary 189/240, long digest 130/240, digest plus brief 196/240, digest plus keyword matching 210/240. Selected scores, hashes and configuration only. Raw text and third-party code excluded. E39 follow-ups remain open.

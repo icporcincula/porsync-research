@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "originals": {
+    "README.md": "fc554e9491d53541288dcd05733969894678e09ebc42c4e59f2850f345862350",
+    "closeout.md": "fffd199d65b92ee4179b4c352bdb1fdd060807d19fa20034e452482eee81a3bd",
+    "protocol.md": "a84dea027324300d7384f7dca7928f9b8fafb22bb9fd0a313e9d4bea780279f7",
+    "analyze.py": "06e21ba66da924809e5de78d656f840e6a7877c5f581356046758cb70d330572",
+    "compare.py": "90c5db10eb0ecdf73d7cdeff09e7a4e4468e09366daed88a60a77458fa5d0d22",
+    "retry.json": "9661aa7cef9da1d6263e3cd44f0e887d2448367bc2400ac583768364bbca9501",
+    "rows.json": "7ec9e729a0938fd60675ee67268494c9ea831ff8d23f8db2b199cf45727d08fa",
+    "router.json": "7c0b135414c65818055862f42ad9387f5cf8d2371e79883b46e4f40e4a660f34",
+    "cases.py": "512484fbb625475cee59427196722ebe3cbff9a19614f563d33396da5f4e3b05",
+    "run.py": "41502ca7907dbd24e146c62a1b9e48ab0ee24b7f3f29eadd0957a0d540d9378c",
+    "stdio_launch.py": "14b77049ba7ad5596015ca5373dbaae375f9266043d7b3b81aeb7f5ccdb4f604",
+    "brief.txt": "9429e18c244b6302034de43cc933ef998f40beeb846db602ccf0a8cb204db9da",
+    "score.py": "b92b38498f14943537324ef3938083f15a8f0abea6e3b70f55913b66ea9bcc29",
+    "close.py": "21ce4917369eb653440cb8aac8fe5640899a54e2346b45a658508fdf008a377d"
+  },
+  "transformation": "Selected Markdown and offline scripts in UTF-8 with LF. Reduced records only. Sprocket rows hash the private trial JSON. Router hashes identify the two archived evaluations. Pilot hashes identify private row metadata, prompts, hidden checks, diffs, and normalized source modules. Task indices zero-based except Sprocket (1-31).",
+  "excluded": "No task texts, third-party code, weights, personal paths, raw logs, patches or model responses.",
+  "supervisor_sha256": "d87125223c04c6603ec8aa1d88c3f575f76ae44ee8140e6740139821e439d092"
+}

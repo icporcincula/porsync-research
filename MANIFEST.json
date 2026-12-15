@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "d1de5669686669e71f6d57fe0c18135298d9f152c1c42f5bd485a7f65a500fd1"
+      "sha256": "15e9aafc51c6979735f0ef8cf65e55badd20aa7aee2ed4dc45934038441d7dc0"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "4f4692fab43f88ea8c1661984f91ebbd4cc636818e189009477f2aa837bfe0dc"
+      "sha256": "1d124e807dff9cc771e25237ed1be52b92935fc578b69a90a3614085a665c17f"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -3994,6 +3994,42 @@
     {
       "path": "docs/small-evals/e78-foldback/PROVENANCE.json",
       "sha256": "de76363833aacb3bba77cb5a714b0fa4fb4f176646b1a129bb7e25d1226a11cf"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/analyze.py",
+      "sha256": "06e21ba66da924809e5de78d656f840e6a7877c5f581356046758cb70d330572"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/closeout.md",
+      "sha256": "dad532f8c8d31da10314e49786437290ef6ca510b90bd84063093e13015e008a"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/compare.py",
+      "sha256": "67483994d6e697f447a970b0c6d3aac4383eb585c2dd059399064b6db476466e"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/protocol.md",
+      "sha256": "a96e8021fcb06de3cb04c7f0debf8afe6f956d34d06201aed66ccba1f54ac987"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/PROVENANCE.json",
+      "sha256": "36b77154b7bafa1c55b1370746d54dc155b0865ad19b87249859374a958c81b6"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/README.md",
+      "sha256": "fc554e9491d53541288dcd05733969894678e09ebc42c4e59f2850f345862350"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/retry.json",
+      "sha256": "a4f619745c4292cf53cf19706f82d58856bffb7b739e3ccf111212609eeae890"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/router.json",
+      "sha256": "7c0b135414c65818055862f42ad9387f5cf8d2371e79883b46e4f40e4a660f34"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-repair-2026-12-15/rows.json",
+      "sha256": "7ec9e729a0938fd60675ee67268494c9ea831ff8d23f8db2b199cf45727d08fa"
     }
   ],
   "updates": [
@@ -5097,5 +5133,10 @@
     "provenance": "docs/small-evals/e78-foldback/PROVENANCE.json",
     "status": "Exploratory, 2160 scored probes, no exclusions",
     "limits": "Independent arithmetic check only. Generation, raw score validation and private harness inputs excluded."
+  },
+  "patchsmith_repair_2026_12_15": {
+    "package": "docs/small-evals/patchsmith-repair-2026-12-15",
+    "provenance": "docs/small-evals/patchsmith-repair-2026-12-15/PROVENANCE.json",
+    "limits": "Small seeded repair pilot. Only reduced arithmetic is independently reproducible. E39 outstanding follow-ups preserved."
   }
 }
