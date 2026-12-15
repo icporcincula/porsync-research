@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "source_sha256": {
+    "0-learned-512.log": "78d25f6dc1de39852fdcbb7dbd9df6f5f53fd7382c6062c4ad76a47acba3b3ee",
+    "0-stock-512.log": "1590d2ed07a38e45ecf2ac19396612862a6a086c3d075d0eea0f204a16cc30d3",
+    "1-learned-512.log": "75ce47e0198437dd8648f3f60aac632a4cde86620f9c77876f90c1dc9db2438a",
+    "1-stock-512.log": "ee96c137cc5101fbe368cafb43865e799a42fe1682d71bd265ed0d63b6467d67",
+    "2-learned-512.log": "cfa3d3b6a04dcf5e7a3c434e7909eee801e835a220fd09384e358d2a70ac3af7",
+    "2-stock-512.log": "1344a7b4d0279fc90b628a54efdf62a354dc4ed354de316e26b4651a7140c72d",
+    "3-learned-512.log": "164ce4fb8b6c8ff8917f410e0596fb6b6b1e6bd0c3e6b524ad2bbd22e5e084a7",
+    "3-stock-512.log": "a79b8102f77b7a5b26039883bbaf8710f1c414b6146956e0cc75eeb6b92f16c1",
+    "4-audit-128.log": "5373f1eccf11245382dd5c4a5253ad26800901c9b08f148b02d9edb461eec82e",
+    "5-audit-128.log": "8b8a79605a52ac65fa7b6cf12d43ee71816ade82525a135879f516f5ff2a5b54"
+  },
+  "adapter_sha256": "de62940aa972668f9b27f30477985e091908eaeb4eab469315c80bad2c86deb9",
+  "original_metrics_sha256": "8c5a6eb17a59145096c00ac767d19d3435a9f0ee266e8338eb2b67db4665e8dc",
+  "transformations": [
+    "Parsed numeric counters and rates from all ten logs. Each output hash covers generated token IDs joined with single spaces in ASCII. Added cache and verification details during review.",
+    "Report, analysis and selected metrics copied byte for byte. No raw logs, prompts, weights, third-party source or patch published."
+  ]
+}

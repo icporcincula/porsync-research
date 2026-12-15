@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a0a7a0c12f2e636b913b4c0ecbe0dcac08598a0e35a4d6b536e652f24f5204f5"
+      "sha256": "cd8caaae8253c1bd80b91a306ae2f006b9926d5213667fb2872d6f0619037fef"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "424f5179af19ed31ae1fb16cce8e76a46aef525812fb0485c25e25e3cc44f182"
+      "sha256": "3b7b760eeec4a0772cd82f14336ef05f8d7af53b34a2a1664954839aa32cdc0c"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4078,6 +4078,22 @@
     {
       "path": "docs/small-evals/e80-continuation/README.md",
       "sha256": "ed88f17951074b17115254d4da005a96cc969fca0468a6cffaba2f8682d992a6"
+    },
+    {
+      "path": "docs/small-evals/millie-router/analyze.py",
+      "sha256": "a123e66a4dee4a3adc4820d2422c3759b05ac0d88aed31968e6e92b6ce40cc04"
+    },
+    {
+      "path": "docs/small-evals/millie-router/metrics.json",
+      "sha256": "5c93e1950f1302f2c7768c0d0f319c9e3785a44e3b2d4b2a65b06f6536469f98"
+    },
+    {
+      "path": "docs/small-evals/millie-router/PROVENANCE.json",
+      "sha256": "71eef9747b89feb271ea377dab9f4e3284635cf1a93890c8b630cf4e284d6ea1"
+    },
+    {
+      "path": "docs/small-evals/millie-router/README.md",
+      "sha256": "706a876834004e03209344293615f765c6ffd7d420e6b46fa854fdf02dfa1b4a"
     }
   ],
   "updates": [
@@ -5196,5 +5212,10 @@
     "package": "docs/small-evals/e80-continuation",
     "provenance": "docs/small-evals/e80-continuation/PROVENANCE.json",
     "status": "Development only. Zero scored continuations."
+  },
+  "millie_router_2026_12_15": {
+    "package": "docs/small-evals/millie-router",
+    "provenance": "docs/small-evals/millie-router/PROVENANCE.json",
+    "status": "Corrected standalone diagnostic, 10 runs, no adoption. Arithmetic reproduction only."
   }
 }
