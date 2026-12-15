@@ -1,0 +1,53 @@
+{
+  "status": "development only, ineligible checkpoint",
+  "instance": "django__django-10880",
+  "image_digest": "sha256:94e6ba5d96b1a1db8bc6fd117c03728d6a7453ddb723dc4484f48bd22efc968d",
+  "patchsmith_revision": "e78b816faa865529a7aa39eea6bac26c54f822d3",
+  "base_with_regression": {
+    "tests": 56,
+    "errors": 1
+  },
+  "reference_with_regression": {
+    "tests": 56,
+    "errors": 0
+  },
+  "proposal_existing_tests": {
+    "tests": 55,
+    "exit": 0
+  },
+  "proposal_regression": "unscored",
+  "applied": false,
+  "seconds": 25.5,
+  "turns": [
+    {
+      "turn": 1,
+      "estimate": 16935,
+      "elided": false,
+      "action": "read_file"
+    },
+    {
+      "turn": 2,
+      "estimate": 19134,
+      "elided": false,
+      "action": "read_file"
+    },
+    {
+      "turn": 3,
+      "estimate": 19806,
+      "elided": false,
+      "action": "edit_file"
+    },
+    {
+      "turn": 4,
+      "estimate": 19974,
+      "elided": false,
+      "action": "run_tests"
+    },
+    {
+      "turn": 5,
+      "estimate": 20214,
+      "elided": true,
+      "action": "finish"
+    }
+  ]
+}

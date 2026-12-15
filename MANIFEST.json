@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "15e9aafc51c6979735f0ef8cf65e55badd20aa7aee2ed4dc45934038441d7dc0"
+      "sha256": "a0a7a0c12f2e636b913b4c0ecbe0dcac08598a0e35a4d6b536e652f24f5204f5"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "1d124e807dff9cc771e25237ed1be52b92935fc578b69a90a3614085a665c17f"
+      "sha256": "424f5179af19ed31ae1fb16cce8e76a46aef525812fb0485c25e25e3cc44f182"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4030,6 +4030,54 @@
     {
       "path": "docs/small-evals/patchsmith-repair-2026-12-15/rows.json",
       "sha256": "7ec9e729a0938fd60675ee67268494c9ea831ff8d23f8db2b199cf45727d08fa"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/analyze.py",
+      "sha256": "e4c92c2961a7fdefaa599c4e3fca3d702bcb21b9c3bdaa65e936bc542d4fe0c3"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/freeze.json",
+      "sha256": "1e49bc1fdd163dc2a6b0f49abeea931dcf3360f8c3610ad8326ca1c89b4d1a97"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/hits.jsonl",
+      "sha256": "cc1c587c3581143a25aac152dd266efd911af3113c03ee142c70a51b8b68db34"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/protocol.md",
+      "sha256": "2b9033c33b9b92ddfd9a55f5561c5c3a504b606bac04f572273f20f15fbc599c"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/PROVENANCE.json",
+      "sha256": "6f72c5cc67e2e02090dd2cc852a1ff17158dd76fbb4772d4c03da4b987da640e"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/README.md",
+      "sha256": "80f654cbf9195f2b6de3d9171c675b41bc5d05342747c99482810d9ca4ecc22d"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/scores.jsonl",
+      "sha256": "89d8c7597f9b1c858f1580dc4cd0fba05ef7bed5d8f1d27779a4f1827b2286b8"
+    },
+    {
+      "path": "docs/small-evals/e79-lexical/summary.json",
+      "sha256": "707837817dfdaee9fc36db37c2b57bce600c79f47613d42640259a0475623743"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/candidates.json",
+      "sha256": "cfda7932122c22c7557463477c8d1848e99647568506bc976980df7960a5b2f2"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/pilot.json",
+      "sha256": "b53432697a60c7caac3e17d01aea1b783eb6a326c008d06b41a7863d5ebd6a87"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
+      "sha256": "0ca9c31d489e44850c287c89353eb4899d313c1b4e227cfe2a793879d21eedd5"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/README.md",
+      "sha256": "ed88f17951074b17115254d4da005a96cc969fca0468a6cffaba2f8682d992a6"
     }
   ],
   "updates": [
@@ -5138,5 +5186,15 @@
     "package": "docs/small-evals/patchsmith-repair-2026-12-15",
     "provenance": "docs/small-evals/patchsmith-repair-2026-12-15/PROVENANCE.json",
     "limits": "Small seeded repair pilot. Only reduced arithmetic is independently reproducible. E39 outstanding follow-ups preserved."
+  },
+  "e79_lexical_2026_12_15": {
+    "package": "docs/small-evals/e79-lexical",
+    "provenance": "docs/small-evals/e79-lexical/PROVENANCE.json",
+    "limits": "Offline arithmetic only. No independent regrading or regeneration."
+  },
+  "e80_continuation_2026_12_15": {
+    "package": "docs/small-evals/e80-continuation",
+    "provenance": "docs/small-evals/e80-continuation/PROVENANCE.json",
+    "status": "Development only. Zero scored continuations."
   }
 }

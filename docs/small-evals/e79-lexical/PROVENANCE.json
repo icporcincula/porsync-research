@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "source_sha256": {
+    "e79-results.md": "7024ad9bd251f82cdf8ebf73843d3ec2b11337ce92205ed0cc187993d68b454f",
+    "e79-lexical-retrieval-protocol.md": "2adb4e5fcede89c2465eaf641ede77b9d0dd975fb750110b3046332e6c8b3de8",
+    "analyze.py": "e4c92c2961a7fdefaa599c4e3fca3d702bcb21b9c3bdaa65e936bc542d4fe0c3",
+    "plan.json": "5d39c88db6167455320d7866a33279ee58ea544fdcd67df9bfe2c70cd0aae187",
+    "worker.jsonl": "c756fdf912fee1f19f380ce73fc3bc4d493fb31c0a1729f8136c175fd0c9465f",
+    "freeze.json": "1e49bc1fdd163dc2a6b0f49abeea931dcf3360f8c3610ad8326ca1c89b4d1a97",
+    "scores.jsonl": "89d8c7597f9b1c858f1580dc4cd0fba05ef7bed5d8f1d27779a4f1827b2286b8",
+    "hits.jsonl": "cc1c587c3581143a25aac152dd266efd911af3113c03ee142c70a51b8b68db34",
+    "summary.json": "707837817dfdaee9fc36db37c2b57bce600c79f47613d42640259a0475623743"
+  },
+  "transformations": [
+    "Report and protocol links adjusted, public scope added. Freeze, analyzer, summary and reduced files copied byte for byte.",
+    "Scores omit answers, hit flags omit snippets, timings rounded to milliseconds. No private transcript, model or vendor code."
+  ],
+  "limits": "Offline arithmetic only. No independent regrading or regeneration."
+}

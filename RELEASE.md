@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## 2026-12-15 - E79 ? Retrieval and question wording
+
+[Report and offline analysis](docs/small-evals/e79-lexical/README.md). All 10,080 calls scored on 40 reused synthetic logs. Keywords alone tied digest plus keywords at 200/200 on original explicit questions. With shared words removed by design, summary plus embeddings led full history 191?158 for described topics and trailed 180?188 without a topic. Synthetic recall closed. [E80 development pilot](docs/small-evals/e80-continuation/README.md) reached elision only after passing existing tests. No scored continuation runs. E39 follow-ups remain open.
+
 ## 2026-12-15 - Patchsmith repair pilot and research close-outs
 
 [Report, reduced results and offline checks](docs/small-evals/patchsmith-repair-2026-12-15/README.md). Twenty seeded repairs across three Python libraries, with direct Aider and Aider via MCP. Separate archived Sprocket retry and router subset accounting. Human acceptance, natural fault recovery and calibration remain open.

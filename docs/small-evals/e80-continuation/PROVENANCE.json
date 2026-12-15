@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "e80-agent-continuation.md": "94a5a85df2d1f1884e70fce9622adbf7c098caf9840724f5d5b2632104093198",
+    "base.log": "c8b37f0af658aa805d88c4aacdfb531f99d271fa7f3fe395a6694ed310e2b550",
+    "gold.log": "c07fa454f46cf253370cdf8ec5dd21f7356cd90779a22c20c96fedabfff40b80",
+    "candidates.json": "cfda7932122c22c7557463477c8d1848e99647568506bc976980df7960a5b2f2",
+    "pilot.json": "b53432697a60c7caac3e17d01aea1b783eb6a326c008d06b41a7863d5ebd6a87"
+  },
+  "private_run_sha256": "bb400f6fad352ba363ac30ee64510e3293292a4e936f1ac9dc81a1caf24e5933",
+  "transformations": "Adjusted links and added scope. Candidate and reduced pilot JSON copied byte for byte. Pilot omits model text, paths, code and test output."
+}
