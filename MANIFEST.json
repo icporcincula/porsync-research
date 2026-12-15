@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "cd8caaae8253c1bd80b91a306ae2f006b9926d5213667fb2872d6f0619037fef"
+      "sha256": "60ebe27c97c601a31ec7cf4a4c6e053a5619afc281d7737b13fd6a69fa7f2ce4"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "3b7b760eeec4a0772cd82f14336ef05f8d7af53b34a2a1664954839aa32cdc0c"
+      "sha256": "ef6bf6d26af88006949e043978acd2be6cfabc35926f788d3715bf7098a3cee8"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4094,6 +4094,34 @@
     {
       "path": "docs/small-evals/millie-router/README.md",
       "sha256": "706a876834004e03209344293615f765c6ffd7d420e6b46fa854fdf02dfa1b4a"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/PROVENANCE.json",
+      "sha256": "ed70940de67f500b08e88aa7f335ee48abdaa1918645313db6cc8dc7ae8c6f56"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/README.md",
+      "sha256": "9de97004e435f2d36c6d7bcab45c8281913a2c16e920a979cdf1a786fc8cf439"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/analyze.py",
+      "sha256": "d62b88509be36c176e9fec6843b7d4b45a71ba2afe859cd6b2ac94d09be0c4d4"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/protocol.md",
+      "sha256": "536989399e5cb049ef86cb779d7fab36d0be25726dfb23ef8a0bfa4bbc492c23"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/rows.json",
+      "sha256": "f8a6e7382bb8ff2e8b265e81f567f54cb23860a771a0b12dde44f001820242ba"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/selection.json",
+      "sha256": "105d4cb602175c09f3b5b2e18100d94033cc1be98f653bd45791520b5f615ddc"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/visible_conflict.json",
+      "sha256": "90e7cddee7e89a6080ab792e8485d686d4249d86b997e513c3a9482f1af42a09"
     }
   ],
   "updates": [
@@ -4492,6 +4520,22 @@
         "docs/small-evals/brief-harder-pool-2026-12-12/rows-t75x.jsonl",
         "docs/small-evals/brief-harder-pool-2026-12-12/scripts/analyze.py",
         "docs/small-evals/brief-harder-pool-2026-12-12/verify.py"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "study": "Patchsmith whole-repository comparison (B3)",
+      "publication": "reviewed selected publication, prepared locally",
+      "files": [
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/PROVENANCE.json",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/README.md",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/analyze.py",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/protocol.md",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/rows.json",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/selection.json",
+        "docs/small-evals/patchsmith-whole-repo-2026-12-16/visible_conflict.json",
+        "README.md",
+        "RELEASE.md"
       ]
     }
   ],

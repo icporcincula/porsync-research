@@ -1,0 +1,84 @@
+{
+ "study": "B3 whole-repository repair comparison, 15-16 December 2026",
+ "product": {
+  "repo": "https://github.com/icporcincula/patchsmith",
+  "commit": "9d81e26 (local, unreleased; parent e78b816 is public)",
+  "branch": "feature/aider-attribution"
+ },
+ "aider": "aider-chat 0.86.2 (separate Python 3.12 environment)",
+ "pi": "1.9.0",
+ "model": {
+  "id": "e67-qwen4",
+  "engine": "Basalt 0.7.0",
+  "pack": "Qwen4-35B-A3B-NVFP4.basalt"
+ },
+ "frozen_manifest_sha256": "21c1a477a9231fb44f6188715c06d385542b8ff9abe13681d38bcdbcafac49bd",
+ "frozen_at": "2026-12-16T00:32:11+0800",
+ "frozen_case_sha256": {
+  "3805": "c80f121bb1b0c451ed458f5b8ec1ef491551ee9f68b69dd4a36a24cefa2468f1",
+  "4077": "d5b8e5a334198ed9d418a9977aa39720eb243aec08fe0596ff14ee79edfb6a0d",
+  "2904": "b28683379de63a8aff3909bc757b6ed3c3d0da66bd44d480e2d9a769321eb0a6",
+  "4076": "3c6426639ed42cfdcc3a7b635ea6cbb94c868aea9bdda50a183fa19085fa363e",
+  "3894": "dabcc7e9afc6d96a3e5065fb591daf0835a5b363d717e95fd0534d81f27f83b0",
+  "3953": "134702d270d6973272430e43b429423c2926618f5b7ab5a2a471164aff15cd3f",
+  "3718": "518aa93077b11841b8d9faccee7f5fff98ef445130b8ba08aa8db293fbbfa8df",
+  "3882": "c91f0f096265ab515477a07cea4fc0d9bf0ffa30856fee87d7d0ac45e3584458",
+  "3902": "6e34a79cd878dccd1cd4ccf6de2cac46cf002399acf75ddcf8e3bc70b47c17e8",
+  "3681": "4d907aa4e71ec1db9e69ac3bad3dfd3dfe514a0bb1477f48dd320d790fd20692",
+  "3582": "2603431bc1fd8c21736453cb44cdaebb976b022657fbd437cc8d3d8f4b80705a",
+  "3934": "c1212d227d5aa0181e307a51771de69359ad061cea4805879e72f28f6e4675fe",
+  "3865": "367c7f75cfe04e2e1591d7e2f8d22b82d012a66a04979be68b376b1c1475dc02",
+  "3504": "3bdb2093cc9aa6c0639510a058a727da2a51025824ae0b55159c040f1ebd8f0c",
+  "2909": "dee2c0fc8803612fd991214382a112be5c75aa8aa1f679912365c8165a909ce2",
+  "3016": "aa876b7d751357fec97ba6ba0c525bb13eca520c7a62c32b8712df3583702518",
+  "3878": "533077aadb3f06ec7f35d4dfd798db14d46b2901c60f148be520aa76f60ea7f1",
+  "3493": "acc8e1d7552cfb80aee9c5e104d75cacc2fcae1e00a0f5aabf5c977aac35e5db",
+  "3466": "d0466297fe4a4f5f5684d1af05702fb63441fe1b12fab159f680f7e61d938497",
+  "3434": "ca64773677b16a98e5d7a0bc3bda1ce4f9edc13d916951237b3be6e75ed9650f"
+ },
+ "frozen_files_sha256": {
+  "bench.py": "9ecd8b127af83127ac0150038aec24935a9be6c9b6754ec85778946f1a1b2b56",
+  "armtest.py": "da5da03193aa8fa7dad3d9957d822aa299923c54f9e1be19e977e8c8f8f2f18c",
+  "run_pytest.py": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640",
+  "validate.py": "d466cc4f744d149e03a50eed826d6257998b311532c7b7dc221b83205b4b4086",
+  "PROTOCOL.md": "432fbdda997fb0c64967da8326b2fd39cf1b507194e30b1e07b9516ec8f39782",
+  "selection.json": "d5864b5a9226f3cca3d6d06f667688778f2b9b1f9ce69c9076439b75d9bf92e4",
+  "statements.json": "74f0bd79e5084aa20e47d7997fac4bf4b18c16fb644c969bd134e85691b21c4a",
+  "histenv-freeze.txt": "4f615eba4c7e8bdd0da0f16329e3aaf8771a551da65c0af69af2f86807389440"
+ },
+ "raw_rows_sha256": "5354adbfcc8cb1b4ad2148825f718635ab2577cf70bf0191e84e183d4f8d0bc0",
+ "review_key_sha256": "8395e352765e46e533dec2418eb8bae23d148ed75196d3b416c3ad0539575e2c",
+ "upstream": {
+  "click": "https://github.com/pallets/click",
+  "rich": "https://github.com/Textualize/rich",
+  "marshmallow": "https://github.com/marshmallow-code/marshmallow"
+ },
+ "withheld": [
+  "task statements (derived from upstream issues; linked by PR URL instead)",
+  "pi briefs",
+  "implementer prompts",
+  "candidate diffs",
+  "tool logs and transcripts",
+  "review packets and key",
+  "hidden test identities beyond upstream PR links",
+  "runner and validation scripts (private workspace paths)"
+ ],
+ "released": [
+  "README.md",
+  "protocol.md",
+  "rows.json",
+  "analyze.py",
+  "selection.json",
+  "visible_conflict.json",
+  "PROVENANCE.json"
+ ],
+ "transformations": "Public copies generalize private workspace paths and links in README.md and protocol.md; rows.json is reduced from the private raw rows (raw_rows_sha256 refers to the unreduced private file). Numbers are unchanged.",
+ "private_sources_sha256": {
+  "README.md": "f73c4ebbba52dab66b061d4cb2a34a026f34f6b9d04997a9eba3f6cb3d218abe",
+  "protocol.md": "c7d973385f227caff5fd388d8d28116253f4e3191e2a12cfeecba0fc4d4df9f5",
+  "rows.json": "85bd94c4457aabee204cda9c3320f7185947c245b1045813cc4fabd840ce19e3",
+  "analyze.py": "dad1e6bc936c786c3abf4158ae415144be6c8516aff8fb8fbb83f3e0ca60fbe0",
+  "selection.json": "76ab0a3ab75c1c672e5733b71e42d8afede62bd6d622e284682a635b897c31be",
+  "visible_conflict.json": "6afee07563a5d09a10671fae9c294128a187122c025f9d4f17c94c3f6b566a50"
+ }
+}

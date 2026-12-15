@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## 2026-12-16 - Patchsmith whole-repository comparison
+
+[Selected package](docs/small-evals/patchsmith-whole-repo-2026-12-16/README.md): 20 real fixes validated in disposable snapshots (parent suite passes, upstream test changes fail attributably, upstream fix passes) and screened for whole-file output fit, frozen before any scored attempt with one pi 1.9.0 brief per case. 60 attempts on Qwen4-35B-A3B NVFP4 / Basalt 0.7.0 (`e67-qwen4`) only. Passed upstream tests plus full suite: native Patchsmith v5 11/20, Aider whole-file adapter 8/20, direct Aider 0.86.2 CLI 8/20 (four timeouts after complete edits due to an exit hang; CRLF rewrites in 19 of 20 files). Validation gap disclosed: five reference fixes fail the trusted visible check; post-hoc exclusion gives 11/15, 8/15, 7/15. Released: report, frozen protocol, selection and exclusions, reduced rows, offline analyzer, visible-check diagnostic, provenance hashes. Withheld: task statements (upstream issues are linked), briefs, prompts, diffs, logs, review packets and the runner. Patchsmith commit 9d81e26 is a local unreleased branch. No human acceptance result yet. E39 follow-ups remain open.
+
 ## 2026-12-15 - Millie expert lookahead in Basalt
 
 [Corrected diagnostic and offline checks](docs/small-evals/millie-router/README.md). Four prompts gave a median +0.156% speed change. Two paired audits showed more prediction matches. Low draft acceptance limits transfer to serving. Closed without adoption. Only selected metrics and provenance released. E39 follow-ups remain open.

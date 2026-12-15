@@ -1,0 +1,51 @@
+{
+ "selected": [
+  "3805",
+  "4077",
+  "2904",
+  "4076",
+  "3894",
+  "3953",
+  "3718",
+  "3882",
+  "3902",
+  "3681",
+  "3582",
+  "3934",
+  "3865",
+  "3504",
+  "2909",
+  "3016",
+  "3878",
+  "3493",
+  "3466",
+  "3434"
+ ],
+ "primary_shortlist_order": true,
+ "rule": "Shortlist candidates 1-20 in shortlist order, minus exclusions; open slots filled from shortlist reserves 21-24, then from extended.json newest first (backports and branch merges skipped), applying the same validation and screen. Remaining extended candidates (3420, 3391, 3126, 3208, 3244, 3235, 2937, 2928) were validated but not needed.",
+ "excluded": {
+  "3140": "invalid: parent..merge delta has no source change (fix landed in the parent via a sibling PR); upstream tests pass at the parent",
+  "4006": "invalid: upstream tests hang at the parent (infinite loop) and time out at 300 s instead of failing; not attributable per test",
+  "3769": "no fit: src/click/_termui_impl.py is 7,798 Qwen tokens; whole-file output would exceed the 8,192 completion cap with no room for the fix (reserve 21)",
+  "3772": "invalid (hang, RecursionError test times out) and no fit: rich/traceback.py 7,532 tokens (reserve 22)",
+  "3935": "no fit: rich/table.py is 9,142 Qwen tokens (reserve 23)",
+  "3937": "invalid: upstream tests pass at the parent; no attributable failure. Also no fit: rich/text.py 11,335 tokens (reserve 24)",
+  "3777": "no fit: src/click/_termui_impl.py is 7,704 Qwen tokens"
+ },
+ "extended_considered": {
+  "3024": "invalid: refactor, upstream tests pass at the parent",
+  "3637": "invalid: upstream tests pass at the parent",
+  "3581": "valid and fits, excluded: changes version_option, overlapping selected 3582 (more recent kept); tests depend on the new custom_version_option",
+  "3499": "invalid: test-flakiness change, upstream tests pass at the parent",
+  "3493": "selected (replacement 1)",
+  "3470": "invalid: test skip only, upstream tests pass at the parent",
+  "3466": "selected (replacement 2)",
+  "3434": "selected (replacement 3)"
+ },
+ "screen": {
+  "max_file_tokens": 7000,
+  "output_cap": 8192,
+  "budget": 30000
+ },
+ "brief_review": "Opus checked each brief for validity (nonempty, no other file changed) and leakage (no upstream PR, merge or hidden-test content); all 20 first attempts valid, none edited. Briefs include pi's own environment advice from exploring the snapshot."
+}

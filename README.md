@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - Patchsmith on real maintenance changes
+
+[Report, reduced results and offline analysis](docs/small-evals/patchsmith-whole-repo-2026-12-16/README.md). Twenty validated upstream fixes from Click, Rich and Marshmallow, 60 matched attempts on one local model with shared briefs and file hints. Upstream tests plus suite: native Patchsmith 11/20, Patchsmith with the Aider whole-file adapter 8/20, direct Aider 8/20. Five reference fixes failed the trusted visible check, disclosed with a post-hoc 15-case table. Single exploratory run; human acceptance review not started.
+
 ## 2026-12-15 - Millie expert lookahead in Basalt
 
 [Corrected diagnostic and offline checks](docs/small-evals/millie-router/README.md). Four prompts gave a median +0.156% speed change. Two paired audits showed more prediction matches. Low draft acceptance limits transfer to serving. Closed without adoption. Only selected metrics and provenance released. E39 follow-ups remain open.
