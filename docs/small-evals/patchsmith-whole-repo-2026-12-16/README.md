@@ -14,7 +14,7 @@ Six cases passed in every arm and eight in none. Case by case, native Patchsmith
 
 ## What the arms did differently
 
-**Native Patchsmith refused rather than guessed.** It returned nothing in three cases. On the Rich zero-width-joiner case (3953) it reached the 30-turn limit. In 4076 the model stopped deliberately, reporting that the requested behaviour breaks three existing visible tests. In 2909 its change failed one visible test, so no proposal was saved. The stop cost it 4076, where upstream had changed those tests along with the behaviour (see the design defect below). Its six returned-but-failed changes passed the visible check but missed upstream expectations.
+**Native Patchsmith returned no proposal in three cases.** On the Rich zero-width-joiner case (3953) it reached the 30-turn limit. In 4076 the model stopped deliberately, reporting that the requested behaviour breaks three existing visible tests. In 2909 its change failed one visible test, so no proposal was saved. The stop cost it 4076, where upstream had changed those tests along with the behaviour (see the design defect below). Its six returned-but-failed changes passed the visible check but missed upstream expectations.
 
 **The Aider adapter's single whole-file turn left no room to recover.** It returned nothing in six cases. Four one-turn edits failed the visible check (a broken regex, an attribute error, wrong outputs) and were refused. Two replies (3894, 2909) had a code fence without a filename, which Aider's parser rejects. Every refused attempt left the checkout untouched.
 
@@ -24,7 +24,7 @@ Patchsmith left every source checkout clean in all 40 of its attempts. Patchsmit
 
 ## A design defect found after collection
 
-In five cases (2909, 3504, 3865, 3902, 4076) the upstream fix itself fails the trusted visible check, because upstream changed or removed existing tests with the behaviour. Validation checked the fix against the upstream tests and the full suite, but not against the parent's visible tests, so no arm honouring that check could pass these cases. The frozen primary result above includes them. Excluding them after the fact gives 11/15, 8/15 and 7/15, the same order. A future protocol should require the reference fix to pass the trusted command or supply a different trusted command for such cases.
+In five cases (2909, 3504, 3865, 3902, 4076) the upstream fix itself fails the trusted visible check, because upstream changed or removed existing tests with the behaviour. Validation checked the fix against the upstream tests and the full suite, but not against the parent's visible tests. A tool that requires the visible check to pass would reject the reference fix. Other implementations might satisfy both checks. Direct Aider retained an edit on 4076 that passed the upstream evaluation despite the conflict. The frozen primary result above includes them. Excluding them after the fact gives 11/15, 8/15 and 7/15, the same order. A future protocol should require the reference fix to pass the trusted command or supply a different trusted command for such cases.
 
 ## How the cases were chosen
 
@@ -42,4 +42,4 @@ Five working days of blinded review are prepared but not started. The 51 applied
 
 ## Recheck
 
-`python analyze.py rows.json` recomputes every number above. Add `--exclude 2909,3504,3865,3902,4076` for the post-hoc sensitivity table. [Provenance](PROVENANCE.json) lists hashes and what is withheld. Raw logs, diffs, briefs, prompts, task statements, review packets and the runner stay private.
+`python analyze.py rows.json` recomputes the outcome tables and paired counts. Add `--exclude 2909,3504,3865,3902,4076` for the post-hoc sensitivity table. [Provenance](PROVENANCE.json) lists hashes and what is withheld. Raw logs, diffs, briefs, prompts, task statements, review packets and the runner stay private.
