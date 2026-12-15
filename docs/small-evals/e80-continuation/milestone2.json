@@ -1,0 +1,363 @@
+{
+ "status": "development milestone 2, seen task only; no scored comparison, no protocol freeze",
+ "date": "2026-12-16",
+ "instance": "django__django-13128",
+ "difficulty": "1-4 hours",
+ "django_version": "3.2",
+ "seen_previously": true,
+ "holdout_touched": false,
+ "image_digest": "sha256:5d3032e45ec74dcdd31d6893ba098f72b97b565334909b265921b9cfb45b01bd",
+ "patchsmith_revision": "9d81e268ae74624cc08b781c70a9629e7dfc8075",
+ "model": "Qwen4-35B-A3B NVFP4, Basalt v0.7.0, alias e67-qwen4",
+ "harness": "Patchsmith v5, 30 turns, 30,000-token live budget, completion cap 2048, temperature 0",
+ "brief": "pi 1.9.0, provider strata, model e67-qwen4, --no-tools, issue text only; reviewed, no test-edit suggestion, used unedited",
+ "foldback": "0.3.0",
+ "embeddings": "nomic-embed-text GGUF 970aa74c..., llama.cpp b11753 (0c4e85bc...), CPU only, port 19215",
+ "validation": {
+  "modules": [
+   "expressions.tests"
+  ],
+  "base_with_regression": {
+   "exit": 1,
+   "ran": 143,
+   "summary": "FAILED (errors=7, skipped=2)"
+  },
+  "reference_with_regression": {
+   "exit": 0,
+   "ran": 143,
+   "summary": "OK (skipped=2)"
+  },
+  "host_visible_base": {
+   "exit": 0,
+   "ran": 143,
+   "summary": "OK (skipped=2)",
+   "seconds": 2.8
+  },
+  "hidden_absent_from_workspace": {
+   "test_patch_not_applied": true,
+   "gold_not_applied": true,
+   "no_future_commits": true
+  },
+  "grading_repeat": {
+   "reference_x3_identical_log": true,
+   "base_x3_identical_log": true,
+   "test_file_edit_refused_exit": 91
+  }
+ },
+ "checkpoint": {
+  "trigger": {
+   "turn": 5,
+   "prompt_est": 26595,
+   "turns_left": 26,
+   "model_test_passed": false,
+   "session_green": false
+  },
+  "eligible": true,
+  "capture_seconds": 14.7,
+  "workspace_diff_empty": true,
+  "hashes": {
+   "messages": "0d0f905eb2251934e13c97f4e016ba6749d8bcfac4f6b80e4e7522d88e1881c4",
+   "tools": "1dac74f00efc40c0c497a67007a3a0ee517930d3cedf5c2e2a3e28c2a7ea272f",
+   "control": "eb6f02b656e91c6892d1c69801dbb5519ef3f9f6736df5b35a3d01418d718b4a",
+   "session": "0fb59c31592a94e0f7be25279a6e0b7edc9677d03fca8a1062864520863914e6",
+   "workspace_tree": "6c398af516e78d9164e15278de1a2504489a52e6"
+  },
+  "messages": 11,
+  "archived_messages": 3,
+  "kept_tail_messages": 6,
+  "hidden_regression_check": {
+   "passed": false,
+   "exit": 1,
+   "ran": 143,
+   "summary": "FAILED (errors=7, skipped=2)",
+   "files": [],
+   "repeat_identical_verdict": true,
+   "repeat_identical_log": true
+  }
+ },
+ "leak_scan": {
+  "terms": {
+   "test": 10,
+   "gold": 9
+  },
+  "any_hit": false,
+  "scopes": [
+   "checkpoint_assistant",
+   "checkpoint_harness_text",
+   "checkpoint_tool_outputs",
+   "foldback",
+   "full",
+   "retrieval_index",
+   "summary",
+   "summary_auto",
+   "summary_tool",
+   "v5"
+  ]
+ },
+ "arms": {
+  "full": {
+   "prompt_est": 26620,
+   "sha256": "41b779da100ed34fbe689309c5719afd27550034b34c12b7bdcd60f19f7bff20",
+   "system_task_intact": true
+  },
+  "v5": {
+   "stubbed": true,
+   "elided": 1,
+   "prompt_est": 25178,
+   "sha256": "694c5e282c8350c323591aefea35d015666ce9f41025dca7b5b42bf88e9bd869",
+   "system_task_intact": true
+  },
+  "foldback": {
+   "forced": true,
+   "wrapper": "archived span only; system, task, tail verbatim",
+   "ms": 7.7,
+   "fold_budget": 272,
+   "digest_tokens": 219,
+   "brief_tokens": 68,
+   "prompt_est": 25151,
+   "sha256": "44b2024847ce71755ef300b9da15c0470a11404a0d2f3a684d4f0855cd984d6f",
+   "system_task_intact": true,
+   "native_forced_fold": {
+    "messages_in": 11,
+    "messages_out": 11,
+    "stats": {
+     "compacted": true,
+     "messages": 11,
+     "tailMessages": 9,
+     "turns": 1,
+     "inputChars": 71459,
+     "inputTokens": 17865,
+     "outputTokens": 10502,
+     "digestTokens": 7585
+    },
+    "task_kept": false
+   }
+  },
+  "summary": {
+   "summary_seconds": 5.6,
+   "prompt_est": 25879,
+   "sha256": "210b405a1f8c034af4438f33f8152f5008d58366b1f93c17a3aa959ba9aa6df0",
+   "system_task_intact": true,
+   "summary_finish": "stop",
+   "summary_words": 348,
+   "summary_word_limit": 448
+  },
+  "summary_auto": {
+   "units": 24,
+   "extract_tokens_est": 385,
+   "index_seconds": 1.3,
+   "query_seconds": 0.4,
+   "prompt_est": 26308,
+   "sha256": "1071d20d0f2ef0c24e6d1244132474f6464a4bd4dca1fa44580f552bdc88df21",
+   "system_task_intact": true
+  },
+  "summary_tool": {
+   "units": 24,
+   "prompt_est": 26020,
+   "sha256": "657c550e3311b305e6c4acafe9cf9e3f6492fc093daffaadc93fd5249743ba0c",
+   "system_task_intact": true
+  }
+ },
+ "replay": {
+  "full": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 19.8,
+   "turns_after_checkpoint": 3,
+   "tokens_est_after": 70845,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "final_files": [],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   }
+  },
+  "v5": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 14.3,
+   "turns_after_checkpoint": 4,
+   "tokens_est_after": 90766,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "3abf871e61f8f30da001f0b169b57a4ffee39b8ee7e6cd9943ab0a56ef0a6f61",
+   "final_files": [
+    "django/db/models/expressions.py"
+   ],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [
+     "django/db/models/expressions.py"
+    ],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   },
+   "second_replay": {
+    "final_diff_sha256": "3abf871e61f8f30da001f0b169b57a4ffee39b8ee7e6cd9943ab0a56ef0a6f61",
+    "outcome": [
+     "blocked",
+     "context_budget"
+    ],
+    "turns_after_checkpoint": 4,
+    "transcript_identical": false
+   }
+  },
+  "foldback": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 28.0,
+   "turns_after_checkpoint": 6,
+   "tokens_est_after": 138297,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "f15140a111fec668f4de6283f0b18227f9928cd98077a1a58d5a73b324b6c355",
+   "final_files": [
+    "django/db/models/expressions.py"
+   ],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [
+     "django/db/models/expressions.py"
+    ],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   },
+   "second_replay": {
+    "final_diff_sha256": "9cb3a3d9beac3eacb20eeb6da0b86ef419fe9f51b6bd0c697be0b6f37b430574",
+    "outcome": [
+     "blocked",
+     "context_budget"
+    ],
+    "turns_after_checkpoint": 6,
+    "transcript_identical": false
+   }
+  },
+  "summary": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 6.6,
+   "turns_after_checkpoint": 3,
+   "tokens_est_after": 68972,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "final_files": [],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   }
+  },
+  "summary_auto": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 22.0,
+   "turns_after_checkpoint": 2,
+   "tokens_est_after": 46205,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "final_files": [],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   }
+  },
+  "summary_tool": {
+   "restore_ok": true,
+   "outcome": [
+    "blocked",
+    "context_budget"
+   ],
+   "seconds": 12.1,
+   "turns_after_checkpoint": 2,
+   "tokens_est_after": 45777,
+   "repeated_identical_actions": 0,
+   "budget_stop": true,
+   "final_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "final_files": [],
+   "recall_calls": 0,
+   "grade": {
+    "passed": false,
+    "exit": 1,
+    "ran": 143,
+    "summary": "FAILED (errors=7, skipped=2)",
+    "files": [],
+    "repeat_identical_verdict": true,
+    "repeat_identical_log": true
+   }
+  }
+ },
+ "selftest": {
+  "trigger": {
+   "turn": 5,
+   "prompt_est": 8392,
+   "turns_left": 10,
+   "model_test_passed": false,
+   "session_green": false
+  },
+  "eligible": true,
+  "uninterrupted_outcome": [
+   "done",
+   null,
+   "fixed"
+  ],
+  "resumed_outcome": [
+   "done",
+   null,
+   "fixed"
+  ],
+  "outcome_equal": true,
+  "transcript_equal": true,
+  "requests_equal": true,
+  "final_tree_equal": true,
+  "result_equal": true,
+  "restore_hashes_equal": true,
+  "written_mismatch": [],
+  "tamper_detected": true,
+  "passed": true
+ },
+ "replay_repeat_note": "Only v5 and foldback were replayed a second time from the same checkpoint; other arms ran once."
+}

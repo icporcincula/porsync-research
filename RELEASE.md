@@ -8,6 +8,10 @@
 
 [Corrected diagnostic and offline checks](docs/small-evals/millie-router/README.md). Four prompts gave a median +0.156% speed change. Two paired audits showed more prediction matches. Low draft acceptance limits transfer to serving. Closed without adoption. Only selected metrics and provenance released. E39 follow-ups remain open.
 
+## 2026-12-16 - E80 development milestone 2: checkpoint and six-context replay
+
+[Report section and reduced accounting](docs/small-evals/e80-continuation/README.md#development-milestone-2-16-december-2026). One previously seen SWE-bench Verified Django task (django__django-13128), harness validation only. No holdout ID was run, nothing was scored and no protocol was frozen. The first real Patchsmith v5 elision came at turn 5 (26,595 of 30,000 estimated tokens, 26 turns left, no edit or model test yet). An independent hidden check confirmed the task was unsolved at that point. All six contexts restored with matching hashes. An offline scripted replay matched an uninterrupted run byte for byte. The leak scan found no hidden test or reference lines in any context or the retrieval index. Container grading repeated with identical verdicts and log hashes. All six continuations stopped on the live budget within 2 to 6 turns and none passed, so this is a floor effect, not a contrast. Foldback needed a wrapper and a forced fold. Replays at temperature 0 were not bit-reproducible. Blockers before any freeze: headroom, archive size, the eligibility rule and replay variance. E39 follow-ups remain open.
+
 ## 2026-12-15 - E79 ? Retrieval and question wording
 
 [Report and offline analysis](docs/small-evals/e79-lexical/README.md). All 10,080 calls scored on 40 reused synthetic logs. Keywords alone tied digest plus keywords at 200/200 on original explicit questions. With shared words removed by design, summary plus embeddings led full history 191?158 for described topics and trailed 180?188 without a topic. Synthetic recall closed. [E80 development pilot](docs/small-evals/e80-continuation/README.md) reached elision only after passing existing tests. No scored continuation runs. E39 follow-ups remain open.

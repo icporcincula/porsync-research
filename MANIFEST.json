@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "60ebe27c97c601a31ec7cf4a4c6e053a5619afc281d7737b13fd6a69fa7f2ce4"
+      "sha256": "657d4e483b185864b73b91022381d3bb8e54fa1b6e96ac07a0c63f07185b56f5"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "ef6bf6d26af88006949e043978acd2be6cfabc35926f788d3715bf7098a3cee8"
+      "sha256": "6136cdfebeb9da4ea393a7e9468f0f42ca1814d60c66143f60933f41fc44d138"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4073,11 +4073,11 @@
     },
     {
       "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
-      "sha256": "0ca9c31d489e44850c287c89353eb4899d313c1b4e227cfe2a793879d21eedd5"
+      "sha256": "3a18611bcd937c249d76859ea0cf7be33fd19314866bbaa9731dc3ea1580575b"
     },
     {
       "path": "docs/small-evals/e80-continuation/README.md",
-      "sha256": "ed88f17951074b17115254d4da005a96cc969fca0468a6cffaba2f8682d992a6"
+      "sha256": "804bd99f07be787a3e8fdaaaaaebca83f4657241e56a80c7fa2fa60072d83b4e"
     },
     {
       "path": "docs/small-evals/millie-router/analyze.py",
@@ -4122,6 +4122,10 @@
     {
       "path": "docs/small-evals/patchsmith-whole-repo-2026-12-16/visible_conflict.json",
       "sha256": "90e7cddee7e89a6080ab792e8485d686d4249d86b997e513c3a9482f1af42a09"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/milestone2.json",
+      "sha256": "828dca2da66b77266caf4e63ac707aab74875169ddf41697f658584197590225"
     }
   ],
   "updates": [
@@ -4536,6 +4540,19 @@
         "docs/small-evals/patchsmith-whole-repo-2026-12-16/visible_conflict.json",
         "README.md",
         "RELEASE.md"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "study": "E80 development milestone 2 (checkpoint capture and six-context replay, one seen task)",
+      "publication": "reviewed selected publication",
+      "files": [
+        "docs/small-evals/e80-continuation/README.md",
+        "docs/small-evals/e80-continuation/PROVENANCE.json",
+        "docs/small-evals/e80-continuation/milestone2.json",
+        "RELEASE.md",
+        "MANIFEST.json",
+        "README.md"
       ]
     }
   ],

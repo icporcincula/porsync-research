@@ -22,6 +22,37 @@ Use Qwen4-35B-A3B NVFP4 on Basalt v0.7.0, pi briefs and Patchsmith v5, 30 total 
 
 Primary paired contrast is summary plus automatic retrieval minus stock v5 on verified task completion. Require a nonempty allowed source diff, unchanged tests, passing regression and existing affected modules in an independent container. This is simplified module grading. Report wins, losses, ties and a task-paired 95% bootstrap interval (10,000 draws, seed 8001). Treat all other comparisons as exploratory. No promotion from a pilot. Count repeated identical failed actions, constraint violations, tokens, elapsed time including compression and retrieval, and budget stops. Publish denominators and failures.
 
-Next, demonstrate an unfinished checkpoint and replay on a seen harder task. Verify all six contexts, exact state restoration, no hidden-data access and repeatable grading before freezing task IDs, arm order and budgets. No replay adapter or six-arm run has been validated. Repeated compaction is deferred.
+Next, demonstrate an unfinished checkpoint and replay on a seen harder task. Verify all six contexts, exact state restoration, no hidden-data access and repeatable grading before freezing task IDs, arm order and budgets. Repeated compaction is deferred. Milestone 2 below validates the replay adapter on one seen task.
+
+## Development milestone 2 (16 December 2026)
+
+Seen task only, harness validation only. No holdout ID was run, nothing is scored and nothing is frozen. [Reduced accounting](milestone2.json). The driver, run files, task text, patches, model replies and logs stay private.
+
+**Task.** `django__django-13128` (1–4 hours, Django 3.2, one test module, previously inspected). Image digest `sha256:5d3032e4…`. In `--network none` containers, base with the regression patch gave 7 errors in 143 tests and the reference passed. Base, reference and a test-file edit were each graded three times, twice and once. Normalized log hashes matched, and the test edit was refused (exit 91). The host workspace had neither patch applied and no refs beyond its baseline commit. The visible module passed on base with host Python 3.12 (143 tests).
+
+**Checkpoint.** pi wrote the brief from the issue text alone, with no tools, and it was used unedited. Patchsmith (local development revision `9d81e26`, unchanged v5 loop) ran with a wrapper around stock `_compact`. The first real elision came at turn 5, with an estimate of 26,595 against the 30,000 budget and 26 turns left. Four turns of reads had run, with no edit and no model test run, so the checkpoint is eligible. In an independent container the hidden check failed with the same 7 errors, so the task was not already solved. The wrapper read the loop's locals, so Patchsmith itself is unmodified.
+
+**Restore and replay.** The state covers messages, tools, call counters (repeat and read counts), adjustment, idle and green counters, turn counters, budget, completion cap, environment and full Session file state. It is hashed in five parts, including the Git tree of the workspace. Each arm restored into a fresh clone at the capture path and matched every hash before continuing. An offline scripted-client test stopped a stock run at its first elision and serialized it through JSON. It then restored and resumed the run, giving a byte-identical transcript and identical request hashes, final tree and counters to an uninterrupted run, and it detected a one-character tampering. Tracebacks contain the workspace path, so all arms use one path.
+
+**Six contexts.** Each kept the system and task messages and the last six messages starting at an assistant turn, then added the same continuation instruction. Only turn 1 (one read and one grep) was archived. Estimated prompts were full 26,620, v5 25,178, Foldback 25,151, summary 25,879, summary plus retrieval 26,308 and recall tool 26,020.
+
+The leak scan checked 10 test and 9 reference lines that appear nowhere in the base workspace. It also checked hidden-path strings. It covered every context, the retrieval index, the checkpoint harness text, tool outputs and assistant messages, and found no hits.
+
+**Replay.** All six arms continued from the restored state, and all six hit the live budget after 2–6 turns. v5 and Foldback edited `expressions.py`. No arm passed independent grading, and both grading runs of each diff gave the same verdict and log hash. The recall arm did not call `recall`. Replaying v5 and Foldback a second time gave the same outcomes and turn counts, but the transcripts differed. Foldback's final diff also differed, though v5's matched. Basalt at temperature 0 is not bit-reproducible here.
+
+### Development changes found
+
+- Clone with `core.autocrlf=false`. A system-level `autocrlf=true` turned all 3,450 tracked files into diffs in the first capture, which was discarded.
+- Host tests need `PYTHONPATH=.`, forwarded via `PS_ENV_PASSTHROUGH`.
+- Native Foldback `fold()` left this chat unchanged because it fit Foldback's own count (characters / 3). Forced, it compressed the 48,600-character task message and shortened the tail. It also folds whole user turns, and the agent loop is a single turn. The wrapper therefore closes the archived span with the continuation message, forces `compact` (`tailShare` 0) to the v5 archived size by Foldback's counter, and asserts nothing else stays in its tail. It then places `rebrief` (600 cap) inside the continuation. This is a native trigger and wrapper difference.
+- The first summary used up its 1,800-token cap on reasoning and was longer than the archive. The cap is now 6,000 with `finish_reason` recorded, and the word limit is about a quarter of archived tokens (80–900, 348 words here).
+
+### Blockers before any freeze
+
+1. **Headroom.** The 14,000-character v5 preload made the task message about 16,000 tokens. The first eligible elision therefore landed at 89% of the budget, with one turn archived. A single intervention leaves about 3,000–5,000 tokens, so every arm stops on budget whatever it contains. That is a floor effect, not a contrast. A decision is needed: allow repeated compaction, re-target the checkpoint, or accept that this task family mostly measures budget stops. It changes the protocol and needs approval.
+2. **Thin archive.** Six of eleven messages are protected as tail, so the arms differ only in how one read-and-grep turn is shown. Seen-task development cannot show whether the 116 holdout candidates trigger later with more history.
+3. **Eligibility rule.** Visible modules usually pass on base, so a test run before any edit disqualifies a checkpoint under "no successful test run". Keep or narrow this before freezing. It decides the denominator.
+4. **Replay variance.** Continuations differ run to run at temperature 0. Restoration is exact, but outcomes are stochastic. Repeats per arm, or an accepted single draw, must be decided.
+5. **Open items.** Eligibility rates on other seen harder tasks, recall-tool use, constraint-violation counting, and pinning the summary prompt and Foldback wrapper hashes. `django__django-10554` is prepped but was not run. The reference passed 27 tests. On base, the runner crashed while printing a failure and gave no test count, so the validation rule must decide whether that counts as a regression failure.
 
 Public scope covers candidate IDs and reduced development accounting only. Private checkout, task text, patches, model replies and logs excluded. No independent regrading.

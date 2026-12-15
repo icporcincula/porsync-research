@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - E80 checkpoint and replay check
+
+[Milestone report and reduced accounting](docs/small-evals/e80-continuation/README.md#development-milestone-2-16-december-2026). One previously seen Django task, harness validation only, with no holdout runs and no scores. An unfinished checkpoint was captured at the first real Patchsmith v5 elision and restored with matching hashes for six contexts. An offline replay matched an uninterrupted run byte for byte. No hidden-data hits were found, and grading repeated identically. All six continuations stopped on budget within 2 to 6 turns, so no contrast is possible yet. Blockers are listed. E39 follow-ups remain open.
+
 ## 2026-12-16 - Patchsmith on real maintenance changes
 
 [Report, reduced results and offline analysis](docs/small-evals/patchsmith-whole-repo-2026-12-16/README.md). Twenty validated upstream fixes from Click, Rich and Marshmallow, 60 matched attempts on one local model with shared briefs and file hints. Upstream tests plus suite: native Patchsmith 11/20, Patchsmith with the Aider whole-file adapter 8/20, direct Aider 8/20. Five reference fixes failed the trusted visible check, disclosed with a post-hoc 15-case table. Single exploratory run; human acceptance review not started.
