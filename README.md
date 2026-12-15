@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - E80 development round 3 set up (planned, not run)
+
+[Planned protocol and manifest](docs/small-evals/e80-continuation/README.md#development-round-3-planned-16-december-2026). Five previously seen Django tasks, six arms with three draws each (at most 90 continuations), and repeated compaction rebuilt from each branch's raw history. Holdout and unknown IDs are refused before any work. Offline scripted tests and dry runs only. No model, container or scored run, and nothing frozen. E39 follow-ups remain open.
+
 ## 2026-12-16 - E80 checkpoint and replay check
 
 [Milestone report and reduced accounting](docs/small-evals/e80-continuation/README.md#development-milestone-2-16-december-2026). One previously seen Django task, harness validation only, with no holdout runs and no scores. An unfinished checkpoint was captured at the first real Patchsmith v5 elision and restored with matching hashes for six contexts. An offline replay matched an uninterrupted run byte for byte. No hidden-data hits were found, and grading repeated identically. All six continuations stopped on budget within 2 to 6 turns, so no contrast is possible yet. Blockers are listed. E39 follow-ups remain open.

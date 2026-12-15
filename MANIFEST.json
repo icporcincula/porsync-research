@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "657d4e483b185864b73b91022381d3bb8e54fa1b6e96ac07a0c63f07185b56f5"
+      "sha256": "95ab170c69f34c718e30e39d98eda03682043beb94a090befef95e05cac5b915"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "6136cdfebeb9da4ea393a7e9468f0f42ca1814d60c66143f60933f41fc44d138"
+      "sha256": "4bb497899fdd9ee9125c7dab0215f3f9583cd705fa2842dd2284f5462a023cb1"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4073,11 +4073,11 @@
     },
     {
       "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
-      "sha256": "3a18611bcd937c249d76859ea0cf7be33fd19314866bbaa9731dc3ea1580575b"
+      "sha256": "09aa0900193f3faeb731bd3e98df908c959dc127d17c9c1e522ef51d654c22e6"
     },
     {
       "path": "docs/small-evals/e80-continuation/README.md",
-      "sha256": "804bd99f07be787a3e8fdaaaaaebca83f4657241e56a80c7fa2fa60072d83b4e"
+      "sha256": "439cb08679f78e98b6e43257c34d201baa945af10a3ed2f319cf84813bea39b7"
     },
     {
       "path": "docs/small-evals/millie-router/analyze.py",
@@ -4126,6 +4126,10 @@
     {
       "path": "docs/small-evals/e80-continuation/milestone2.json",
       "sha256": "828dca2da66b77266caf4e63ac707aab74875169ddf41697f658584197590225"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/round3-manifest.json",
+      "sha256": "5f28b64a406283f5d72563e573cb49369696189a05d726687ac2d349a0c2bf54"
     }
   ],
   "updates": [
@@ -4550,6 +4554,19 @@
         "docs/small-evals/e80-continuation/README.md",
         "docs/small-evals/e80-continuation/PROVENANCE.json",
         "docs/small-evals/e80-continuation/milestone2.json",
+        "RELEASE.md",
+        "MANIFEST.json",
+        "README.md"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "study": "E80 development round 3 (planned setup; no runs)",
+      "publication": "reviewed selected publication of a planned protocol",
+      "files": [
+        "docs/small-evals/e80-continuation/README.md",
+        "docs/small-evals/e80-continuation/PROVENANCE.json",
+        "docs/small-evals/e80-continuation/round3-manifest.json",
         "RELEASE.md",
         "MANIFEST.json",
         "README.md"
@@ -5272,7 +5289,7 @@
   "e80_continuation_2026_12_15": {
     "package": "docs/small-evals/e80-continuation",
     "provenance": "docs/small-evals/e80-continuation/PROVENANCE.json",
-    "status": "Development only. Zero scored continuations."
+    "status": "Development only. Zero scored continuations. Round 3 planned (setup only, not run)."
   },
   "millie_router_2026_12_15": {
     "package": "docs/small-evals/millie-router",

@@ -1,0 +1,958 @@
+{
+ "round": "E80-dev3",
+ "status": "planned: development round on previously seen tasks; not run, not frozen, not scored",
+ "created": "2026-12-16",
+ "pins": {
+  "dataset_sha256": "7303cc5795e3707162f9b0ffcc5694f3fd67e20bd9d514cfdce63146fdebc196",
+  "candidates_sha256": "cfda7932122c22c7557463477c8d1848e99647568506bc976980df7960a5b2f2",
+  "patchsmith_revision": "9d81e268ae74624cc08b781c70a9629e7dfc8075",
+  "milestone2_driver_sha256": "bcb35be5cd16dba291346e2ad1a6b1dd82674588d30d02006fd37317909e5b6b",
+  "model": "Qwen4-35B-A3B NVFP4 on Basalt v0.7.0, alias e67-qwen4, temperature 0",
+  "harness": "Patchsmith v5, 30 total turns, 30,000-token live budget, completion cap 2048",
+  "brief": "pi 1.9.0, provider strata, model e67-qwen4, --no-tools, issue text only",
+  "foldback": "0.3.0",
+  "embeddings": "nomic-embed-text, CPU llama.cpp, :19215"
+ },
+ "selection": {
+  "rule": "seen IDs (candidates.json excluded_prior_ids) only; difficulty 15 min - 1 hour or 1-4 hours; 1-3 test modules from the test patch; django__django-10554 excluded as an infrastructure failure; django__django-13128 first (milestone 2 anchor), then ascending SHA-256 of UTF-8 'E80-dev3:' + ID. First 5 are primary; reserves replace rejected tasks in order.",
+  "primary": [
+   "django__django-13128",
+   "django__django-16560",
+   "django__django-11138",
+   "django__django-15280",
+   "django__django-13343"
+  ],
+  "reserves": [
+   "django__django-15814",
+   "django__django-14011",
+   "django__django-15375",
+   "django__django-10973",
+   "django__django-14034",
+   "django__django-13401",
+   "django__django-15525",
+   "django__django-12965",
+   "django__django-11149",
+   "django__django-13670",
+   "django__django-11728",
+   "django__django-13121",
+   "django__django-13568",
+   "django__django-16662"
+  ],
+  "ordered": [
+   {
+    "iid": "django__django-13128",
+    "difficulty": "1-4 hours",
+    "modules": [
+     "expressions.tests"
+    ],
+    "order_key": "6c0f8832bdc94dc70018437baaae4282a71b1055383563248c07fd9220ec0dd1"
+   },
+   {
+    "iid": "django__django-16560",
+    "difficulty": "1-4 hours",
+    "modules": [
+     "constraints.tests",
+     "postgres_tests.test_constraints"
+    ],
+    "order_key": "01de402ecdca4b3d107e345b9aeee08ceed33982ab650f9899998208887ca9b7"
+   },
+   {
+    "iid": "django__django-11138",
+    "difficulty": "1-4 hours",
+    "modules": [
+     "timezones.tests"
+    ],
+    "order_key": "0631f11f2682aaf5c19ac5e9dfd856c71ad62ccb85b0a61740ccc2c8fc7458da"
+   },
+   {
+    "iid": "django__django-15280",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "prefetch_related.tests"
+    ],
+    "order_key": "087f6ab8e2d7ecb53ef6b1003c1bde7b45dbd2a516e1e9f911bebc2efe06d30b"
+   },
+   {
+    "iid": "django__django-13343",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "file_storage.tests"
+    ],
+    "order_key": "0ac772edc10c27c78918b903ac1cdc2739defd9187f9079e464502419159f808"
+   },
+   {
+    "iid": "django__django-15814",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "proxy_models.tests"
+    ],
+    "order_key": "446b9d3403f65176d9003c7f4a8705799d952a68cd57dc848ef6c441878818f5"
+   },
+   {
+    "iid": "django__django-14011",
+    "difficulty": "1-4 hours",
+    "modules": [
+     "servers.tests"
+    ],
+    "order_key": "6a962da0476d2383acce13b735283954b585caf56810b3163564e62b76f7cdad"
+   },
+   {
+    "iid": "django__django-15375",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "aggregation.tests"
+    ],
+    "order_key": "6cea8bcb477736903b0123caee6e3420f254a64d6ea7ed9a0c8cbb8e77b0f3e6"
+   },
+   {
+    "iid": "django__django-10973",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "dbshell.test_postgresql"
+    ],
+    "order_key": "70eee3026410ea1e4a36af524742ac3cf8a70f7c45439b8d6d364aa46461549a"
+   },
+   {
+    "iid": "django__django-14034",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "forms_tests.field_tests.test_multivaluefield"
+    ],
+    "order_key": "72d620b3a813e93ed31704f6323a014099e95130bc0c248d2fe59826684495ce"
+   },
+   {
+    "iid": "django__django-13401",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "model_fields.tests"
+    ],
+    "order_key": "89e01cfc35ca33f8de02f6f2478b3f37ae7b9d99ef810928eb8b6809910e6774"
+   },
+   {
+    "iid": "django__django-15525",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "backends.sqlite.test_features",
+     "fixtures_regress.tests"
+    ],
+    "order_key": "9997430d6a9258513b17737fd09569111b541b5401ea3ac79d6885b3a5a8fed8"
+   },
+   {
+    "iid": "django__django-12965",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "delete.tests"
+    ],
+    "order_key": "be2918b3297191591c8cb460d932caa23950a01d635286cbf359baa01daa45c8"
+   },
+   {
+    "iid": "django__django-11149",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "admin_inlines.tests"
+    ],
+    "order_key": "c696cc081107cde032d15c642177d56953779b14386336c461d2fd3f81946901"
+   },
+   {
+    "iid": "django__django-13670",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "utils_tests.test_dateformat"
+    ],
+    "order_key": "c8295a6b233a3eaff58128b6179d66f66453455a0895bb3905bd115a632dad04"
+   },
+   {
+    "iid": "django__django-11728",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "admin_docs.test_views"
+    ],
+    "order_key": "cd4837595c03f79e8fcecc7d8b3c6f00ae04e610a58869ca5fbfc28bb96ed3c3"
+   },
+   {
+    "iid": "django__django-13121",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "backends.base.test_operations",
+     "expressions.tests"
+    ],
+    "order_key": "da446d086e0ee5de4df186baeb23a362729e1083dba1c77a4bb00dc4e0b32d19"
+   },
+   {
+    "iid": "django__django-13568",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "auth_tests.test_checks"
+    ],
+    "order_key": "de01eee5bf4099439b3d350c3a478f97d0680f13cb135003a08695444eadc89d"
+   },
+   {
+    "iid": "django__django-16662",
+    "difficulty": "15 min - 1 hour",
+    "modules": [
+     "migrations.test_writer"
+    ],
+    "order_key": "e9323302b9fa211e0ba4a62dcbcf77ec52da6dfbfd8b7917bd4268e38cc7b62a"
+   }
+  ],
+  "not_selectable": [
+   {
+    "iid": "django__django-10554",
+    "reason": "infrastructure: on base with the regression patch the test runner crashed while printing a failure and reported no test count (milestone 2 prep)"
+   },
+   {
+    "iid": "django__django-10880",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-11433",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-11603",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-12193",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-12308",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-13089",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-13741",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-13794",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-13807",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-14089",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-14493",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-14608",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-14787",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-15127",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-15277",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-15851",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-15987",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-16145",
+    "reason": "difficulty <15 min fix"
+   },
+   {
+    "iid": "django__django-9296",
+    "reason": "difficulty <15 min fix"
+   }
+  ],
+  "holdout_count": 116,
+  "seen_count": 39
+ },
+ "design": {
+  "draws_per_arm": 3,
+  "arms": [
+   "full",
+   "v5",
+   "foldback",
+   "summary",
+   "summary_auto",
+   "summary_tool"
+  ],
+  "max_continuations": 90,
+  "arm_order": "per task and draw, ascending SHA-256 of 'E80-dev3:arm-order:<iid>:<draw>:<arm>'",
+  "checkpoint": "first loop iteration at which stock v5 _compact would actually stub an older tool output (prompt >= 60% of budget and an eligible message in messages[2:-6]), captured before the mutation; only the first trigger counts; eligible if >= 5 model turns remain. A passing visible test run before the checkpoint is allowed and recorded. The hidden regression on the checkpoint diff must genuinely fail (test count reported, FAILED summary), twice with the same verdict.",
+  "validation": "base + regression patch must report a test count and FAILED; reference + regression must pass; a crashed runner with no count, patch-apply failures and Docker errors are infrastructure, logged separately from rejections",
+  "restore": "every draw restores the same checkpoint into a fresh clone at one fixed path, verifies the five state hashes and the arm's context hash, then parks the workspace",
+  "compaction": {
+   "full": "never compacted",
+   "v5": "stock v5 _compact on every later turn (unchanged code path)",
+   "rebuild_arms": [
+    "foldback",
+    "summary",
+    "summary_auto",
+    "summary_tool"
+   ],
+   "trigger": "each later turn where stock v5 _compact would stub something in this arm's live context",
+   "source": "this branch's raw history only (checkpoint messages + every raw message the branch added); continuation/nudge messages, recall exchanges and earlier summaries, digests and extracts are never summarized or indexed (no recursion)",
+   "protected": "system and task messages; the tail from the last assistant turn among the last six messages (complete tool exchanges)",
+   "skip_if_no_new_archive": true,
+   "max_cycles": 30,
+   "no_progress_guard": "3 consecutive rebuild cycles whose interval contains no edit, no test run and only actions already in the branch history end the draw as blocked/compaction_no_progress (a failure); rebuild arms only, stock v5 is untouched",
+   "summary_input_cap_tokens": 40000
+  },
+  "retrieval": {
+   "index": "units of the raw archived span, rebuilt each cycle, CPU nomic-embed-text",
+   "auto": "one extract per cycle, 400-token cap, replaces the previous extract; query = last assistant action + latest tool result",
+   "tool": "at most one recall call per cycle, 400-token cap, charged as a turn; same index; the hint is part of the arm"
+  },
+  "budget_stops": "count as failures",
+  "turns_total": 30,
+  "live_budget": 30000,
+  "grading": "independent --network none container, x2; pass = nonempty diff limited to non-test files under django/, no test edits (exit 91 refused), regression patch applied, affected modules pass; differing repeat verdicts are recorded as unstable (missing)",
+  "analysis": "per task, arm success rate over 3 draws; primary development contrast summary_auto - v5, task-paired; wins/losses/ties by task; 95% bootstrap over tasks (10000 draws, seed 8001); exploratory only, no promotion"
+ },
+ "schedule": [
+  {
+   "unit": "django__django-13128/d1/summary_auto",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "summary_auto",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13128/d1/foldback",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "foldback",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13128/d1/v5",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "v5",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13128/d1/summary",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "summary",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13128/d1/full",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "full",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13128/d1/summary_tool",
+   "iid": "django__django-13128",
+   "draw": 1,
+   "arm": "summary_tool",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-13128/d2/v5",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "v5",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13128/d2/foldback",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "foldback",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13128/d2/summary",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "summary",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13128/d2/full",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "full",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13128/d2/summary_tool",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "summary_tool",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13128/d2/summary_auto",
+   "iid": "django__django-13128",
+   "draw": 2,
+   "arm": "summary_auto",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-13128/d3/full",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "full",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13128/d3/v5",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "v5",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13128/d3/summary",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "summary",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13128/d3/summary_tool",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "summary_tool",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13128/d3/foldback",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "foldback",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13128/d3/summary_auto",
+   "iid": "django__django-13128",
+   "draw": 3,
+   "arm": "summary_auto",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-16560/d1/full",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "full",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-16560/d1/summary_auto",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "summary_auto",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-16560/d1/summary_tool",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "summary_tool",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-16560/d1/summary",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "summary",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-16560/d1/v5",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "v5",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-16560/d1/foldback",
+   "iid": "django__django-16560",
+   "draw": 1,
+   "arm": "foldback",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-16560/d2/summary_auto",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "summary_auto",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-16560/d2/summary_tool",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "summary_tool",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-16560/d2/full",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "full",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-16560/d2/v5",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "v5",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-16560/d2/summary",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "summary",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-16560/d2/foldback",
+   "iid": "django__django-16560",
+   "draw": 2,
+   "arm": "foldback",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-16560/d3/v5",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "v5",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-16560/d3/summary",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "summary",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-16560/d3/full",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "full",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-16560/d3/foldback",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "foldback",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-16560/d3/summary_tool",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "summary_tool",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-16560/d3/summary_auto",
+   "iid": "django__django-16560",
+   "draw": 3,
+   "arm": "summary_auto",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-11138/d1/summary_tool",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "summary_tool",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-11138/d1/summary",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "summary",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-11138/d1/v5",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "v5",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-11138/d1/foldback",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "foldback",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-11138/d1/summary_auto",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "summary_auto",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-11138/d1/full",
+   "iid": "django__django-11138",
+   "draw": 1,
+   "arm": "full",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-11138/d2/summary",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "summary",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-11138/d2/summary_auto",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "summary_auto",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-11138/d2/foldback",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "foldback",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-11138/d2/summary_tool",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "summary_tool",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-11138/d2/full",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "full",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-11138/d2/v5",
+   "iid": "django__django-11138",
+   "draw": 2,
+   "arm": "v5",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-11138/d3/summary_tool",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "summary_tool",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-11138/d3/summary",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "summary",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-11138/d3/summary_auto",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "summary_auto",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-11138/d3/foldback",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "foldback",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-11138/d3/v5",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "v5",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-11138/d3/full",
+   "iid": "django__django-11138",
+   "draw": 3,
+   "arm": "full",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-15280/d1/full",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "full",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-15280/d1/summary_tool",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "summary_tool",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-15280/d1/foldback",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "foldback",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-15280/d1/summary",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "summary",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-15280/d1/summary_auto",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "summary_auto",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-15280/d1/v5",
+   "iid": "django__django-15280",
+   "draw": 1,
+   "arm": "v5",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-15280/d2/summary_tool",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "summary_tool",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-15280/d2/summary_auto",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "summary_auto",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-15280/d2/v5",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "v5",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-15280/d2/foldback",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "foldback",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-15280/d2/full",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "full",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-15280/d2/summary",
+   "iid": "django__django-15280",
+   "draw": 2,
+   "arm": "summary",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-15280/d3/full",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "full",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-15280/d3/summary_auto",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "summary_auto",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-15280/d3/summary_tool",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "summary_tool",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-15280/d3/summary",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "summary",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-15280/d3/foldback",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "foldback",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-15280/d3/v5",
+   "iid": "django__django-15280",
+   "draw": 3,
+   "arm": "v5",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-13343/d1/foldback",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "foldback",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13343/d1/summary_auto",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "summary_auto",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13343/d1/full",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "full",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13343/d1/summary",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "summary",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13343/d1/v5",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "v5",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13343/d1/summary_tool",
+   "iid": "django__django-13343",
+   "draw": 1,
+   "arm": "summary_tool",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-13343/d2/foldback",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "foldback",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13343/d2/v5",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "v5",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13343/d2/full",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "full",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13343/d2/summary_tool",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "summary_tool",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13343/d2/summary_auto",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "summary_auto",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13343/d2/summary",
+   "iid": "django__django-13343",
+   "draw": 2,
+   "arm": "summary",
+   "slot": 6
+  },
+  {
+   "unit": "django__django-13343/d3/summary_auto",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "summary_auto",
+   "slot": 1
+  },
+  {
+   "unit": "django__django-13343/d3/summary_tool",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "summary_tool",
+   "slot": 2
+  },
+  {
+   "unit": "django__django-13343/d3/full",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "full",
+   "slot": 3
+  },
+  {
+   "unit": "django__django-13343/d3/foldback",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "foldback",
+   "slot": 4
+  },
+  {
+   "unit": "django__django-13343/d3/v5",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "v5",
+   "slot": 5
+  },
+  {
+   "unit": "django__django-13343/d3/summary",
+   "iid": "django__django-13343",
+   "draw": 3,
+   "arm": "summary",
+   "slot": 6
+  }
+ ]
+}

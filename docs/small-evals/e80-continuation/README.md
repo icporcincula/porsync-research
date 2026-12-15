@@ -22,7 +22,7 @@ Use Qwen4-35B-A3B NVFP4 on Basalt v0.7.0, pi briefs and Patchsmith v5, 30 total 
 
 Primary paired contrast is summary plus automatic retrieval minus stock v5 on verified task completion. Require a nonempty allowed source diff, unchanged tests, passing regression and existing affected modules in an independent container. This is simplified module grading. Report wins, losses, ties and a task-paired 95% bootstrap interval (10,000 draws, seed 8001). Treat all other comparisons as exploratory. No promotion from a pilot. Count repeated identical failed actions, constraint violations, tokens, elapsed time including compression and retrieval, and budget stops. Publish denominators and failures.
 
-Next, demonstrate an unfinished checkpoint and replay on a seen harder task. Verify all six contexts, exact state restoration, no hidden-data access and repeatable grading before freezing task IDs, arm order and budgets. Repeated compaction is deferred. Milestone 2 below validates the replay adapter on one seen task.
+Next, demonstrate an unfinished checkpoint and replay on a seen harder task. Verify all six contexts, exact state restoration, no hidden-data access and repeatable grading before freezing task IDs, arm order and budgets. Repeated compaction is deferred. Milestone 2 below validates the replay adapter on one seen task; round 3 below sets up repeated compaction.
 
 ## Development milestone 2 (16 December 2026)
 
@@ -56,3 +56,82 @@ The leak scan checked 10 test and 9 reference lines that appear nowhere in the b
 5. **Open items.** Eligibility rates on other seen harder tasks, recall-tool use, constraint-violation counting, and pinning the summary prompt and Foldback wrapper hashes. `django__django-10554` is prepped but was not run. The reference passed 27 tests. On base, the runner crashed while printing a failure and gave no test count, so the validation rule must decide whether that counts as a regression failure.
 
 Public scope covers candidate IDs and reduced development accounting only. Private checkout, task text, patches, model replies and logs excluded. No independent regrading.
+
+## Development round 3 (planned, 16 December 2026)
+
+Setup only. Nothing below has run on a model or in Docker, nothing is scored and nothing is frozen. Seen tasks only; the 116 holdout IDs are refused. [Manifest](round3-manifest.json) (planned selection, schedule, pins and rules). The runner reuses the milestone 2 helpers unchanged. The runner, its offline tests and all run files stay private.
+
+This round answers the milestone 2 blockers as follows. These are development choices, not a frozen protocol.
+
+- **Headroom:** repeated compaction after the checkpoint, as described below.
+- **Eligibility:** a passing visible test before the checkpoint is allowed and recorded. The hidden regression must still fail on the checkpoint diff.
+- **Variance:** three independent draws per arm.
+- **10554:** counted as an infrastructure failure.
+
+The thin-archive concern stays open until other seen tasks are captured.
+
+**Selection.** Start from the 39 seen IDs. Apply the holdout's filters: 15 min to 1 hour or 1 to 4 hours, and one to three test modules. Drop `django__django-10554`, whose base runner crashed with no test count. Put `django__django-13128` first, then order by ascending SHA-256 of UTF-8 `E80-dev3:` plus ID. Nineteen pass the filters. The primary five are 13128, 16560, 11138, 15280 and 13343. The other 14 are reserves, used in order only to replace a task that is rejected or fails on infrastructure. A guard checks every ID positively before any file, container or model call. It must be a seen ID, not a holdout ID, in the dataset and in this round's ordered list. The guard also checks the manifest's IDs, selection and schedule against the rule and pins the dataset and candidates.json hashes. Offline tests show all 116 holdout IDs, unknown IDs, 10554 and seen-but-unselected IDs are refused, including a tampered manifest, before anything is created.
+
+**Gates and accounting.** Rejections and infrastructure failures are recorded separately in a per-task stage file and an append-only ledger. Each one triggers the next reserve. Non-triggers stay in the denominator.
+
+- **Prep.** In fresh `--network none` containers, base with the regression patch must report a test count and FAILED, and the reference must pass. A runner with no count, a patch failure or a Docker error is infrastructure. A passing base, a failing reference or hidden content in the workspace is a rejection.
+- **Brief.** pi 1.9.0 writes the brief from the issue alone, with no tools, using the milestone 2 template. The tests confirm the template reproduces the 13128 prompt exactly. An automatic review requires the four labels and no test-edit suggestion. A flagged brief waits for a person's review.
+- **Capture.** Run stock v5 until the first loop iteration where `_compact` would stub an older tool output, and capture before it does. Only the first trigger counts. At least five turns must remain. No trigger, or fewer turns, is a rejection.
+- **Checkpoint check.** The checkpoint diff is graded twice. The hidden regression must fail genuinely (test count, FAILED, same verdict both times). A pass means already solved, and a test edit means a constraint violation; both are rejections. 13128 reuses its milestone 2 prep, brief and checkpoint, copied and hash-checked.
+
+**Schedule.** For each eligible task, there are three draws of all six arms, at most 90 continuations. Within each task and draw, arms run in ascending SHA-256 of `E80-dev3:arm-order:<id>:<draw>:<arm>`. Each draw restores the same checkpoint into a fresh clone at one fixed path. It verifies the five state hashes, writes and hashes its cycle-0 context, continues, then parks the workspace. Draws are independent: cycle-0 summaries and folds are regenerated per draw. Limits stay at 30 total turns and a 30,000-token live budget. Each request is capped at the remaining budget, and a later budget stop counts as a failure.
+
+**Repeated compaction.**
+
+- `full` is never compacted.
+- `v5` runs stock `_compact` on every later turn, using the unchanged code path. Offline, this arm reproduced an uninterrupted stock run request for request.
+- The four rebuild arms (Foldback, summary, summary with automatic retrieval, summary with the recall tool) rebuild at every later turn where stock v5 would stub something in that arm's own live context.
+
+Each rebuild reads only that branch's raw history: the checkpoint messages plus every raw message the branch added. Control messages (the continuation and "use a tool" nudges), recall exchanges and earlier summaries, folds or extracts are never summarized or indexed, so nothing is recursive. The system and task messages stay verbatim. The tail from the last assistant turn among the last six messages stays verbatim, so tool exchanges are kept whole; any drift between the tail and the raw history aborts the draw.
+
+Cycle 0 matches milestone 2. At later cycles the Foldback brief goes into the digest message, because no new continuation is added. Summarizer input is capped at 40,000 estimated tokens of raw archive. Above the cap, the oldest bulky tool outputs are stubbed first, and the change is logged.
+
+The no-progress guard covers rebuild arms only. If three consecutive rebuild cycles each contain no edit, no test run and only actions already in the branch history, the draw ends as `compaction_no_progress`, counted as a failure. This is the post-compaction re-read loop. For the v5 arm, the same rule is computed as a diagnostic and never stops it. Rebuilds also skip when nothing new was archived. They are otherwise bounded only by the turn cap, at most one per turn.
+
+**Retrieval.** Each cycle rebuilds the index from that cycle's raw archived span. Index units use the milestone 2 split and CPU nomic embeddings, cached by unit text.
+
+- **Automatic retrieval:** one extract per cycle, at most 400 tokens, replacing the previous extract. The query is the last assistant action plus the latest tool result.
+- **Recall tool:** at most one call per cycle, with a 400-token cap and the same index, charged as a model turn. A second call in the same cycle is refused. The hint is part of the arm.
+
+Each call logs use, latency and units already visible.
+
+**Logging and costs.** Every draw records:
+
+- cycles: turn, kind, prompt before and after, archive hash, summary usage and seconds, embedding and query time, extract size, skips and stops;
+- outcome and stop reason, turns, estimated tokens and wall time including compression;
+- repeated identical actions, repeated identical failed actions and test-edit attempts;
+- recall use, the final diff hash and files, and a leak scan of every rebuilt context and index against the hidden test and reference lines and hidden-path strings. A hit ends the draw as infrastructure.
+
+An interrupted unit is moved to `aborted/` and rerun from the checkpoint, and the ledger records it. Results carry the manifest hash, so a changed manifest invalidates rather than mixes them.
+
+**Grading and analysis.** Each final diff is graded twice in independent containers. A pass needs a nonempty diff limited to non-test files under `django/`, no test edits (exit 91), the regression patch applied and all affected modules passing. Disagreeing repeats are marked unstable and treated as missing. The analysis computes each task's success rate per arm over three draws. The development contrast is summary plus automatic retrieval minus v5, paired by task, with wins, losses and ties by task. It adds a 95% bootstrap over tasks (10,000 draws, seed 8001) and lists budget stops, no-progress stops, compactions, tokens, test-edit attempts and every missing unit. With five seen tasks this is exploratory and promotes nothing.
+
+**Phases.** The phases run in this order: prep (Docker), brief and capture (Basalt), checkpoint check (Docker), replay (Basalt and CPU nomic) and grading (Docker), then analysis. Docker and Basalt never run together. A read-only preflight blocks a phase when its services are wrong. A dry run lists the units without creating anything. Each phase resumes from its ledger, and Basalt is restarted about every four tasks.
+
+**Verified offline (16 December).** 22 scripted tests passed, covering:
+
+- selection, the guard and manifest tamper refusal;
+- deterministic scheduling (90 units, every arm in each block, varying order);
+- the prep, capture, checkpoint and grading gates, plus 10554 reclassified as infrastructure from its milestone 2 record;
+- stock v5 fidelity and at least two rebuild cycles in every rebuild arm, with no recursion or control text in any summarizer, Foldback or index input;
+- recall once per cycle, extract caps, the no-progress stop and leak aborts;
+- fixed-path isolation and exact restore, restore mismatches recorded as infrastructure, and test-edit counting;
+- an end-to-end runner with a reserve replacement, an interrupted unit, a stale workspace, resume without rerunning finished units, grading and analysis, plus bootstrap reproducibility.
+
+The milestone 2 selftest still passes. Real dry runs listed the five prep tasks and zero replay units. Preflight correctly blocked: Docker off and Basalt loaded for Docker phases, and CPU nomic down for replay.
+
+**Gaps before launch.**
+
+- No model, container, pi or Foldback call ran this round. The real backends are covered only by dry runs.
+- The pi command line is reconstructed from milestone 2's recorded settings.
+- Rebuild arms may call the summarizer almost every turn, up to roughly 1,100 calls across 45 summary-arm draws.
+- The Basalt server context limit for 40,000-token summary inputs is unverified.
+- The thin archive, the overall eligibility rate and the remaining open items from milestone 2 stand.
+- The setup code was written directly, not through the pi/Patchsmith baseline. No Patchsmith proposal was applied.
+
+Public scope for round 3 is the planned protocol and the manifest only. No run, transcript, task text or result exists yet.

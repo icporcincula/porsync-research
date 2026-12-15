@@ -1,12 +1,13 @@
 {
   "source_sha256": {
-    "e80-agent-continuation.md": "96c8da76ccefcb3a57b8eb0489b8beeebb85efd01892e7a042cff6ceb6bb4c88",
+    "e80-agent-continuation.md": "bfe099e32d813d73be8257a9ac69bc8fac11058eb8e449a41688654ee5726eb6",
     "base.log": "c8b37f0af658aa805d88c4aacdfb531f99d271fa7f3fe395a6694ed310e2b550",
     "gold.log": "c07fa454f46cf253370cdf8ec5dd21f7356cd90779a22c20c96fedabfff40b80",
     "candidates.json": "cfda7932122c22c7557463477c8d1848e99647568506bc976980df7960a5b2f2",
     "pilot.json": "b53432697a60c7caac3e17d01aea1b783eb6a326c008d06b41a7863d5ebd6a87",
-    "milestone2.json": "828dca2da66b77266caf4e63ac707aab74875169ddf41697f658584197590225"
+    "milestone2.json": "828dca2da66b77266caf4e63ac707aab74875169ddf41697f658584197590225",
+    "round3-manifest.json": "5f28b64a406283f5d72563e573cb49369696189a05d726687ac2d349a0c2bf54"
   },
   "private_run_sha256": "bb400f6fad352ba363ac30ee64510e3293292a4e936f1ac9dc81a1caf24e5933",
-  "transformations": "Adjusted links and added scope. Candidate and reduced pilot JSON copied byte for byte. Pilot omits model text, paths, code and test output. 2026-12-16 milestone 2: README section adapted from the private record with the private driver and run paths removed; milestone2.json copied byte for byte (identifiers, hashes, counts and verdicts only; no task text, patches, model replies, transcripts or test output)."
+  "transformations": "Adjusted links and added scope. Candidate and reduced pilot JSON copied byte for byte. Pilot omits model text, paths, code and test output. 2026-12-16 milestone 2: README section adapted from the private record with the private driver and run paths removed; milestone2.json copied byte for byte (identifiers, hashes, counts and verdicts only; no task text, patches, model replies, transcripts or test output). 2026-12-16 round 3 (planned setup): README section adapted from the private record with the private runner, test file, run paths and command lines removed and a phase summary substituted; round3-manifest.json copied byte for byte (seen IDs, order keys, module names, schedule, rules and pinned hashes; no task text, patches or model output). Planned only: no run exists."
 }
