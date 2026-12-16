@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "d7fd58560772befe84a2d981ca4676ce15013c682bce24932605688587b0fc52"
+      "sha256": "cd1e3133336e2e8c87c7d9b2d9e28ce65286f2d17c90b18bf9a7fdf26713779a"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "584a33880687fa0b246958db88e41a4bc75b01c546f4af1680d43cacb368d6f4"
+      "sha256": "134eb9bcfc7fa47a2c28a02da5d0e9e154830c343f79cf544ed91b25cdb7a02a"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4169,7 +4169,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff.md",
-      "sha256": "5fe8229ace70d670bf99f4836de07de30f704d21a985f3af519448aa5cc7b447"
+      "sha256": "9b127ff492df48b67221a2d6a85fc433a609c6a11bd0f0b4e33601800a5273fd"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/models.json",
@@ -4181,7 +4181,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff_analysis.py",
-      "sha256": "aa477672f7bc96decdff217c8e1df88b35a4a15f0ece88dbe90b30525bdeae81"
+      "sha256": "c1cffd15d1c9f4fccdee99659e3e4ebc62ff2aa2aa1cc9335824745fb93ef359"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff_provenance.json",

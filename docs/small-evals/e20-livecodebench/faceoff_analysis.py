@@ -1,8 +1,8 @@
 """Offline analysis of the Qwen4 35B A3B versus Gemma 4 E4B LiveCodeBench v6 faceoff.
 
 usage: python faceoff_analysis.py [faceoff_rows.csv]
-Standard library only. Reads one row per test6 problem (row ids as in verdicts.csv) and prints every
-count reported in faceoff.md. No network, no model, no judge.
+Standard library only. Reads one row per test6 problem (row ids as in verdicts.csv) and prints the scores,
+paired counts and generation summaries available in the CSV. No network, no model, no judge.
 """
 import csv, math, statistics, sys
 
@@ -48,3 +48,7 @@ for m in (A, B):
           f"generation wall {wall / 3600:.2f} h, median decode {statistics.median(tps):.1f} tok/s "
           f"(rows with timing {len(tps)}), median completion tokens {statistics.median(ctok):.0f}, "
           f"total completion tokens {sum(ctok)}")
+
+hard_misses = [r for r in rows if r["difficulty"] == "hard" and not p(r, B)]
+capped = sum(r[f"{B}_finish"] == "length" for r in hard_misses)
+print(f"Qwen hard misses: {capped}/{len(hard_misses)} capped, {len(hard_misses) - capped} stopped earlier")
