@@ -1,0 +1,63 @@
+{
+  "study": "Qwen4 35B A3B UD-IQ2_XXS versus Gemma 4 E4B Q4_K_M on LiveCodeBench v6 additions (test6.jsonl, 175 problems)",
+  "protocol": "faceoff.md as committed in 8819f2b (protocol text unchanged; results appended 2026-12-17)",
+  "generation": {
+    "gemma_e4b": {"start": "2026-12-16T21:20:59+08:00", "end": "2026-12-16T23:07:21+08:00", "rows": 175, "request_errors": 0},
+    "qwen4_35b": {"start": "2026-12-16T23:08:22+08:00", "end": "2026-12-17T00:40:17+08:00", "rows": 175, "request_errors": 0},
+    "llama_cpp_commit": "e339c7d31 (clean working tree, CUDA build, same binary for both models)",
+    "server_args_common": "-c 32768 -np 1 --jinja -ngl 99 -fa on --reasoning off",
+    "server_args_qwen_extra": "-ot per_layer_token_embd=CPU",
+    "request": "temperature 0.2, max_tokens 8192, one system and one user message, no tools",
+    "sampler_defaults_from_gguf_metadata": {
+      "note": "This llama.cpp build loads general.sampling.* from the GGUF as server defaults. Requests set only temperature, so top_k and top_p came from metadata and differ between models.",
+      "gemma_e4b": {"top_k": 64, "top_p": 0.95},
+      "qwen4_35b": {"top_k": 20, "top_p": 0.95}
+    }
+  },
+  "weights": {
+    "verified": "Local SHA-256 matched models.json before generation and again on 2026-12-17. All three pinned URLs answered anonymously (HTTP 302 then 206 on a 4-byte range read returning GGUF magic; x-linked-size and x-linked-etag equal to models.json).",
+    "disk_bytes": {"gemma_e4b": 5335291936, "qwen4_35b": 23396782368}
+  },
+  "placement_post_hoc_load_only_2026_12_17": {
+    "note": "Generation logs at default verbosity did not record buffers. Same binary and arguments plus -lv 4, started and stopped with no requests. llama.cpp fit step reported no changes.",
+    "gemma_e4b": {"layers_offloaded": "43/43", "cuda0_model_mib": 2868.05, "cpu_mapped_model_mib": [2205.0, 525.0], "cuda0_kv_mib": 552.0},
+    "qwen4_35b": {"layers_offloaded": "42/42", "cuda0_model_mib": 10578.81, "cpu_mapped_per_layer_token_embd_mib": 10986.57, "cpu_mapped_other_mib": 272.81, "cuda0_kv_mib": 800.0, "note": "Loader ignored unused blk.40 next-token-prediction tensors; no speculative decoding."}
+  },
+  "memory_samples_during_generation": {
+    "interval_s": 60,
+    "gemma_e4b": {"samples": 101, "gpu_used_mib_max": 4021, "server_private_gib_max": 12.82, "free_ram_gib_min": 10.53},
+    "qwen4_35b": {"samples": 91, "gpu_used_mib_max": 12097, "server_private_gib_max": 21.41, "free_ram_gib_min": 5.31}
+  },
+  "judge": {
+    "image": "lcb81-judge sha256:65390d4781eb6bde2726afb0896dfb1bc7bf1bef70e15f4b44aaabdce79f87c7",
+    "isolation": "--network none --read-only, tmpfs /tmp 2g, --memory 8g --memory-swap 8g, --cpus 4, --pids-limit 1024, --cap-drop ALL, no-new-privileges, uid 65534, HF offline",
+    "evaluator": "LiveCodeBench codegen_metrics k=1 timeout=6 num_process_evaluate=4, all tests must pass",
+    "control": "3-sample control on one problem before scoring: pass@1 0.333 as expected",
+    "runs": {
+      "gemma_e4b": {"start": "2026-12-17T03:11:17+08:00", "end": "2026-12-17T03:12:20+08:00", "exit": 0, "pass_at_1": 0.44571428571428573},
+      "qwen4_35b": {"start": "2026-12-17T03:12:21+08:00", "end": "2026-12-17T03:12:50+08:00", "exit": 0, "pass_at_1": 0.4}
+    }
+  },
+  "private_source_sha256": {
+    "lcb-data/test6.jsonl": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+    "lcb_gen.py": "6c9f4f2a04674db2ae9faac27cdda4a465651e37ef0df79f9f78ca0bff9e586d",
+    "lcb_score.py": "7f62de3c50a69a7cd8c7bc9d1a3106b15304d7ee2d32361b2ff50c4cf2b826cd",
+    "runs/lcb81_gemma/lcb_raw.jsonl": "ca42095b44709c41c286d3d4d50ec48010c5df4a1a754fc03bcff845835d6b58",
+    "runs/lcb81_gemma/lcb_gens.json": "ac5c24fc6366e04a7a54f8ee5c5d9811273c4d1febf0a3da8d93adb36470fa87",
+    "runs/lcb81_gemma/lcb_scored.json": "c679184bfb9a69270671fb1e1123cbba879051bbaa4cc54f84b32e3650036371",
+    "runs/lcb81_qwen/lcb_raw.jsonl": "ca302f95f22863686373041eadbce03de8ce2cd730d0d033d5a06c02d133d9f9",
+    "runs/lcb81_qwen/lcb_gens.json": "ed5ad2fb3df2371903f599d50cf6e87e18d550cf77e8496c42cb0a8ed397cd25",
+    "runs/lcb81_qwen/lcb_scored.json": "b230bcc07cc5f0665ad8e72d2cdeab4de8e5673aa2993061ce2b2231746eecb7",
+    "reduce.py": "59232b03ebf7436590ac8612b8b84a2eb11714eccec3fbf0175d77ff3c0201e2",
+    "score.sh": "7449fdc4017347bf32522cabf774bfa86f671a958f7d11c610f8c8d2e6240c6c",
+    "queue.ps1": "be9aab8cb563796b884541e7aba5818f405aa1943408c616a1eff50f14d2deb9",
+    "memsample.ps1": "5e88aa04af6d01410e3d220a0c87d6554ecfb760a8da92f8bad4de9c6e924b0e",
+    "mem_samples.csv": "b80ede7efc25aa137384d71beed9a5dbe35881a396321d8d829fe598e0f5a0bd",
+    "judge_freeze.txt": "b3fccbe5ba15f61982c55d628022dea37a195af71365332d16ba8251276d860e",
+    "lcb81_gemma.server.log": "d55bebff67463b49cf6153f645ffc76f1a313656dd7a504b050b58557d7b6928",
+    "lcb81_qwen.server.log": "5dad51fa62a30d590619cf7987877360b156b8a2d8c68e4d29a8d2a3f0721ca7",
+    "loadonly_gemma.log": "8a552dbb34292731b85a2bf8cceaea545dfe162fe93ec0df74632cc46a5efe1a",
+    "loadonly_qwen.log": "1544a11afcc3e957569bec24d2969da5bbf31f11b3f00a2ca3df23b3dda59d07"
+  },
+  "reduction": "reduce.py joins raw rows, generations and judge output by question ID (asserts 175 unique IDs per model, identical ID sets, generations equal to extracted code, one verdict per ID, matching difficulty and test6 row order equal to verdicts.csv), replaces IDs with test6 file-order ordinals and keeps difficulty, pass, finish reason, code-present flag, token counts, wall time and decode rate. faceoff_rows.csv sha256 505866484b6fdb8095112d516c374d5a74eec8751dd504d8a7aa284bb5403c45."
+}

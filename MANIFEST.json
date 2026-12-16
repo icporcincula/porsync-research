@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "5046b9e2da260d70151f51784d464acd0b44a01bd037708387355e3674d569fa"
+      "sha256": "d7fd58560772befe84a2d981ca4676ce15013c682bce24932605688587b0fc52"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "4c8f7dc0f7df96687dbe56b9eacb608b50e5fa0ef87f05c10377918e28b776ec"
+      "sha256": "06182eb2649a1a2dd57eb93ea93d10aafc29be61feb09513b34da28271d36557"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4157,7 +4157,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "d1ef7498ffa553b724eae0b93ab8cae82ba4c78fef36cbc2e9f6840a68e38e09"
+      "sha256": "a646b5d8d44a9a4f61d26178cee3bd447ba538e1d27a5d8094e93dd469703f67"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4169,11 +4169,23 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff.md",
-      "sha256": "1f2e25133124cd241dadae83dd36791ea2b228dad176829a82d4ef6716c368a3"
+      "sha256": "7d0b526deea31f912ec2489018206dbdc9717156ac54144eff87d37e83001531"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/models.json",
       "sha256": "7d739b8c3b0054f1fec85d88904074c8165801e1e9d62e4b48c6fe5aa560f75d"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/faceoff_rows.csv",
+      "sha256": "505866484b6fdb8095112d516c374d5a74eec8751dd504d8a7aa284bb5403c45"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/faceoff_analysis.py",
+      "sha256": "aa477672f7bc96decdff217c8e1df88b35a4a15f0ece88dbe90b30525bdeae81"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/faceoff_provenance.json",
+      "sha256": "22b29952abc1324839244344e112ab561b831cf450b34cb52f43ba6c21d32db7"
     }
   ],
   "updates": [
@@ -4640,6 +4652,21 @@
         "docs/small-evals/e80-continuation/holdout-protocol.md",
         "docs/small-evals/e80-continuation/holdout-manifest.json",
         "docs/small-evals/e80-continuation/analyze_holdout.py",
+        "RELEASE.md",
+        "MANIFEST.json",
+        "README.md"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "study": "E20 follow-up: Qwen4 35B A3B UD-IQ2_XXS versus Gemma 4 E4B Q4_K_M on LiveCodeBench v6 additions",
+      "publication": "reviewed selected publication of reduced per-problem results, offline analyzer and provenance",
+      "files": [
+        "docs/small-evals/e20-livecodebench/faceoff.md",
+        "docs/small-evals/e20-livecodebench/README.md",
+        "docs/small-evals/e20-livecodebench/faceoff_rows.csv",
+        "docs/small-evals/e20-livecodebench/faceoff_analysis.py",
+        "docs/small-evals/e20-livecodebench/faceoff_provenance.json",
         "RELEASE.md",
         "MANIFEST.json",
         "README.md"
@@ -5373,5 +5400,10 @@
     "sources": "docs/small-evals/e20-livecodebench/sources.json",
     "transformation": "Join by question ID, replace IDs with ordinal numbers, retain difficulty and binary passes only. Retrospective arithmetic.",
     "followup": "Planned Qwen4 and Gemma E4B comparison. Upstream metadata only, no measurements."
+  },
+  "e20_faceoff_2026_12_17": {
+    "sources": "docs/small-evals/e20-livecodebench/faceoff_provenance.json",
+    "transformation": "Private raw generations and judge output joined by question ID, IDs replaced by test6 file-order ordinals (as verdicts.csv); difficulty, pass, finish reason, code-present flag, token counts, wall time and decode rate retained. Problem text, IDs, code and logs withheld.",
+    "deviations": "Buffer placement taken from a post-hoc load-only start (no requests) because generation logs lacked it; top_k/top_p defaults came from GGUF metadata and differ by model."
   }
 }

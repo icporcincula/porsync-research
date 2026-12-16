@@ -1,6 +1,8 @@
 # Public evidence release - 2026-11-16
 
-2026-12-16 - [Qwen4 35B A3B versus Gemma 4 E4B protocol](docs/small-evals/e20-livecodebench/faceoff.md). Pending GPU availability. No results yet.
+## 2026-12-17 - Qwen4 35B A3B versus Gemma 4 E4B on LiveCodeBench v6
+
+[Results, reduced rows and offline analysis](docs/small-evals/e20-livecodebench/faceoff.md#results-december-17-2026). One attempt per problem on the 175 v6 additions, RTX 5060 Ti 16 GB, llama.cpp e339c7d, reasoning off. Gemma 4 E4B Q4_K_M 78/175 (hard 14/80), Qwen4 35B A3B UD-IQ2_XXS 70/175 (hard 7/80). 32 disagreements, exact McNemar p = 0.215. Qwen hit the 8,192 token cap on 50 problems, Gemma on 8. Qwen fit only with its 11 GiB per-layer embedding table in system RAM. Top_k came from each file's metadata (64 against 20). Not comparable with the 21/44 and 22/46 claim, which gives no problem IDs. Released: per-problem rows by ordinal, analyzer, provenance and hashes. Withheld: problem text, IDs, generated code, logs, weights and drivers. E39 follow-ups remain open.
 
 ## 2026-12-16 - E20 LiveCodeBench overlap
 
