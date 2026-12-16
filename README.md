@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - E80 holdout protocol frozen (not run)
+
+[Frozen protocol, manifest and analyzer](docs/small-evals/e80-continuation/holdout-protocol.md), published before any holdout run: 40 unseen Django tasks, stock v5 versus summary versus summary plus automatic retrieval, three draws each (360 continuations), primary contrast summary plus retrieval minus v5. No results yet. E39 follow-ups remain open.
+
 ## 2026-12-16 - E80 development round 3 run (seen tasks, exploratory)
 
 [Results section, reduced results and offline analyzer](docs/small-evals/e80-continuation/README.md#development-round-3-results-16-december-2026). Five previously seen Django tasks, six continuation arms with three draws each: all 90 continuations ran and were graded twice with identical verdicts. Passes: full history 1/15, stock v5 3/15, Foldback 3/15, summary 4/15, summary plus automatic retrieval 6/15, summary plus recall tool 3/15. Development contrast (summary plus retrieval minus v5, paired by task) +0.20, 2 wins, 0 losses, 3 ties, 95% bootstrap 0.00 to 0.47; +0.08 without the one task that depends on a mid-run leak-scan correction. Repeated compaction removed the budget floor effect (full history stopped on budget in 12 of 15 draws, rebuild arms in none). Five deviations are recorded, all before grading. Not frozen, not scored, no holdout ID used. E39 follow-ups remain open.

@@ -207,3 +207,7 @@ The remaining stops are model-initiated finishes or auto-finishes after a green 
 **Limitations.** These are seen tasks, chosen by a rule but previously inspected. Contamination is unknown. Temperature 0 on Basalt is not bit-reproducible, which is why there are three draws per arm. Grading is simplified module grading. The pass rule needs every affected module to pass, which is why 11138 and 13343 were rejected. D4 changed a safety rule mid-run, and D5 changed the embedding server batch for the last two units. The work was done directly at the user's request, not through the pi/Patchsmith baseline. No proposal was applied to any real project.
 
 Public scope for round 3 results: the reduced results file and the offline analyzer. Task text, briefs, prompts, model replies, summaries, transcripts, diffs, test logs and the private runner are excluded. Re-running the analyzer reproduces the published analysis but does not regrade anything.
+
+## Holdout v1 (frozen 16 December 2026, not run)
+
+The [frozen protocol](holdout-protocol.md), [manifest](holdout-manifest.json) and [offline analyzer](analyze_holdout.py) were published before any holdout task was prepared, briefed or run. 40 eligible unseen tasks, taken in the published candidate order with reserves replacing gate rejections; stock v5, summary and summary plus automatic retrieval, three draws each (360 continuations). Primary contrast: summary plus retrieval minus v5; secondary: minus summary alone. D1 to D5 from round 3 are part of the protocol. No results yet.
