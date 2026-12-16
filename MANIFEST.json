@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "95ab170c69f34c718e30e39d98eda03682043beb94a090befef95e05cac5b915"
+      "sha256": "3a017893d1a8c876aa0570f79545636c99fef736fc390b7b217525b07640885e"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "4bb497899fdd9ee9125c7dab0215f3f9583cd705fa2842dd2284f5462a023cb1"
+      "sha256": "91b6e275e5e01884a6c467cb0e773b0ded4653095de93145a2a5420f87d95dce"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4073,11 +4073,11 @@
     },
     {
       "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
-      "sha256": "09aa0900193f3faeb731bd3e98df908c959dc127d17c9c1e522ef51d654c22e6"
+      "sha256": "eb6951550b98759f0598d390ce3df1f85c8f7fe5260a7a720eb737962a9ff779"
     },
     {
       "path": "docs/small-evals/e80-continuation/README.md",
-      "sha256": "439cb08679f78e98b6e43257c34d201baa945af10a3ed2f319cf84813bea39b7"
+      "sha256": "c7eb452fa89e52a07fefc1ce5fa2f81c2880d42b5cdecbae5301dbb8d5b83b87"
     },
     {
       "path": "docs/small-evals/millie-router/analyze.py",
@@ -4130,6 +4130,14 @@
     {
       "path": "docs/small-evals/e80-continuation/round3-manifest.json",
       "sha256": "5f28b64a406283f5d72563e573cb49369696189a05d726687ac2d349a0c2bf54"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/round3-results.json",
+      "sha256": "85bc81acd66e74c6577071382aea43514df5f10174cabccb50ed7540ae965094"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/analyze_round3.py",
+      "sha256": "826c27ea9fbdd31c5e040edcd7162bc5ff2a531aa0e974a4afeaf9bbdd60a953"
     }
   ],
   "updates": [
@@ -4567,6 +4575,20 @@
         "docs/small-evals/e80-continuation/README.md",
         "docs/small-evals/e80-continuation/PROVENANCE.json",
         "docs/small-evals/e80-continuation/round3-manifest.json",
+        "RELEASE.md",
+        "MANIFEST.json",
+        "README.md"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "study": "E80 development round 3 (pilot run on seen tasks; exploratory)",
+      "publication": "reviewed selected publication of reduced development results and an offline analyzer",
+      "files": [
+        "docs/small-evals/e80-continuation/README.md",
+        "docs/small-evals/e80-continuation/PROVENANCE.json",
+        "docs/small-evals/e80-continuation/round3-results.json",
+        "docs/small-evals/e80-continuation/analyze_round3.py",
         "RELEASE.md",
         "MANIFEST.json",
         "README.md"
@@ -5289,7 +5311,7 @@
   "e80_continuation_2026_12_15": {
     "package": "docs/small-evals/e80-continuation",
     "provenance": "docs/small-evals/e80-continuation/PROVENANCE.json",
-    "status": "Development only. Zero scored continuations. Round 3 planned (setup only, not run)."
+    "status": "Development only. Zero scored continuations. Round 3 development pilot run on five seen tasks (90 continuations, exploratory, not frozen)."
   },
   "millie_router_2026_12_15": {
     "package": "docs/small-evals/millie-router",

@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - E80 development round 3 run (seen tasks, exploratory)
+
+[Results section, reduced results and offline analyzer](docs/small-evals/e80-continuation/README.md#development-round-3-results-16-december-2026). Five previously seen Django tasks, six continuation arms with three draws each: all 90 continuations ran and were graded twice with identical verdicts. Passes: full history 1/15, stock v5 3/15, Foldback 3/15, summary 4/15, summary plus automatic retrieval 6/15, summary plus recall tool 3/15. Development contrast (summary plus retrieval minus v5, paired by task) +0.20, 2 wins, 0 losses, 3 ties, 95% bootstrap 0.00 to 0.47; +0.08 without the one task that depends on a mid-run leak-scan correction. Repeated compaction removed the budget floor effect (full history stopped on budget in 12 of 15 draws, rebuild arms in none). Five deviations are recorded, all before grading. Not frozen, not scored, no holdout ID used. E39 follow-ups remain open.
+
 ## 2026-12-16 - E80 development round 3 set up (planned, not run)
 
 [Planned protocol and manifest](docs/small-evals/e80-continuation/README.md#development-round-3-planned-16-december-2026). Five previously seen Django tasks, six arms with three draws each (at most 90 continuations), and repeated compaction rebuilt from each branch's raw history. Holdout and unknown IDs are refused before any work. Offline scripted tests and dry runs only. No model, container or scored run, and nothing frozen. E39 follow-ups remain open.
