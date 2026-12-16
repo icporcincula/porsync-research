@@ -1,5 +1,9 @@
 # Porsync Research
 
+## 2026-12-16 - E20 LiveCodeBench overlap
+
+[Paired October verdicts and offline analysis](docs/small-evals/e20-livecodebench/README.md). Gemma 4 12B and GPT-OSS 20B each passed 35/52 medium tasks, sharing 28. The 119/175 union assumes perfect selection. No new model runs. E39 follow-ups remain open.
+
 ## 2026-12-16 - E80 holdout protocol frozen (not run)
 
 [Frozen protocol, manifest and analyzer](docs/small-evals/e80-continuation/holdout-protocol.md), published before any holdout run: 40 unseen Django tasks, stock v5 versus summary versus summary plus automatic retrieval, three draws each (360 continuations), primary contrast summary plus retrieval minus v5. No results yet. E39 follow-ups remain open.

@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "c2260f3a91b171c06f8859a528422e9b7c41389e02a52a19774ed3603560adfc"
+      "sha256": "49de581e878726bcc688039dbf9079025380fac19c7eea2cd69a0bb84df83e28"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "55ec3d01ab5415ce75fb005d02afedad58a868a8fb32cc0c85502e52d723be8f"
+      "sha256": "f5c8199c04efcc988da7ef1cc442bafeaeb935ffe646e098c84f4bdacbe64547"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4150,6 +4150,22 @@
     {
       "path": "docs/small-evals/e80-continuation/round3-results.json",
       "sha256": "85bc81acd66e74c6577071382aea43514df5f10174cabccb50ed7540ae965094"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/overlap.sql",
+      "sha256": "40b5d78f1c6a94485d00c5cd2d655f269a946faece7140d75435223f553fb2c1"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/README.md",
+      "sha256": "6930e1e6254ec41e95e0c54395920d512b2fc7aeb68c36ecec8e143dcae54a2d"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/sources.json",
+      "sha256": "c1e215899ef4bac4e5044c4c3c3a4a9ff76480c2c67471c7b051b1199471513d"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/verdicts.csv",
+      "sha256": "35a4eaf0124cf3d5d598c3b67be7a73a8014582143ea81563fc1139a1771ddb0"
     }
   ],
   "updates": [
@@ -5344,5 +5360,9 @@
     "package": "docs/small-evals/millie-router",
     "provenance": "docs/small-evals/millie-router/PROVENANCE.json",
     "status": "Corrected standalone diagnostic, 10 runs, no adoption. Arithmetic reproduction only."
+  },
+  "e20_overlap_2026_12_16": {
+    "sources": "docs/small-evals/e20-livecodebench/sources.json",
+    "transformation": "Join by question ID, replace IDs with ordinal numbers, retain difficulty and binary passes only. Retrospective arithmetic."
   }
 }

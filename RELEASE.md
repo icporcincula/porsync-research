@@ -1,5 +1,9 @@
 # Public evidence release - 2026-11-16
 
+## 2026-12-16 - E20 LiveCodeBench overlap
+
+[Paired October verdicts and offline analysis](docs/small-evals/e20-livecodebench/README.md). Gemma 4 12B and GPT-OSS 20B each passed 35/52 medium tasks, sharing 28. The 119/175 union assumes perfect selection. No new model runs. E39 follow-ups remain open.
+
 ## 2026-12-16 - E80 holdout v1: frozen protocol (not run)
 
 [Protocol](docs/small-evals/e80-continuation/holdout-protocol.md), [manifest](docs/small-evals/e80-continuation/holdout-manifest.json) and [offline analyzer](docs/small-evals/e80-continuation/analyze_holdout.py), published before any holdout task was prepared, briefed or run. 40 eligible unseen SWE-bench Verified Django tasks from 115 selectable candidates in published order (one dropped as a duplicate base revision), replaced in order by reserves after any gate rejection. Three arms (stock v5, summary, summary plus automatic retrieval), three draws each, 360 continuations. Primary contrast summary plus retrieval minus v5, secondary versus summary alone; task-paired bootstrap (10,000 draws, seed 8001) and sign test; 'supported' only if the bootstrap lower bound is above 0. Development deviations D1 to D5 are built in; a flagged brief is now a rejection. Withheld: the private runner, driver, reducer and tests (hashes in provenance). No results exist yet. E39 follow-ups remain open.

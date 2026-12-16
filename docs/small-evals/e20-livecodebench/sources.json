@@ -1,0 +1,13 @@
+{
+  "lcb-data/test6.jsonl": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+  "lcb_gen.py": "6c9f4f2a04674db2ae9faac27cdda4a465651e37ef0df79f9f78ca0bff9e586d",
+  "lcb_score.py": "7f62de3c50a69a7cd8c7bc9d1a3106b15304d7ee2d32361b2ff50c4cf2b826cd",
+  "runs/gemma4_12b/lcb_scored.json": "ec6d4a17f3a78b56157ae8ecfc7e8840a1fcb9f61c0a22f4ca1f0b1d884e45bb",
+  "runs/gptoss20b/lcb_scored.json": "bd9ef43cc7c92db67c2fbd8ccd42753e9ed6630fd796c29d20502b249a47bb0c",
+  "runs/ref9b/lcb_scored.json": "2f9ce4cdd9c941e17a1cae9a7761dd616cb23e2e28bde437e3970d177e4e10d5",
+  "runs/qwen3coder30b/lcb_scored.json": "9049c79307f0700a7d96dc4e3539f4eb379dabf3aef010101f2d87529f96bb49",
+  "runs/bolt/lcb_scored.json": "5af9bbaaa18028d9733d07d6563654d22b49c02887fa053142c92f926563cf04",
+  "runs/bolt_r2/lcb_scored.json": "2db25285f54892e6d575a1b286658060812b3e3c49d6f8daada3c1c9acb5dd23",
+  "runs/bolt_r3/lcb_scored.json": "4d1ddcdef652671dc7cae0a496c143cbe6a6c5d43caa068cdfe37b75cbfc6051",
+  "runs/mellum2/lcb_scored.json": "57f78feafbf7aa80b38c8a195b4ea8c08272d43723753fdfbbfffd4b9b9be1c1"
+}
