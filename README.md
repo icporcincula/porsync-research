@@ -1,5 +1,7 @@
 # Porsync Research
 
+2026-12-16 ? [Qwen4 35B A3B versus Gemma 4 E4B protocol](docs/small-evals/e20-livecodebench/faceoff.md). Pending GPU availability. No results yet.
+
 ## 2026-12-16 - E20 LiveCodeBench overlap
 
 [Paired October verdicts and offline analysis](docs/small-evals/e20-livecodebench/README.md). Gemma 4 12B and GPT-OSS 20B each passed 35/52 medium tasks, sharing 28. The 119/175 union assumes perfect selection. No new model runs. E39 follow-ups remain open.

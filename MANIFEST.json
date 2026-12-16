@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "49de581e878726bcc688039dbf9079025380fac19c7eea2cd69a0bb84df83e28"
+      "sha256": "468c93dbbf22be74e0243b52f63c74e7c0e99c4491261491cdf3d5a02a7bd79a"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "f5c8199c04efcc988da7ef1cc442bafeaeb935ffe646e098c84f4bdacbe64547"
+      "sha256": "453fda7f88c3dd69e7f3d40d8eacbed7f6ee3e35d757e3fca6ba0f9e54ad0121"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4157,7 +4157,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "6930e1e6254ec41e95e0c54395920d512b2fc7aeb68c36ecec8e143dcae54a2d"
+      "sha256": "da1e388adc1636c008f3fc3cc7537dc89502850b29ee10702167f01f7496fa6b"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4166,6 +4166,14 @@
     {
       "path": "docs/small-evals/e20-livecodebench/verdicts.csv",
       "sha256": "35a4eaf0124cf3d5d598c3b67be7a73a8014582143ea81563fc1139a1771ddb0"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/faceoff.md",
+      "sha256": "1f2e25133124cd241dadae83dd36791ea2b228dad176829a82d4ef6716c368a3"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/models.json",
+      "sha256": "7d739b8c3b0054f1fec85d88904074c8165801e1e9d62e4b48c6fe5aa560f75d"
     }
   ],
   "updates": [
@@ -5363,6 +5371,7 @@
   },
   "e20_overlap_2026_12_16": {
     "sources": "docs/small-evals/e20-livecodebench/sources.json",
-    "transformation": "Join by question ID, replace IDs with ordinal numbers, retain difficulty and binary passes only. Retrospective arithmetic."
+    "transformation": "Join by question ID, replace IDs with ordinal numbers, retain difficulty and binary passes only. Retrospective arithmetic.",
+    "followup": "Planned Qwen4 and Gemma E4B comparison. Upstream metadata only, no measurements."
   }
 }
