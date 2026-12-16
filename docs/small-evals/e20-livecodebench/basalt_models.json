@@ -1,0 +1,11 @@
+{
+ "engine": {"name": "Basalt", "version": "v0.7.0", "asset": "basalt-v0.7.0-windows-x64.zip", "asset_sha256": "b4df2485bdccb6a2c565d3b26e8a21a1f8f4ea3056ed4acd764a41fa07deb8b2", "source": "https://github.com/jesdga95/basalt/releases/tag/v0.7.0"},
+ "packs": [
+  {"arm": "gemma26", "file": "Gemma-4-26B-A4B-it-NVFP4-F8.basalt", "bytes": 18425226881, "sha256": "47b5c5a4fcabee663544a4a6b1f7551bfe780b4925b02b6f1cd0ff5ae8e2db9d",
+   "url": "https://huggingface.co/jesdga/Gemma-4-Basalt/resolve/cb6c5e5d400c0a0640bc64974449ac3cb367bb8e/Gemma-4-26B-A4B-it-NVFP4-F8.basalt"},
+  {"arm": "qwen4", "file": "Qwen4-35B-A3B-NVFP4.basalt", "bytes": 34384266513, "sha256": "82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371",
+   "card_revision": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt/blob/8d5b27684bcf/README.md",
+   "note": "Local copy of the December 6 upload; its SHA-256 is the one on the card at 8d5b276. Current main (09bc931b..., December 7) updates only the MTP drafter."}
+ ],
+ "problems": {"file": "test6.jsonl (LiveCodeBench release v6 additions, 175 problems, withheld)", "sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5"}
+}

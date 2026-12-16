@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "cd1e3133336e2e8c87c7d9b2d9e28ce65286f2d17c90b18bf9a7fdf26713779a"
+      "sha256": "f132ad2c992e71d83877d4447053fdb736012bc9a050a83c80979551a27648f9"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "134eb9bcfc7fa47a2c28a02da5d0e9e154830c343f79cf544ed91b25cdb7a02a"
+      "sha256": "62e49046c6a311b5d8407503cb53fe9d8835dce1e1e4fb032e61581022085019"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4157,7 +4157,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "a646b5d8d44a9a4f61d26178cee3bd447ba538e1d27a5d8094e93dd469703f67"
+      "sha256": "53afa016a2be00e8aa49f61d1670587139304073868a5ad92f5d61602e398e58"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4186,6 +4186,14 @@
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff_provenance.json",
       "sha256": "22b29952abc1324839244344e112ab561b831cf450b34cb52f43ba6c21d32db7"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt-reasoning.md",
+      "sha256": "a659459dd93193cd83a190b6d46b33297eec5af8fe8501a3a8bb0204e01f2a1c"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt_models.json",
+      "sha256": "7cc2a3aeeef572bf01905e31b271f3a0594478c807041855d250415b51ffed3a"
     }
   ],
   "updates": [
