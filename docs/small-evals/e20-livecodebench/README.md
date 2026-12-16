@@ -1,6 +1,6 @@
 # Same score, different solutions
 
-2026-12-16 ? [Qwen4 35B A3B versus Gemma 4 E4B protocol](faceoff.md). Pending GPU availability. No results yet.
+2026-12-16 - [Qwen4 35B A3B versus Gemma 4 E4B protocol](faceoff.md). Pending GPU availability. No results yet.
 
 On the 52 medium problems, Gemma 4 12B and GPT-OSS 20B each solved 35. They shared 28 passes. Each solved seven that the other missed.
 

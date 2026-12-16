@@ -1845,11 +1845,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "468c93dbbf22be74e0243b52f63c74e7c0e99c4491261491cdf3d5a02a7bd79a"
+      "sha256": "5046b9e2da260d70151f51784d464acd0b44a01bd037708387355e3674d569fa"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "453fda7f88c3dd69e7f3d40d8eacbed7f6ee3e35d757e3fca6ba0f9e54ad0121"
+      "sha256": "4c8f7dc0f7df96687dbe56b9eacb608b50e5fa0ef87f05c10377918e28b776ec"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4157,7 +4157,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "da1e388adc1636c008f3fc3cc7537dc89502850b29ee10702167f01f7496fa6b"
+      "sha256": "d1ef7498ffa553b724eae0b93ab8cae82ba4c78fef36cbc2e9f6840a68e38e09"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",

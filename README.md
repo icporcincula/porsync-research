@@ -1,6 +1,6 @@
 # Porsync Research
 
-2026-12-16 ? [Qwen4 35B A3B versus Gemma 4 E4B protocol](docs/small-evals/e20-livecodebench/faceoff.md). Pending GPU availability. No results yet.
+2026-12-16 - [Qwen4 35B A3B versus Gemma 4 E4B protocol](docs/small-evals/e20-livecodebench/faceoff.md). Pending GPU availability. No results yet.
 
 ## 2026-12-16 - E20 LiveCodeBench overlap
 
