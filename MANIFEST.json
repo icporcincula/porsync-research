@@ -1849,7 +1849,7 @@
     },
     {
       "path": "RELEASE.md",
-      "sha256": "06182eb2649a1a2dd57eb93ea93d10aafc29be61feb09513b34da28271d36557"
+      "sha256": "584a33880687fa0b246958db88e41a4bc75b01c546f4af1680d43cacb368d6f4"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4169,7 +4169,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/faceoff.md",
-      "sha256": "7d0b526deea31f912ec2489018206dbdc9717156ac54144eff87d37e83001531"
+      "sha256": "5fe8229ace70d670bf99f4836de07de30f704d21a985f3af519448aa5cc7b447"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/models.json",
