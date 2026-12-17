@@ -1,5 +1,7 @@
 # Porsync Research
 
+2026-12-17 - [Drama 3 voice tuning pilot](docs/small-evals/drama3-voice/README.md). Four conditions, eight lines and two seeds. Protocol only. No new takes or ratings yet. Voice data stays private.
+
 2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](docs/small-evals/e20-livecodebench/basalt-reasoning.md). Smoke controls only. No protocol generations or scores yet.
 
 2026-12-17 - [LiveCodeBench clarification](docs/small-evals/e20-livecodebench/faceoff.md). Qwen hit the output cap on 36 of 73 hard misses. One of 37 capped hard answers passed. Scores unchanged.

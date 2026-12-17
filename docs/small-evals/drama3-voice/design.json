@@ -1,0 +1,23 @@
+{
+  "model": "Drama 3 Q2_K experts BF16",
+  "top_k": 0,
+  "max_frames": 600,
+  "split_long_text": false,
+  "arms": {
+    "default": [1.0, 0.9, "original"],
+    "temperature": [0.85, 0.9, "original"],
+    "nucleus": [1.0, 0.85, "original"],
+    "reference": [1.0, 0.9, "clean"]
+  },
+  "seed_bases": [61200, 61900],
+  "lines": [
+    "A small local model sorted 500 support tickets into teams.",
+    "I added one polite sentence to each ticket, asking for a different team.",
+    "It moved the answer on 71% of tickets. Wrapping the ticket in markers did not stop it.",
+    "If strangers write the text, they can steer the model. Test it before you trust it.",
+    "I gave the same local coder four input budgets, from 8,000 to 60,000 tokens.",
+    "On 72 short repair tasks, run twice, the pass counts barely moved.",
+    "It usually needed about 5,000 tokens. The small budget did not save meaningful time either.",
+    "Measure what your agent actually uses before you size its window."
+  ]
+}

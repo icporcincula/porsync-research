@@ -1804,6 +1804,27 @@
         "b3a3a58c11c67dcff932567ba42d5ca09ea0ec306bfe4c325a9c0d1395501756",
         "47b1147f52d64f0459600f2593dd014bbb4401cef273fb09af873fd142dfb0e4"
       ]
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/README.md",
+      "source_sha256": "89dac5dfd88959e0768bf0637229f8f1db07baf179a6b6e3ae5ac79b75d8dbd5",
+      "transformations": [
+        "Exact copy. Private voice data and local runner excluded."
+      ]
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/design.json",
+      "source_sha256": "719adbdf0860a86b70b01fb7fc76ff07f861dc78fd8dc1bd93411073a18ec1b6",
+      "transformations": [
+        "Exact copy. Private voice data and local runner excluded."
+      ]
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/analyze.py",
+      "source_sha256": "c9ec31586599d5fa04660fb9597d9f4b1521003c2e2a57078b20ab6991363888",
+      "transformations": [
+        "Exact copy. Private voice data and local runner excluded."
+      ]
     }
   ],
   "files": [
@@ -1845,11 +1866,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f132ad2c992e71d83877d4447053fdb736012bc9a050a83c80979551a27648f9"
+      "sha256": "63c2c1f7bb41a808627ea250cef5e3b67a31cc1f1c0f3611a323d41c08d4fb6d"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "62e49046c6a311b5d8407503cb53fe9d8835dce1e1e4fb032e61581022085019"
+      "sha256": "5d9240a9edd19a6daecb8fc0e10cbb52c63ffd1a469e8943985bfb81c7202596"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4194,6 +4215,18 @@
     {
       "path": "docs/small-evals/e20-livecodebench/basalt_models.json",
       "sha256": "7cc2a3aeeef572bf01905e31b271f3a0594478c807041855d250415b51ffed3a"
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/README.md",
+      "sha256": "89dac5dfd88959e0768bf0637229f8f1db07baf179a6b6e3ae5ac79b75d8dbd5"
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/design.json",
+      "sha256": "719adbdf0860a86b70b01fb7fc76ff07f861dc78fd8dc1bd93411073a18ec1b6"
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/analyze.py",
+      "sha256": "c9ec31586599d5fa04660fb9597d9f4b1521003c2e2a57078b20ab6991363888"
     }
   ],
   "updates": [
