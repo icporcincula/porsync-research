@@ -1,6 +1,6 @@
 # Public evidence release - 2026-11-16
 
-2026-12-17 - [Drama 3 voice tuning pilot](docs/small-evals/drama3-voice/README.md). Four conditions, eight lines and two seeds. Protocol only. No new takes or ratings yet. Voice data stays private.
+2026-12-17 - [Drama 3 voice tuning pilot](docs/small-evals/drama3-voice/README.md). Four conditions, eight lines and two seeds. All 64 takes scored. Reduced rows available. Blind listening pending. No setting selected. Voice data stays private.
 
 2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](docs/small-evals/e20-livecodebench/basalt-reasoning.md). Smoke controls only. No protocol generations or scores yet.
 

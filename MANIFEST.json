@@ -1807,9 +1807,9 @@
     },
     {
       "path": "docs/small-evals/drama3-voice/README.md",
-      "source_sha256": "89dac5dfd88959e0768bf0637229f8f1db07baf179a6b6e3ae5ac79b75d8dbd5",
+      "source_sha256": "54600ef28ee82538c1baeb66498d5d815091c1ea8232c504e161421c02ee0913",
       "transformations": [
-        "Exact copy. Private voice data and local runner excluded."
+        "Exact copy. Only reduced measurements and the report are released. Voice data and listening materials excluded."
       ]
     },
     {
@@ -1824,6 +1824,13 @@
       "source_sha256": "c9ec31586599d5fa04660fb9597d9f4b1521003c2e2a57078b20ab6991363888",
       "transformations": [
         "Exact copy. Private voice data and local runner excluded."
+      ]
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/rows.json",
+      "source_sha256": "f5c1f923929d09db67464be4b2d2667f1572e2ad5117b691fa6d45c7de90752a",
+      "transformations": [
+        "Exact copy. Only reduced measurements and the report are released. Voice data and listening materials excluded."
       ]
     }
   ],
@@ -1866,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "63c2c1f7bb41a808627ea250cef5e3b67a31cc1f1c0f3611a323d41c08d4fb6d"
+      "sha256": "391add4b4faca8c2c7fd813165f3dcb1e1c284ecb992cf2b8e8a720e36ea4624"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "5d9240a9edd19a6daecb8fc0e10cbb52c63ffd1a469e8943985bfb81c7202596"
+      "sha256": "9c03cc00715d37201c53178aa5d4e94e4efa3dc3027351e6e30ec29ff54fdaae"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4218,7 +4225,7 @@
     },
     {
       "path": "docs/small-evals/drama3-voice/README.md",
-      "sha256": "89dac5dfd88959e0768bf0637229f8f1db07baf179a6b6e3ae5ac79b75d8dbd5"
+      "sha256": "54600ef28ee82538c1baeb66498d5d815091c1ea8232c504e161421c02ee0913"
     },
     {
       "path": "docs/small-evals/drama3-voice/design.json",
@@ -4227,6 +4234,10 @@
     {
       "path": "docs/small-evals/drama3-voice/analyze.py",
       "sha256": "c9ec31586599d5fa04660fb9597d9f4b1521003c2e2a57078b20ab6991363888"
+    },
+    {
+      "path": "docs/small-evals/drama3-voice/rows.json",
+      "sha256": "f5c1f923929d09db67464be4b2d2667f1572e2ad5117b691fa6d45c7de90752a"
     }
   ],
   "updates": [
