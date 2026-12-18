@@ -1,3 +1,5 @@
+2026-12-18 - [Generated-case pilot](docs/small-evals/generated-case-pilot-2026-12-18/README.md): 20 slots, stock candidate 8/10 and returned 8/10; generated candidate 7/10 and returned 3/10. Small synthetic pilot; no superiority claim.
+
 # Porsync Research
 
 2026-12-18 - [E80 completion audit](docs/small-evals/e80-continuation/README.md#completion-audit-18-december-2026). Of 128 local completions that failed grading, 123 finished automatically and five explicitly. Only one had an empty patch. Includes an offline counter. No new runs or changes to scoring.

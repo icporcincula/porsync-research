@@ -1,0 +1,12 @@
+csv [('stock', True, True, 'done', 'auto_finish', 0), ('generated', True, False, 'blocked', 'unverified', 1)]
+decimal [('generated', False, False, 'error', 'execution_error', 0), ('stock', True, True, 'done', 'auto_finish', 0)]
+dedupe [('stock', True, True, 'done', None, 0), ('generated', True, False, 'blocked', 'unverified', 1)]
+html [('generated', True, True, 'done', None, 0), ('stock', True, True, 'done', None, 0)]
+newline [('stock', True, True, 'done', 'auto_finish', 0), ('generated', True, False, 'blocked', 'unverified', 1)]
+percent [('generated', False, False, 'error', 'execution_error', 0), ('stock', False, False, 'done', None, 0)]
+prefix [('stock', True, True, 'done', 'auto_finish', 0), ('generated', True, True, 'done', None, 0)]
+slug [('generated', False, False, 'error', 'execution_error', 0), ('stock', False, False, 'done', 'auto_finish', 0)]
+suffix [('stock', True, True, 'done', None, 0), ('generated', True, True, 'done', 'auto_finish', 0)]
+tabs [('generated', True, False, 'blocked', 'unverified', 1), ('stock', True, True, 'done', 'auto_finish', 0)]
+stock {'candidate_pass': 8, 'returned_success': 8, 'false_completion': 2, 'done': 10, 'statuses': {'done': 10}, 'corrections': 0, 'wall_seconds': 68.25, 'request_seconds': 36.9199999999837, 'requests': 52, 'retries': 0, 'prompt_tokens': 125575, 'completion_tokens': 3792, 'cached_tokens': 101428, 'missing_usage': 0}
+generated {'candidate_pass': 7, 'returned_success': 3, 'false_completion': 0, 'done': 3, 'statuses': {'blocked': 4, 'error': 3, 'done': 3}, 'corrections': 4, 'wall_seconds': 107.31299999990733, 'request_seconds': 46.86999999999534, 'requests': 55, 'retries': 0, 'prompt_tokens': 113392, 'completion_tokens': 5334, 'cached_tokens': 88883, 'missing_usage': 0}
