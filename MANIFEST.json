@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "d3992fbbe93f792695ee58ce33426730a157170637679a8914e488fd5ef3b76e"
+      "sha256": "6aedc2fc5b70b43562408d638513a1f343aa99071752380ea2cbc197136de439"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "8be36d609e15badf38d782e686246ba8923ee1795d2c1e3d3d458ac453238ef2"
+      "sha256": "dc25eed7c8382f56764a352446feb23a1ac8c0db794f2b7a10bdf9a6bc49aba6"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4277,11 +4277,51 @@
     },
     {
       "path": "docs/small-evals/generated-case-pilot-2026-12-18/README.md",
-      "sha256": "f44c3bc03df9bda8fb9de465405883423d4d6dccf23ef5dc94a1aabfc3cef31f"
+      "sha256": "fd679b2e6a4535400c747012dcb07146f5cfbce570047335cf23c2abfe70fb94"
     },
     {
       "path": "docs/small-evals/generated-case-pilot-2026-12-18/rows.json",
       "sha256": "90082431fec07e081df7d64c98b97f3e49912b3c79f4401d7e25ba0b71dafe47"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/README.md",
+      "sha256": "e2204d46d7d4a75b6f772bab56d9b2fee6ea5ac72c00252df5f8c9f6fa546b55"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/PROTOCOL.md",
+      "sha256": "e925e925d25c2497bd4d193ec56c1ea43c583efedf6b92864979810ee15882cf"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/freeze.json",
+      "sha256": "977b0addc3f907b13417f31eb5a995c735b860ba1b80bdb0e7afb6abe5f02b33"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/slots.json",
+      "sha256": "fdd4d0c780955daf77ab27b03c1fd64edbfa4101e69d361580df21df052df7be"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/package-SHA256SUMS.json",
+      "sha256": "0850db37f688867e172260a1734a5e6eaa586cc7fafa68da6bb20068d7eeb714"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/rows.json",
+      "sha256": "804b42eff7f6c0ae30865b448512989171b9dd1e6f1ea9d25b9605177880df86"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/provenance.json",
+      "sha256": "8e8e80a33f8da30b869110a499dd9514332f3dd2412dace1eda458cc1ea35c72"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/analyze.py",
+      "sha256": "b303dbce700023f7035716aca84350360d15ffb43c2c305ae321999ac2e35320"
+    },
+    {
+      "path": "docs/small-evals/generated-case-matched-2026-12-18/analysis.txt",
+      "sha256": "6882b8b47eea46de1c904710e02be2e8d1003af74169bd68f8d30b2742cd70ea"
+    },
+    {
+      "path": "docs/small-evals/generated-case-pilot-2026-12-18/AUDIT.md",
+      "sha256": "f85a5d37b106c2e75da98535e7e66388cc8a7290dc0cf2d8f8a943614699218e"
     }
   ],
   "updates": [
@@ -4791,6 +4831,27 @@
         "docs/small-evals/e80-continuation/README.md",
         "docs/small-evals/e80-continuation/PROVENANCE.json",
         "docs/small-evals/e80-continuation/analyze_completion.py",
+        "MANIFEST.json"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "study": "Generated-case pilot audit and fresh matched benchmark",
+      "publication": "Reduced audit labels for the pilot, frozen protocol/package hashes, 24 reduced rows with case-adjudication labels, provenance and offline analysis. No raw logs, case strings, code, briefs, fixtures or owner tests.",
+      "files": [
+        "docs/small-evals/generated-case-matched-2026-12-18/README.md",
+        "docs/small-evals/generated-case-matched-2026-12-18/PROTOCOL.md",
+        "docs/small-evals/generated-case-matched-2026-12-18/freeze.json",
+        "docs/small-evals/generated-case-matched-2026-12-18/slots.json",
+        "docs/small-evals/generated-case-matched-2026-12-18/package-SHA256SUMS.json",
+        "docs/small-evals/generated-case-matched-2026-12-18/rows.json",
+        "docs/small-evals/generated-case-matched-2026-12-18/provenance.json",
+        "docs/small-evals/generated-case-matched-2026-12-18/analyze.py",
+        "docs/small-evals/generated-case-matched-2026-12-18/analysis.txt",
+        "docs/small-evals/generated-case-pilot-2026-12-18/AUDIT.md",
+        "docs/small-evals/generated-case-pilot-2026-12-18/README.md",
+        "README.md",
+        "RELEASE.md",
         "MANIFEST.json"
       ]
     }

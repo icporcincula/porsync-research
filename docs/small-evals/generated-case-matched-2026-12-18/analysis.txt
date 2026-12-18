@@ -1,0 +1,19 @@
+bytesize ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+camel ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:invalid_expectation']
+dedent ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+hexcolor ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, False, 'blocked', 'unverified', 1) regen 0 ['reproducing:invalid_expectation']
+mask ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, False, 'blocked', 'unverified', 1) regen 0 ['reproducing:invalid_expectation']
+normpath ('stock', True, True, 'done', None, 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+ordinal ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', None, 0) regen 0 ['reproducing:valid']
+rle ('stock', True, True, 'done', None, 0) ('generated', False, False, 'error', 'execution_error', 0) regen 1 ['baseline_green:invalid_expectation', 'baseline_green:invalid_expectation']
+semver ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+sentence ('stock', False, False, 'done', 'auto_finish', 0) ('generated', False, False, 'blocked', 'unverified', 1) regen 0 ['reproducing:valid']
+squeeze ('stock', True, True, 'done', 'auto_finish', 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+title ('stock', True, True, 'done', None, 0) ('generated', True, True, 'done', 'auto_finish', 0) regen 0 ['reproducing:valid']
+candidate_pass {'both': 10, 'stock_only': 1, 'generated_only': 0, 'neither': 1, 'exact_mcnemar_p': 1.0}
+returned_success {'both': 8, 'stock_only': 3, 'generated_only': 0, 'neither': 1, 'exact_mcnemar_p': 0.25}
+stock {'candidate_pass': 11, 'returned_success': 11, 'false_completion': 1, 'statuses': {'done/auto_finish': 9, 'done/None': 3}, 'corrections': 0, 'case_regenerations': 0, 'hidden_assertions': '49/52', 'wall_seconds': 95.532, 'request_seconds': 51.609, 'requests': 55, 'retries': 0, 'prompt_tokens': 144421, 'completion_tokens': 6797, 'cached_tokens': 112671, 'missing_usage': 0, 'request_errors': 0, 'turns': 55, 'case_requests': 0, 'case_prompt_tokens': 0, 'case_completion_tokens': 0}
+generated {'candidate_pass': 10, 'returned_success': 8, 'false_completion': 0, 'statuses': {'done/auto_finish': 7, 'blocked/unverified': 3, 'done/None': 1, 'error/execution_error': 1}, 'corrections': 3, 'case_regenerations': 1, 'hidden_assertions': '47/52', 'wall_seconds': 135.203, 'request_seconds': 71.003, 'requests': 75, 'retries': 0, 'prompt_tokens': 190973, 'completion_tokens': 9099, 'cached_tokens': 146298, 'missing_usage': 0, 'request_errors': 0, 'turns': 75, 'case_requests': 13, 'case_prompt_tokens': 12885, 'case_completion_tokens': 377}
+generated case labels (all tries) {'reproducing:valid': 8, 'reproducing:invalid_expectation': 3, 'baseline_green:invalid_expectation': 2}
+final case valid Counter({'True': 8, 'False': 4})
+generated not-done [('hexcolor', 'blocked', 'unverified', True, False, False), ('mask', 'blocked', 'unverified', True, False, False), ('rle', 'error', 'execution_error', False, False, True), ('sentence', 'blocked', 'unverified', False, True, False)]

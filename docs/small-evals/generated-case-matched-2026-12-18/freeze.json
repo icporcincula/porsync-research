@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-12-18",
+  "package": "tmp/ps-gen-bench-2026-12-18",
+  "package_sha256sums_sha256": "0850db37f688867e172260a1734a5e6eaa586cc7fafa68da6bb20068d7eeb714",
+  "product_sha": "993e7bb65d4c5ad64419104adbb3a4a6461dac9d",
+  "harness_v2_sha256": {
+    "docker_check.py": "d3202599e32e0e35252f7092b4aa90788fdbc4b07a21ca97f471a271d710154a",
+    "grade_worker.py": "0832767b8d20e611a0be9e29b21391f920b54501419903b18802270628a9165d",
+    "live_transport.py": "df5c34b1c0dc0aecf532cfde067feb974eee3741a93e04f1c66b37eb24189030",
+    "run_matched_v2.py": "ec4d78c58b78aa7999aca3cf3f249de7085796d3a774552c50c81c7df2be7795",
+    "strict_transport.py": "771acab5b88cdcb746ad05912136a2f5c5f8686c294674acbd9ad9d38e0c1aae",
+    "test_io_v2.py": "3a83388ddf052320b335dfb17339ad78585f5694f1da131fc74ff29ef6fbbed3",
+    "test_live_transport.py": "809af5915c0b8b1b100f2ef8b0058ae88bf445429875d3ba4d51d57e0eaf3433",
+    "test_transport.py": "097d074895ee6fde0fa34c0bc4004740a43d4991eac540f56b8276bfda81d2ac"
+  },
+  "docker_image": "python:3.11-slim sha256:b7a9e5f6a93d6d4a31f129bbd4bdee69efccb6ded0fb230d78aafaf37af98377",
+  "model": {
+    "server": "Basalt v0.7.0",
+    "alias": "e67-qwen4",
+    "endpoint": "http://127.0.0.1:8096/v1",
+    "reasoning_effort": "low (server flag)"
+  },
+  "pi": "1.9.0",
+  "scored_attempts_at_freeze": 0
+}
