@@ -22,3 +22,6 @@ Subsequent offline diagnosis found 36 engine RAM-guard request stops during 00:2
 A separate synthetic probe returned HTTP 500 in 0.36 seconds with 1776 MiB free below the 2048 MiB guard (host free RAM before probe: 1763 MiB). It matched tools and generation settings but deliberately used different messages and token count; no tools executed. Docker was idle with no active containers: this covers initial-request conditions, not concurrent worker load. It is diagnostic evidence, excluded from scored evidence. A later tiny request (24 prompt tokens, eight generated) establishes only that request's completion. Original HTTP error bodies were discarded by transport and cannot be recovered from the scored ledgers.
 
 [Reduced diagnostic data](diagnostic.json) retain aggregates and withheld-source hashes only. Raw logs, requests, private paths and personal information remain withheld. Sustainable RAM headroom under representative synthetic worker load remains unverified; proposed readiness margins are not validated thresholds. No scored replay, live call, product change or new study freeze was performed for this addendum. E39 follow-ups remain unresolved.
+
+
+[Separate prospective follow-up results and limitations](FOLLOWUP.md). Original HTTP 500 records above remain unchanged.

@@ -1,3 +1,5 @@
+2026-12-19 — [Blind prediction independent follow-up](docs/small-evals/blind-prediction-2026-12-19/FOLLOWUP.md): 36 completed; returned repairs 12/12 stock, 9/12 generated, 3/12 verified. Separate zero-start admission failure preserved. Offline owner audit; reduced evidence only. E39 unresolved.
+
 2026-12-19 - Blind prediction diagnostic addendum: 36 time/count-matched RAM-guard stops and zero-generation cancellations; no request-ID join. Independent synthetic probe excluded from scores; outcomes unchanged, no quality claim. Reduced diagnostic data only; E39 follow-ups unchanged.
 
 2026-12-19 - [Blind prediction frozen study](docs/small-evals/blind-prediction-2026-12-19/README.md): all 36 first requests failed HTTP 500; 12 scheduled slots per arm retained. No quality or causal inference; reduced offline accounting only. E39 follow-ups unchanged.

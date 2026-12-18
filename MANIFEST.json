@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "524202443f63bb039120176c36f5108154bf1c7745be2a77bf6c17295a6bca23"
+      "sha256": "302eabf60e9a4bfd56291851ebabe150dffeba27b3f19db24c22b937243f5a56"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "d9579059e607c017e08f24381335f9dd859d6380013e38eed95e58e6279566c3"
+      "sha256": "26a53775db8775de75cd9891dc8830843ad236eb6eca33c728fdbb9bb0065868"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4333,7 +4333,7 @@
     },
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/README.md",
-      "sha256": "71eaa78956687d20d44029f71324078002a9b3d389997710f61f18d21ad88f09"
+      "sha256": "69a8339b1d0fc330e7288b588b60da10e8b73bfdd8c2fcf4d4dd612b153bd60f"
     },
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/rows.json",
@@ -4346,6 +4346,30 @@
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/diagnostic.json",
       "sha256": "423962a6fedcca13473497451000c8f4bf29dae52417d8d80152060c2c0e15b5"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/analyze_followup.py",
+      "sha256": "e46bd337b732a5b80c628acb72af056b7177287ecfc3cfec720da4a14f7552f9"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/followup-audit.json",
+      "sha256": "0e90a350ce853c0aa95c47a85e83c81a0536921b58956d6e535363d3a748aa0f"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/followup-rows.json",
+      "sha256": "5ea65b2e181ec607b61924c103cdeb5c02ce9d52b7f8719dd2a92009a322ffd9"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/followup-source-hashes.json",
+      "sha256": "4c6af060ec65272237646cf9ee834bfba2d1438dc3677918e13eef0262ae0b9a"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/followup-summary.json",
+      "sha256": "7d4f3a87d17153b9843707363a192e741fab425acf8808093870958fa10f43e7"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/FOLLOWUP.md",
+      "sha256": "ac26b4c5ffd7085c5cae67061ca6d887fb0674b422e76735a62a655518a1f2e3"
     }
   ],
   "updates": [
