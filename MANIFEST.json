@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "8af01a3957a5c5e16ee62aaa5b398ca728e13c01e81fd7f2fe36315288de8b3d"
+      "sha256": "f25153821a3cb2c17f84063444a3cd412c730060f50efcba86786229b8e056fe"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "d23e0424f08ef97f35ed20748840160cfb6f4281d8140e5f61bc311de2570b35"
+      "sha256": "56f4b0b47d771534282f31ede018385af00e19792aa7e67fc290687a816b7025"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4165,11 +4165,11 @@
     },
     {
       "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
-      "sha256": "e3bfa81b633b91ca14e818d707f0e3e4f2360ff26caf220aae6f7742700a4cbe"
+      "sha256": "e42ad3fe356209dffb90a2fd7977e178667df92599c3fd15abb86b6be765c314"
     },
     {
       "path": "docs/small-evals/e80-continuation/README.md",
-      "sha256": "c6f97d5de8ff993c26437f1a9b67bdf3d5969074ead3694f5567e424ac73bb2f"
+      "sha256": "6aee49cb7be3043398cdc5575d178039f1f7696f732038a8e61b34812931c436"
     },
     {
       "path": "docs/small-evals/e80-continuation/round3-manifest.json",
@@ -4254,6 +4254,10 @@
     {
       "path": "docs/small-evals/e20-livecodebench/diag15.py",
       "sha256": "19f40e3682d0493a591e0916d20942f42076d96a656369e2b543cfb918862d0f"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/holdout-results.json",
+      "sha256": "6c6e611f41c47365664101b7dff9f5cefa86f5c7e48aed5f8b48e6739b6475b8"
     }
   ],
   "updates": [
@@ -4738,6 +4742,19 @@
         "RELEASE.md",
         "MANIFEST.json",
         "README.md"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "study": "E80 holdout v1 (frozen protocol; complete)",
+      "publication": "reviewed selected publication of reduced holdout results under the protocol and analyzer published before the run",
+      "files": [
+        "docs/small-evals/e80-continuation/README.md",
+        "docs/small-evals/e80-continuation/PROVENANCE.json",
+        "docs/small-evals/e80-continuation/holdout-results.json",
+        "README.md",
+        "RELEASE.md",
+        "MANIFEST.json"
       ]
     }
   ],
@@ -5457,7 +5474,7 @@
   "e80_continuation_2026_12_15": {
     "package": "docs/small-evals/e80-continuation",
     "provenance": "docs/small-evals/e80-continuation/PROVENANCE.json",
-    "status": "Holdout v1 protocol frozen 2026-12-16 (40 unseen tasks, v5 / summary / summary_auto x 3 draws); not yet run. Earlier: development only (round 3 pilot on five seen tasks, 90 continuations, exploratory)."
+    "status": "Holdout v1 complete 2026-12-18 (40 unseen tasks, v5 / summary / summary_auto x 3 draws, 360 continuations graded twice): primary summary_auto - v5 +0.017 (-0.033 to +0.067) and secondary summary_auto - summary -0.033 (-0.100 to +0.033), neither supported. Earlier: development only (round 3 pilot on five seen tasks, exploratory)."
   },
   "millie_router_2026_12_15": {
     "package": "docs/small-evals/millie-router",

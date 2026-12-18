@@ -208,6 +208,117 @@ The remaining stops are model-initiated finishes or auto-finishes after a green 
 
 Public scope for round 3 results: the reduced results file and the offline analyzer. Task text, briefs, prompts, model replies, summaries, transcripts, diffs, test logs and the private runner are excluded. Re-running the analyzer reproduces the published analysis but does not regrade anything.
 
-## Holdout v1 (frozen 16 December 2026, not run)
+## Holdout v1 (frozen 16 December 2026)
 
-The [frozen protocol](holdout-protocol.md), [manifest](holdout-manifest.json) and [offline analyzer](analyze_holdout.py) were published before any holdout task was prepared, briefed or run. 40 eligible unseen tasks, taken in the published candidate order with reserves replacing gate rejections; stock v5, summary and summary plus automatic retrieval, three draws each (360 continuations). Primary contrast: summary plus retrieval minus v5; secondary: minus summary alone. D1 to D5 from round 3 are part of the protocol. No results yet.
+The [frozen protocol](holdout-protocol.md), [manifest](holdout-manifest.json) and [offline analyzer](analyze_holdout.py) were published before any holdout task was prepared, briefed or run. 40 eligible unseen tasks, taken in the published candidate order with reserves replacing gate rejections; stock v5, summary and summary plus automatic retrieval, three draws each (360 continuations). Primary contrast: summary plus retrieval minus v5; secondary: minus summary alone. D1 to D5 from round 3 are part of the protocol. Results are in the next section.
+
+## Holdout v1 results (18 December 2026)
+
+This is the frozen holdout on unseen tasks, run under the [protocol](holdout-protocol.md) with manifest `18aad45a0cbff27f`, unchanged. The model, methods and decision rule did not change, and nothing was refrozen. [Reduced results](holdout-results.json) contain identifiers, verdicts, counts, timings and hashes only. Run `python analyze_holdout.py holdout-results.json --check` to recompute the contrasts from the reduced results and compare them with the saved analysis (standard library only).
+
+**What ran.** Gates finished on 16 December. Replay ran from 16 to 18 December with pauses, and grading and the final steps ran on 18 December. All 360 continuations completed. Every final diff was graded twice in `--network none` containers. Docker and Basalt (`e67-qwen4`, v0.7.0, restarted between 12-unit batches) never ran together, and Docker was stopped throughout replay. Embeddings came from CPU nomic on :19215. The services ended as they started: Basalt loaded, Docker and nomic stopped.
+
+**Gates and denominators.** 54 tasks were prepared in frozen order to fill 40 slots.
+
+- **Rejections:**
+  - prep: 7530 and 13658;
+  - capture: 11999, which did not trigger;
+  - checkpoint check: 15731, which was already solved.
+- **Infrastructure:** checkpoint check on 13279, whose grading repeats disagreed. As with the rejections, the next reserve replaced it.
+- **Capture restart:** the interrupted capture of 15732 was moved to `aborted/` and recaptured.
+- **Eligible:** 49 tasks passed every gate. The first 40 in order form the sample, and 9 prepared reserves were not needed.
+- **Briefs:** all 52 passed the automatic review and were used unedited, per protocol.
+- **Checkpoints:** every checkpoint triggered after 2 to 4 turns, and 1 of the 40 checkpoint diffs was nonempty.
+
+**Interruptions and retries.** The two crashes on 16 December came from RAM contention caused by other local applications started outside the run, including Docker Desktop. Basalt's memory guard returned HTTP 500. Three units recorded infrastructure: 16631/d2/summary_auto, 11087/d1/summary and 11087/d2/v5. Each was rerun once from the checkpoint under the protocol's retry rule, and all three completed. Two interrupted units were moved to `aborted/` and rerun from the checkpoint. 11087/d2/summary was cut off by the 16 December crash. 16502/d3/summary_auto was left behind when the driver stopped without an error after 06:40 on 17 December. The run resumed on 18 December. Idle background applications were closed to keep free RAM above the 2.5 GB replay floor. Free RAM was sampled every 30 seconds. It bottomed at 2.91 GB from 16:10 to 18:06. Between 18:06 and 20:01, a window covering the end of replay and Docker grading, the low was 1.85 GB, and the sample time was not recorded. No request failed and no unit recorded infrastructure on 18 December. All three incidents are in the ledger as `infra_note` events.
+
+**Results.** Passes over graded draws, by arm:
+
+| | v5 | summary | summary + auto |
+|---|---|---|---|
+| Passes / graded draws | 33/119 | 39/120 | 35/120 |
+
+Twenty tasks failed in every draw of every arm, and 6 passed in every draw of every arm.
+
+Pass/graded by task, for the 15 tasks the analyzer counts as informative:
+
+| Task | v5 | summary | summary + auto |
+|---|---|---|---|
+| 14311 | 0/3 | 2/3 | 1/3 |
+| 13028 | 3/3 | 2/3 | 2/3 |
+| 11265 | 1/3 | 1/3 | 0/3 |
+| 15732 | 1/3 | 2/3 | 1/3 |
+| 11333 | 0/3 | 1/3 | 1/3 |
+| 13344 | 0/2 | 0/3 | 0/3 |
+| 14007 | 1/3 | 0/3 | 1/3 |
+| 14122 | 1/3 | 2/3 | 0/3 |
+| 16819 | 0/3 | 1/3 | 0/3 |
+| 16612 | 1/3 | 1/3 | 0/3 |
+| 15916 | 0/3 | 0/3 | 1/3 |
+| 13158 | 1/3 | 2/3 | 1/3 |
+| 14434 | 2/3 | 3/3 | 3/3 |
+| 15561 | 2/3 | 1/3 | 3/3 |
+| 13786 | 2/3 | 3/3 | 3/3 |
+
+13344 counts as informative only because one v5 draw is missing. Its pass rate is 0 in every arm, so 14 tasks actually separate the arms.
+
+Contrasts are paired by task over all 40 tasks, with a 10,000-draw bootstrap, seed 8001, and an exact two-sided sign test:
+
+| Contrast | Mean task difference | Wins / losses / ties | 95% bootstrap | Sign test p | Reading |
+|---|---|---|---|---|---|
+| Primary: summary + auto − v5 | +0.017 | 6 / 4 / 30 | −0.033 to +0.067 | 0.75 | not shown |
+| Secondary: summary + auto − summary | −0.033 | 3 / 7 / 30 | −0.100 to +0.033 | 0.34 | not shown |
+| Exploratory: summary − v5 | +0.050 | 8 / 3 / 29 | −0.008 to +0.108 | 0.23 | not shown |
+
+Neither preregistered contrast is supported, because both bootstrap lower bounds are at or below 0. The development round's +0.20 did not replicate. The point estimate for retrieval on top of the summary is negative. Summary alone has the largest point estimate, but its interval also includes 0, and that contrast was exploratory.
+
+**Missing and unstable units.** One unit, 13344/d1/v5, is unstable and excluded. Both repeats failed, with 5 and 4 failures, but the grader marks any disagreement between the repeat summaries as unstable. Counting it as a fail changes nothing, because 13344 is 0 in every arm. No other unit is missing.
+
+**Process measures.** Per arm, over 120 draws:
+
+| | v5 | summary | summary + auto |
+|---|---|---|---|
+| Auto-finish after a green test | 67 | 77 | 73 |
+| Repeated-call stops | 28 | 7 | 13 |
+| Live-budget stops | 8 | 13 | 16 |
+| 30-turn cap | 12 | 19 | 12 |
+| Model finish / blocked / no tool calls | 3 / 1 / 0 | 0 / 1 / 2 | 4 / 2 / 0 |
+| No-progress stops (v5: diagnostic only) | 0 (4 would trip) | 1 | 0 |
+| Empty final diffs | 30 | 20 | 28 |
+| Diffs with no test count | 1 | 4 | 1 |
+| Compactions per draw | 7.4 | 6.4 | 6.0 |
+| Turns per draw after checkpoint | 11.8 | 10.3 | 10.1 |
+| Wall seconds per draw | 37 | 122 | 121 |
+| Compression seconds per draw | 0 | 89 | 89 |
+| Summarizer tokens (all draws) | 0 | 8.80M | 7.71M |
+| Repeated identical actions / failed | 224 / 69 | 186 / 56 | 177 / 45 |
+| Test-edit attempts | 0 | 0 | 0 |
+
+The rebuild arms stop less often on repeated calls than v5, and summary alone leaves fewer empty diffs (20 against 30; summary + auto 28). They take about 3.3 times the wall time per draw, almost all of it in summarization, and they hit the live budget more often. Those differences did not translate into a supported completion gain.
+
+**Audit.** The audit scanned 1,080 transcripts, contexts and cycle logs from 360 units. It found no hidden-path, `test.patch`, `gold.patch` or `grade-io` string, and no draw ended as a leak. The audit's `clean` flag is false because of one tool call with an absolute path: 16502/d3/v5 read `C:\Python312\Lib\wsgiref\simple_server.py`, a standard-library file outside the workspace that has no route to hidden files. That task is 0 in every arm, so the unit does not affect any contrast.
+
+Hidden test or reference lines are D4 diagnostics:
+
+- **Model-authored** (lines already in the branch's raw history):
+  - v5: 21 cycles;
+  - summary: 226 cycles;
+  - summary_auto: 221 cycles.
+- **Pipeline-generated** (in a summary or extract but not in raw history): 18 cycles, all in summary_auto on 15916 (d2 passed, d3 failed). These two draws account for 15916's only pass in the run. Excluding d2, the primary difference falls from +0.017 to +0.008 (5 wins, 4 losses; −0.042 to +0.058), still not shown.
+
+**Deviation, recorded before any grade was seen.** On 16 December the driver's output parser was changed to read the runner's last top-level JSON object (`jparse`). The milestone 2 helpers print their own JSON first, and the original parser stopped the driver twice during gates. This is a service-control fix. It changes no runner, unit, grade or decision rule. The private driver's hash changed from `3ffbbd43…` to `fe7ee485…`, and both are in [PROVENANCE.json](PROVENANCE.json). Runner, reducer, offline analyzer, tests, protocol and manifest hashes are unchanged from the freeze.
+
+**Reading.** On 40 unseen tasks, summary plus automatic retrieval did not complete more repairs than stock v5 elision, and retrieval added nothing over the summary alone. Patchsmith keeps v5 compaction as the default. A default change would need a separate review under roadmap step 1, and these results do not support starting one for retrieval. The summary-alone estimate (+0.05, exploratory) is the only possible lead. Testing it would need its own frozen protocol, and its tripled runtime counts against it.
+
+**Limitations.**
+
+- Half the tasks sit at the floor or ceiling, so only 14 tasks inform the contrasts. The intervals are about ±0.05, too wide to exclude small effects either way.
+- Contamination of SWE-bench Verified in model training is unknown. "Unseen" means unseen by this project.
+- Grading is simplified module grading, not the official harness.
+- Basalt at temperature 0 is not bit-reproducible.
+- The run was interrupted twice by RAM contention and paused once. Five units were rerun from their checkpoints under the protocol.
+- The audit flag and the pipeline-generated reference lines are disclosed above.
+- One model, one harness and one repository.
+- The implementation was written directly at the owner's request, not through the pi/Patchsmith baseline. No proposal was applied to any real project.
+
+Public scope for holdout results: the reduced results file and the offline analyzer published at the freeze. Task text, briefs, prompts, model replies, summaries, extracts, transcripts, diffs, test logs and the private runner, driver and reducer are excluded. Re-running the analyzer reproduces the published analysis but does not regrade anything.
