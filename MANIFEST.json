@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "391add4b4faca8c2c7fd813165f3dcb1e1c284ecb992cf2b8e8a720e36ea4624"
+      "sha256": "8af01a3957a5c5e16ee62aaa5b398ca728e13c01e81fd7f2fe36315288de8b3d"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "9c03cc00715d37201c53178aa5d4e94e4efa3dc3027351e6e30ec29ff54fdaae"
+      "sha256": "d23e0424f08ef97f35ed20748840160cfb6f4281d8140e5f61bc311de2570b35"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4217,7 +4217,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt-reasoning.md",
-      "sha256": "a659459dd93193cd83a190b6d46b33297eec5af8fe8501a3a8bb0204e01f2a1c"
+      "sha256": "0f437d400eb8be52b3cbe52795689f5e65fb81e4b0574f0dba09ab5c38dbf79a"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt_models.json",
@@ -4238,6 +4238,22 @@
     {
       "path": "docs/small-evals/drama3-voice/rows.json",
       "sha256": "f5c1f923929d09db67464be4b2d2667f1572e2ad5117b691fa6d45c7de90752a"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/diag15.csv",
+      "sha256": "bcb1fa942ae00c32d1ef33cb153dd216939d30a8f61b037a397641224996ed25"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/diag15.json",
+      "sha256": "dd01881ae9f26c44257d521ee6a80ccf1e87c7e80a8e74655a446b651dc3917b"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/diag15.md",
+      "sha256": "2c0da14d4bfb2fca4178d46061bffb30be64b5055c289475b393e8f7110f5a72"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/diag15.py",
+      "sha256": "19f40e3682d0493a591e0916d20942f42076d96a656369e2b543cfb918862d0f"
     }
   ],
   "updates": [
@@ -5457,5 +5473,10 @@
     "sources": "docs/small-evals/e20-livecodebench/faceoff_provenance.json",
     "transformation": "Private raw generations and judge output joined by question ID, IDs replaced by test6 file-order ordinals (as verdicts.csv); difficulty, pass, finish reason, code-present flag, token counts, wall time and decode rate retained. Problem text, IDs, code and logs withheld.",
     "deviations": "Buffer placement taken from a post-hoc load-only start (no requests) because generation logs lacked it; top_k/top_p defaults came from GGUF metadata and differ by model."
+  },
+  "e20_diag15_2026_12_18": {
+    "sources": "docs/small-evals/e20-livecodebench/diag15.json",
+    "status": "Diagnostic complete. Paired evaluation paused.",
+    "transformation": "Question IDs replaced by file ordinals. Retained only difficulty, selection group, arm, counts, timing and outcome flags."
   }
 }

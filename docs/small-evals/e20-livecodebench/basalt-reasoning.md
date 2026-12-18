@@ -72,3 +72,7 @@ Exploratory only. Nothing here establishes a cause, such as quantization or thin
 ## Publication
 
 Public: this protocol, then reduced per-row outcomes (row ordinal, difficulty, pass, finish, has-code, token counts, timing, decode rate per model and repeat) and the analysis script. Withheld: problem text, IDs, prompts, thinking, answers, code, raw logs and weights.
+
+## December 18, 2026 update
+
+Paused at 175 Gemma and 98 Qwen generations. The [answer reserve diagnostic](diag15.md) reused 15 saved Qwen responses. Its 30 new responses are excluded from this protocol. No full comparison score is available.

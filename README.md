@@ -1,8 +1,10 @@
 # Porsync Research
 
+2026-12-18 - [Qwen4 answer reserve diagnostic](docs/small-evals/e20-livecodebench/diag15.md). All 20 retries on ten previous truncations returned code. One passed. Main comparison paused at 273/1,050 generations.
+
 2026-12-17 - [Drama 3 voice tuning pilot](docs/small-evals/drama3-voice/README.md). Four conditions, eight lines and two seeds. All 64 takes scored. Reduced rows available. Blind listening pending. No setting selected. Voice data stays private.
 
-2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](docs/small-evals/e20-livecodebench/basalt-reasoning.md). Smoke controls only. No protocol generations or scores yet.
+2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](docs/small-evals/e20-livecodebench/basalt-reasoning.md). Original protocol. See the December 18 pause and diagnostic above.
 
 2026-12-17 - [LiveCodeBench clarification](docs/small-evals/e20-livecodebench/faceoff.md). Qwen hit the output cap on 36 of 73 hard misses. One of 37 capped hard answers passed. Scores unchanged.
 
