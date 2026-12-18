@@ -1,3 +1,5 @@
+2026-12-19 - [Blind prediction frozen study](docs/small-evals/blind-prediction-2026-12-19/README.md): all 36 first requests failed HTTP 500; 12 scheduled slots per arm retained. No quality or causal inference; reduced offline accounting only. E39 follow-ups unchanged.
+
 2026-12-18 - [Generated-case matched benchmark](docs/small-evals/generated-case-matched-2026-12-18/README.md): 12 new tasks, 24 slots, frozen before scoring. Stock v5 candidate 11/12, returned 11/12, 1 false completion; fixed generated gate candidate 10/12, returned 8/12, 0 false completions. 8/12 final generated cases valid; invalid expectations caused 2 wrongful blocks and 1 error. Exploratory, no superiority claim. [Pilot audit](docs/small-evals/generated-case-pilot-2026-12-18/AUDIT.md): harness newline/encoding defects and source-code cases explained the pilot blocks.
 
 2026-12-18 - [Generated-case pilot](docs/small-evals/generated-case-pilot-2026-12-18/README.md): 20 slots, stock candidate 8/10 and returned 8/10; generated candidate 7/10 and returned 3/10. Small synthetic pilot; no superiority claim.

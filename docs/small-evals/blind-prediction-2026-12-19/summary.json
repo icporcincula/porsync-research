@@ -1,0 +1,40 @@
+{
+  "stock": {
+    "scheduled": 12,
+    "http_500": 12,
+    "C": 0,
+    "R": 0,
+    "T": 0,
+    "usage_observed": 0
+  },
+  "generated": {
+    "scheduled": 12,
+    "http_500": 12,
+    "C": 0,
+    "R": 0,
+    "T": 0,
+    "usage_observed": 0
+  },
+  "verified": {
+    "scheduled": 12,
+    "http_500": 12,
+    "C": 0,
+    "R": 0,
+    "T": 0,
+    "usage_observed": 0
+  },
+  "paired_slot_time": {
+    "verified minus generated": {
+      "n": 12,
+      "median_seconds": 0.015500000008614734
+    },
+    "verified minus stock": {
+      "n": 12,
+      "median_seconds": -0.6640000000188593
+    },
+    "generated minus stock": {
+      "n": 12,
+      "median_seconds": -0.6485000000102445
+    }
+  }
+}
