@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "d2d610735f3abbb251ad76fb702a53a2d3ae43a7cb28bfa7169cfb2ccb97d587"
+      "sha256": "c20b11efc856f742c28e57bf454febebe7f76f58ba46b9b00219e41e3e2fcde0"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "dafb42bb9b8559d3d73aced65412b89c041f9bae6d0ba92dab560d5e1f30a716"
+      "sha256": "ca24a492b0e9d557df3510ca61b4b2aa37ba1cbc3a7d95e0d76a9b64bc9d211b"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4333,7 +4333,7 @@
     },
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/README.md",
-      "sha256": "e3fd3dc670612b54f58999fe47d52a48369eef09f1e42644a29b944f3b6e4381"
+      "sha256": "d0c6207337d243cd549cfb8979249da1e9e22f54c501b46a9c4d8363fbfd36de"
     },
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/rows.json",
@@ -4342,6 +4342,10 @@
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/summary.json",
       "sha256": "807618b778f5f00fa78113826a66b12ef917367c1a6e934f7e506b149434b8ac"
+    },
+    {
+      "path": "docs/small-evals/blind-prediction-2026-12-19/diagnostic.json",
+      "sha256": "205e19f8c9c812271642e9435d1fad5d86f2d3a4eb893b8d50a8e0c1e29682e5"
     }
   ],
   "updates": [

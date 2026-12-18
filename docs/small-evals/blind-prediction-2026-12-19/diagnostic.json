@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "scored_requests": 36,
+  "http_500": 36,
+  "retries": 0,
+  "engine_guard_stops": 36,
+  "engine_cancelled_zero_generation_records": 36,
+  "engine_local_window": {
+    "start": "2026-12-19T00:20:09+08:00",
+    "end": "2026-12-19T00:22:44+08:00"
+  },
+  "join_basis": "Timestamp window and count; no per-request ID join available",
+  "synthetic_probe": {
+    "scored": false,
+    "http_status": 500,
+    "elapsed_seconds": 0.36,
+    "engine_free_mib": 1776,
+    "guard_mib": 2048,
+    "host_free_mib_before": 1763.26,
+    "active_docker_containers": 0
+  },
+  "withheld_source_sha256": {
+    "frozen-metadata.json": "71590b0bdc8f0aa1fb3531bdf8a4aef0b32aec6641bebb1443076d5508858899",
+    "ram-errors.log": "07cb603257a1a52fc1d241583705c50a9616b3be56781d0fb6f6ac4f26982865",
+    "engine-snapshot.log": "cb0e95bc1622fb153eee3712211f0cc9ef2a1fec92485184576612d45b75a579",
+    "probe-002437.json": "9877d025e7d576adabba0ea0c02a36f4e90a6b37c8eab667ba0b31d7c1c31b75",
+    "synthetic-request.json": "872869ee4d4e6a7a4a4b96ec250b772d2243c53cb241da6fbf749709cc8d8b9b"
+  },
+  "transformation": "Manually reviewed aggregate counts, bounded timing and RAM values only. Raw logs, messages, paths and personal information withheld."
+}
