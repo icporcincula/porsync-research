@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f25153821a3cb2c17f84063444a3cd412c730060f50efcba86786229b8e056fe"
+      "sha256": "f4989be25c9f824928aae7abd0b93ccf6a951e64b7911129b104b7b6e8d165f8"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "56f4b0b47d771534282f31ede018385af00e19792aa7e67fc290687a816b7025"
+      "sha256": "131a64646698d8f90f7a31f53ebf242bcc27ddaaa0c9c64fcb404f2e485b33dd"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4165,11 +4165,11 @@
     },
     {
       "path": "docs/small-evals/e80-continuation/PROVENANCE.json",
-      "sha256": "e42ad3fe356209dffb90a2fd7977e178667df92599c3fd15abb86b6be765c314"
+      "sha256": "3fe1fb697a3e525a7d9a5c549bff7e3da3579c3272d5f865630eb8bf25aefd4b"
     },
     {
       "path": "docs/small-evals/e80-continuation/README.md",
-      "sha256": "6aee49cb7be3043398cdc5575d178039f1f7696f732038a8e61b34812931c436"
+      "sha256": "91f02531d1326ad2d1ed46c048d7cf4f213034f85a007031cfdc48a4a4a649ed"
     },
     {
       "path": "docs/small-evals/e80-continuation/round3-manifest.json",
@@ -4258,6 +4258,10 @@
     {
       "path": "docs/small-evals/e80-continuation/holdout-results.json",
       "sha256": "6c6e611f41c47365664101b7dff9f5cefa86f5c7e48aed5f8b48e6739b6475b8"
+    },
+    {
+      "path": "docs/small-evals/e80-continuation/analyze_completion.py",
+      "sha256": "690571e80a4bcc25848ba91aa50e3246592987fc36ec147445481329b70262cc"
     }
   ],
   "updates": [
@@ -4754,6 +4758,19 @@
         "docs/small-evals/e80-continuation/holdout-results.json",
         "README.md",
         "RELEASE.md",
+        "MANIFEST.json"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "study": "E80 completion audit",
+      "publication": "Retrospective stop codes and verdicts, selected trace observations and offline counter. No raw traces.",
+      "files": [
+        "README.md",
+        "RELEASE.md",
+        "docs/small-evals/e80-continuation/README.md",
+        "docs/small-evals/e80-continuation/PROVENANCE.json",
+        "docs/small-evals/e80-continuation/analyze_completion.py",
         "MANIFEST.json"
       ]
     }

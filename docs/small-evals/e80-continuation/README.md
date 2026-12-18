@@ -322,3 +322,27 @@ Hidden test or reference lines are D4 diagnostics:
 - The implementation was written directly at the owner's request, not through the pi/Patchsmith baseline. No proposal was applied to any real project.
 
 Public scope for holdout results: the reduced results file and the offline analyzer published at the freeze. Task text, briefs, prompts, model replies, summaries, extracts, transcripts, diffs, test logs and the private runner, driver and reducer are excluded. Re-running the analyzer reproduces the published analysis but does not regrade anything.
+
+## Completion audit (18 December 2026)
+
+This retrospective check uses the same 360 continuations. Each row counts attempts across all three arms. The frozen grading and comparisons are unchanged.
+
+| Replay stop | Pass | Fail | Unstable | Empty patches among failures |
+| --- | ---: | ---: | ---: | ---: |
+| Automatic finish | 94 | 123 | 1 | 1 |
+| Explicit finish | 2 | 5 | 0 | 0 |
+| Blocked | 11 | 124 | 0 | 77 |
+
+Of 252 failures, 128 ended with a local done signal. The 123 automatic finishes all had a green last visible test run. Two of the five explicit finishes that failed externally also had a green last run. Three had failed visible tests. Replay records the loop stop, so an explicit finish alone says nothing about verification by the shipping product. Eleven blocked attempts passed externally.
+
+The empty-patch count overlaps the 128 by just one. An empty-patch check alone would catch that one completion. It would do little for the other 127. Examples from the private traces illustrate the gap.
+
+- 11087, draw 1, summary. All 42 visible tests completed with exit zero. Both grading runs counted 43 tests and reported one failure.
+- 13028, draw 1, summary. After a failed run, 283 visible tests ran green. The final diff inspection showed no change. The grader rejected the empty patch.
+- 16256, draw 1, v5. A visible run of 56 tests failed before explicit finish. The external grader ran 64 and reported nine errors.
+
+A larger test count alone cannot identify the failing assertion. The examples motivate requiring a caller-supplied check that reproduces the issue before editing and passes afterward, alongside the existing tests. A stricter gate may also withhold useful patches. Its effect on repair quality remains unmeasured.
+
+The private audit matched all 360 final replay outcomes and grades to the ledger and checked each patch against its recorded SHA-256. It paired test calls with replies by call ID. The public counts use the empty byte string hash and cross-check the final file list. Raw logs, code changes and transcripts remain private, so visible test details and ledger matches require private artifacts.
+
+Run `python analyze_completion.py holdout-results.json` here to reproduce the table from the released rows.

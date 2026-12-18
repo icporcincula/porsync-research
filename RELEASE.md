@@ -1,5 +1,7 @@
 # Public evidence release - 2026-11-16
 
+2026-12-18 - [E80 completion audit](docs/small-evals/e80-continuation/README.md#completion-audit-18-december-2026). Of 128 local completions that failed grading, 123 finished automatically and five explicitly. Only one had an empty patch. Includes an offline counter. No new runs or changes to scoring.
+
 2026-12-18 - [E80 holdout v1 results](docs/small-evals/e80-continuation/README.md#holdout-v1-results-18-december-2026). 40 unseen Django tasks, 360 continuations, each graded twice. Stock v5 passed 33/119, summary 39/120 and summary plus automatic retrieval 35/120. Primary contrast, retrieval minus v5: +0.017 (95% bootstrap −0.033 to +0.067). Secondary, retrieval minus summary: −0.033 (−0.100 to +0.033). Neither supported. Exploratory summary minus v5: +0.050 (−0.008 to +0.108). Fourteen tasks separate the arms. Reduced results only.
 
 2026-12-18 - [Qwen4 answer reserve diagnostic](docs/small-evals/e20-livecodebench/diag15.md). All 20 retries on ten previous truncations returned code. One passed. Main comparison paused at 273/1,050 generations.
