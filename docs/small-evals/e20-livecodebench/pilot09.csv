@@ -1,0 +1,7 @@
+row,group,difficulty,prompt,tokens,finish,wrap,final,code,passed,seconds
+6,control,easy,517,164,stop,0,1,1,1,33.301
+22,capped,medium,829,25807,stop,1,1,1,1,297.764
+48,control,hard,832,13811,stop,0,1,1,0,169.229
+25,capped,medium,806,26288,stop,1,1,1,0,288.512
+84,control,hard,542,2991,stop,0,1,1,1,36.044
+73,capped,hard,687,25445,stop,1,1,1,0,299.233

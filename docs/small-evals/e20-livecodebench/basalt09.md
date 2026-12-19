@@ -1,5 +1,7 @@
 # Qwen4 replay across fresh Basalt v0.9.0 launches
 
+December 19 follow-up. [Scored Qwen4 pilot](pilot09.md). Qwen4 returned code on all six selected prompts and passed three, including one of three prior truncations. One earlier pass was lost.
+
 On a single RTX 5060 Ti 16 GB, disabling adaptive expert swaps made short answers repeat within each server. For repeatability across restarts we also fixed the expert cache at 7,000 slots. That combination matched every tested pair at about 16% lower median decode speed than default scheduling. The count was chosen for this machine.
 
 | Configuration | Startup slots | Same server | Across starts | Median decode (tok/s) |

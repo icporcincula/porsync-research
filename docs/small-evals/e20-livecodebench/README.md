@@ -1,5 +1,7 @@
 # Same score, different solutions
 
+December 19 follow-up. [Scored Qwen4 pilot](pilot09.md). Qwen4 returned code on all six selected prompts and passed three, including one of three prior truncations. One earlier pass was lost.
+
 December 19 follow-up. [Basalt v0.9.0 replay and speed](basalt09.md). On six prompts, reproducible mode with swaps off and a fixed expert cache matched 24/24 restart comparisons at about 16% lower median decode speed than default scheduling.
 
 December 19 follow-up. [Answer reserve and replay](replay.md). The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts.

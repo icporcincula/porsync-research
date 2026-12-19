@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a82b7b87e76b08f5e262bb1f39b9aa6b7c6bf3c91e67fbf94a5cbafda8d4af57"
+      "sha256": "977f038f4afce000a24e1666f11889a2476a882e8b5518361a259f21c268c528"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "6cdd9360384b803dc07e55f5db82c5c6f9546f8486a019f7f894c815a2fae104"
+      "sha256": "5d63558d28371aa13ddd20c0ccba4e32880f4a3580771aa84303bea71027046b"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4185,7 +4185,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "416e67bad39f34a347b39659b476127d3edd905e18aff713419d6da072a1dcf8"
+      "sha256": "994d3e4fe40ffd00245f8c1075493253a46774f4d361d771e96ee6d5bcc58d33"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4417,7 +4417,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt09.md",
-      "sha256": "04bde82349b8ba632bb8f7f0e0ef005de8ea6f1f0e97b6719622fa8f6e10dbc8"
+      "sha256": "d157a5d673180171faf0bee2b0f33ac4f77ca51771a863153698f50e254516d0"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt09.py",
@@ -4430,6 +4430,22 @@
     {
       "path": "docs/small-evals/e20-livecodebench/basalt09.csv",
       "sha256": "b7becce20ee4dd45f940e5b953a0399f0a008e51d3b4065ba0ee65db6774e4f0"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/pilot09.md",
+      "sha256": "6bfb646ae4f93140c3f783ec64385e7118a8f542e74c9b11f146b37627294b6d"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/pilot09.py",
+      "sha256": "cd885a3e7f9bb72aa464fa0bbb8ef3664fee44010c9bcbed78a6a8be971921c1"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/pilot09.json",
+      "sha256": "d72d5ea93ceaf0deff95e54d60c6df2d6a43c6dc39dd36437a280e642b03c286"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/pilot09.csv",
+      "sha256": "b3ede665696b78e04e8e19759bce6a655e9e26bdfbe2c5bda9c6703865c6322d"
     }
   ],
   "updates": [
@@ -5720,5 +5736,10 @@
     "sources": "docs/small-evals/e20-livecodebench/basalt09.json",
     "status": "On six prompts, reproducible mode with swaps off and a fixed expert cache matched 24/24 restart comparisons at about 16% lower median decode speed than default scheduling.",
     "transformation": "Local text group labels and timing by test6 ordinal. No prompts, outputs, private logs or scores."
+  },
+  "e20_pilot09_2026_12_19": {
+    "sources": "docs/small-evals/e20-livecodebench/pilot09.json",
+    "status": "Qwen4 returned code on all six selected prompts and passed three, including one of three prior truncations. One earlier pass was lost.",
+    "transformation": "Delivery, timing and verdicts for six selected test6 ordinals. No prompts, outputs, private logs or paired-study grades."
   }
 }
