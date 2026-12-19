@@ -1,3 +1,5 @@
+2026-12-20 - [Fresh Basalt09 scoring resume](docs/small-evals/basalt09-fresh-2026-12-19/README.md): Gemma repeat1 136/175 (77.71%); control matched, Qwen repeat1 advancing. Guard repaired through versioned amendment; frozen sources/checkpoint preserved. Paired review350 pending; E39 unresolved.
+
 2026-12-20 - [Fresh Basalt09 new STOP](docs/small-evals/basalt09-fresh-2026-12-19/README.md): 175/1050 saved, zero scored; scoring/inference guard assertion before Docker controls. New STOP preserved; run paused, follow-up disabled. Accuracy/overlap pending. E39 unresolved.
 
 2026-12-20 - [Fresh Basalt09 progress](docs/small-evals/basalt09-fresh-2026-12-19/README.md): 162/1050 saved, zero scored; Gemma only, four capped outputs, four syntax failures. First-pair review pending; no comparison claim. E39 follow-ups unresolved.

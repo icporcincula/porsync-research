@@ -1,0 +1,47 @@
+{
+  "snapshot_local": "2026-12-20T06:16:07+0800",
+  "state": "qwen4_r1_inference",
+  "gemma_passed": 136,
+  "gemma_scored": 175,
+  "gemma_pass_at_1": 0.7771428571428571,
+  "difficulty": {
+    "easy": {
+      "n": 43,
+      "passed": 43
+    },
+    "hard": {
+      "n": 80,
+      "passed": 48
+    },
+    "medium": {
+      "n": 52,
+      "passed": 45
+    }
+  },
+  "qwen_saved": 3,
+  "qwen_last_ordinal": 3,
+  "qwen_mean_seconds": 56.41419076667322,
+  "qwen_estimated_remaining_hours": 2.695344669963276,
+  "checkpoint175_unchanged": true,
+  "frozen_sources_unchanged": true,
+  "old488_untouched": true,
+  "old_stop_unchanged": true,
+  "archived_only_authorized_stop": true,
+  "new_stop_present": false,
+  "review_gate": 350,
+  "repeat_approval_written": false,
+  "cpu_tests": 6,
+  "limitations": [
+    "Gemma repeat1 only scored; Qwen repeat1 incomplete; no paired accuracy or overall winner.",
+    "Four capped Gemma outputs and four syntax failures retained; 13 thinking wraps and usage-wrap caveat.",
+    "Previously exposed benchmark; configured systems differ; no engine-version causal or unseen-task claim.",
+    "Shutdown delay plausible, not proven; runtime wait changes synchronization only. New STOP remains binding.",
+    "E39 outstanding follow-ups unresolved. E80 remains stopped."
+  ],
+  "quality_comparison_available": false,
+  "qwen_early_timing_warning": "Early ordered problems are not representative; schedule instead uses observed Qwen decode speed and Gemma total token volume, with unknown Qwen output length.",
+  "qwen_syntax_failures": [],
+  "qwen_server_errors_observed": 0,
+  "qwen_sampled_peak_gpu_mib": 15232.0,
+  "qwen_sampled_min_free_ram_bytes": 3544199168
+}

@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "aa7a3572623319802a359ca61ccac43a7fa43b1e5f00d22ad5231ceafb34137d"
+      "sha256": "98eaf73925493626413ba40ccbdf526b1b602d1b70733f7948e8ce1fceefa9c3"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "74da3fc00956cd06e3879e55b773fc893ef5b58bb3dca2c29a44a7f7d8381437"
+      "sha256": "18f9e18da15a84dddda4fdf1338415e5fa75dabbc47a405c17e1c75ae85ff00d"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "8c6d61cafdfcd9df5ef0c4a3c6a3dd575854d1aef4d171e75ad8dfe978eb7827"
+      "sha256": "1ad3cb5210438fed88b36f80c46171ca4289dbb960aaf3b4e13ba174cb2c7b9d"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4490,6 +4490,22 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/stop-review-20261220.json",
       "sha256": "995ce390aca703b63f05cf9b2678f41aa2c5e01269c69a5f1ac599167881f5c2"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/scored175.csv",
+      "sha256": "b2b202ff65796c53a1e4edc90466605e16165ce8e8fc32bdbcd003c01a18bda7"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/scoring-resume-v3.json",
+      "sha256": "d2c6f4192ede39d858d68725f676fc25be56a1354b595dc550dddcc064786ab3"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/scoring-provenance-v3.json",
+      "sha256": "f8e79961d79e15ec5d29bd6c9306d10c8e630c8a0215257a9a2e7a46a9c1bf60"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_scoring_v3.py",
+      "sha256": "640e88d19691c64efe09b51d3fdac68720185dae3e5f8d85a787ef3d2bce996e"
     }
   ],
   "updates": [
@@ -5788,11 +5804,11 @@
   },
   "fresh_basalt09_2026_12_19": {
     "package": "docs/small-evals/basalt09-fresh-2026-12-19",
-    "status": "paused_new_stop_175_unscored",
+    "status": "gemma175_scored_qwen_r1_advancing",
     "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
     "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
     "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
-    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/stop-review-20261220.json"
+    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/scoring-resume-v3.json"
   }
 }

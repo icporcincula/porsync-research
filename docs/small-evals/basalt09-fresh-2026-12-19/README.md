@@ -1,6 +1,16 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: 20 December 2026, new STOP
+## Current: authorized scoring resume, 20 December 2026
+
+20 December 2026 authorized resume: Gemma repeat 1 scored **136/175 (77.71%)** using the pinned offline Docker judge; exact control verdicts matched. All 175 numbered saved outputs remain byte-identical; none regenerated. Qwen repeat 1 has 3 saved completions at the reviewed snapshot (2026-12-20T06:16:07+0800); its accuracy and paired overlap are pending. The 350-attempt review gate remains mandatory, with no repeat approval written.
+
+Only the exact 04:49:07 technical STOP was archived after hash, process and checkpoint verification under explicit renewed user authorization. Frozen driver, protocol, original freeze, benchmark, model packs and old 488/STOP remain unchanged. A versioned launcher applies two narrowly scoped runtime replacements: owned-server teardown wait and pre-scoring guard now wait at most 90 seconds, checking STOP every 0.25 seconds. Scoring requires no Basalt/server process, live owned parent or bound port8198. Inspection errors and timeout fail closed; timeout logs process identities and never kills unrelated processes. Six synthetic CPU-only guard tests passed. The original failure's cause remains unproven; delayed child teardown is only plausible.
+
+Four capped Gemma outputs, four syntax-only failures, 13 thinking wraps and the usage wrap-token caveat remain for paired review. No host candidate execution. This is one scored repeat on a previously exposed benchmark, comparing configured systems; no winner, unseen-task or isolated engine-version causal claim. Qwen timing/ETA is preliminary. E39 follow-ups unresolved; E80 stopped. No site, social or PR action.
+
+[Scored numeric rows](scored175.csv), [reviewed scoring snapshot](scoring-resume-v3.json), [provenance](scoring-provenance-v3.json), [offline checker](analyze_scoring_v3.py). Historical unscored rows/summary/provenance and all startup, progress and stop records retained unchanged.
+
+## Historical: 20 December 2026, new STOP
 
 20 December 2026, 05:07 Shanghai review: **paused at 175/1,050 saved generations, zero scored**, all Gemma repeat 1. Qwen has not started. At 04:49:07 the driver raised `AssertionError: scoring/inference overlap` before creating the first Docker control score. The new STOP remains binding; no restart, driver repair or repeat approval was applied. The existing one-time follow-up is disabled. There is no ETA while paused.
 
