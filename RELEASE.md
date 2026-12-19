@@ -1,3 +1,5 @@
+2026-12-19 - [Basalt v0.9.0 Qwen4 replay and speed](docs/small-evals/e20-livecodebench/basalt09.md). On six prompts, reproducible mode with swaps off and a fixed expert cache matched 24/24 restart comparisons at about 16% lower median decode speed than default scheduling. Study stopped at 488/1,050. E39 follow-ups unchanged.
+
 2026-12-19 - [Qwen4 answer reserve and replay](docs/small-evals/e20-livecodebench/replay.md). The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts. Study stopped at 488/1,050. E39 follow-ups unchanged.
 
 2026-12-19 - [Qwen4 budget, drafting and cache diagnostic](docs/small-evals/e20-livecodebench/ab6.md). The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score. E39 follow-ups unchanged.

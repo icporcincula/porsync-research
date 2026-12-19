@@ -1,5 +1,7 @@
 # Qwen4 answer space and repeatability on a 16 GB GPU
 
+December 19 follow-up. [Basalt v0.9.0 replay and speed](basalt09.md). On six prompts, reproducible mode with swaps off and a fixed expert cache matched 24/24 restart comparisons at about 16% lower median decode speed than default scheduling.
+
 December 19, 2026. The [paired study](ab6.md) stays stopped at 488/1,050. These checks use separate files and have no grades. No original response or score changed.
 
 ## Why the final answer disappeared

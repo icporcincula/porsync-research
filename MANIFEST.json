@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "9d539c59fc6679f36ed1ac0d2d2a7fb1bbf22df4852b3d1b39f4b1c41bf34c41"
+      "sha256": "a82b7b87e76b08f5e262bb1f39b9aa6b7c6bf3c91e67fbf94a5cbafda8d4af57"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "584a833ac8f13c245e87aced4be2011bea131e1f6ede5b1d6cf5168dcc2e1fdd"
+      "sha256": "6cdd9360384b803dc07e55f5db82c5c6f9546f8486a019f7f894c815a2fae104"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4185,7 +4185,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "72045efa7d9b29402940f30b997e85e22a48640858716b672c896b3350452ac4"
+      "sha256": "416e67bad39f34a347b39659b476127d3edd905e18aff713419d6da072a1dcf8"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4397,7 +4397,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/replay.md",
-      "sha256": "936d6b9623db8e390faff0ca1ce27c7f6b6abed9f0f239dae19d88057db5c5f5"
+      "sha256": "cf12512c91d192d99c5fab2834395ccc43af298a1cdf732bb2328c732474b74c"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/replay.py",
@@ -4414,6 +4414,22 @@
     {
       "path": "docs/small-evals/e20-livecodebench/reserve_answer.py",
       "sha256": "a248d7868dba67cad429b4747d69de40f7d07bf451f39b82a45b993787143a3d"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt09.md",
+      "sha256": "04bde82349b8ba632bb8f7f0e0ef005de8ea6f1f0e97b6719622fa8f6e10dbc8"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt09.py",
+      "sha256": "c7dec35bf866c5e82c51152fedc3feb081ffec9b9991193bd7bafbbc10aaead9"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt09.json",
+      "sha256": "2184798a97f08f2996d44d80edce2a7d2046596d13e82cc9bf229eb04a78d7d6"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/basalt09.csv",
+      "sha256": "b7becce20ee4dd45f940e5b953a0399f0a008e51d3b4065ba0ee65db6774e4f0"
     }
   ],
   "updates": [
@@ -5699,5 +5715,10 @@
     "sources": "docs/small-evals/e20-livecodebench/replay.json",
     "status": "The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts.",
     "transformation": "Exact text equality flags by test6 ordinal. No prompts, outputs, private logs or scores."
+  },
+  "e20_basalt09_2026_12_19": {
+    "sources": "docs/small-evals/e20-livecodebench/basalt09.json",
+    "status": "On six prompts, reproducible mode with swaps off and a fixed expert cache matched 24/24 restart comparisons at about 16% lower median decode speed than default scheduling.",
+    "transformation": "Local text group labels and timing by test6 ordinal. No prompts, outputs, private logs or scores."
   }
 }
