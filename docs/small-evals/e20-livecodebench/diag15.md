@@ -1,5 +1,7 @@
 # Qwen4 answer reserve diagnostic, December 18, 2026
 
+December 19 update. See the [later checkpoint and diagnostic](ab6.md). The counts below describe December 18.
+
 Reserving 8,192 tokens for the final answer recovered code on every retry. Only one of the 20 retries on previously truncated problems passed the tests.
 
 The [original paired evaluation](basalt-reasoning.md) remains paused after 175 Gemma and 98 Qwen generations in repetition one. On the same first 98 problems, Qwen exhausted the cap 28 times and Gemma twice. The remaining 777 generations are outstanding. There is no full comparison score. Keep this diagnostic separate from the original runs.

@@ -1,6 +1,8 @@
 # Same score, different solutions
 
-2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](basalt-reasoning.md). Smoke controls only. No protocol generations or scores yet.
+2026-12-19 - [Qwen4 diagnostic](ab6.md). The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score.
+
+2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](basalt-reasoning.md). Original protocol. See the December 19 update above.
 
 2026-12-17 - [Qwen4 35B A3B versus Gemma 4 E4B results](faceoff.md#results-december-17-2026): Gemma 4 E4B 78/175, Qwen4 35B A3B UD-IQ2_XXS 70/175 on the same 175 problems, one attempt each. Run with a different llama.cpp build from the table below.
 

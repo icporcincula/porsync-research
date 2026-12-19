@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "302eabf60e9a4bfd56291851ebabe150dffeba27b3f19db24c22b937243f5a56"
+      "sha256": "e6ad95e8c6f4c40089fd62131dff1b62fa849b47c3e3fb3dcc73ede6d38b1a98"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "26a53775db8775de75cd9891dc8830843ad236eb6eca33c728fdbb9bb0065868"
+      "sha256": "995f93a53affdd0c2a31e3d8d67d412b34f8b0dd063ae20ff1358d3e70962b1c"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4185,7 +4185,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "53afa016a2be00e8aa49f61d1670587139304073868a5ad92f5d61602e398e58"
+      "sha256": "2af5b3a141d1700eb29b26b885a6eb745d10c0ec1558c3731d5eb925c65c038f"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4217,7 +4217,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt-reasoning.md",
-      "sha256": "0f437d400eb8be52b3cbe52795689f5e65fb81e4b0574f0dba09ab5c38dbf79a"
+      "sha256": "9f07a34a2e412c7da45f8b6001ab11cbca1e969079f6c63a9e39dc12be4e2378"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/basalt_models.json",
@@ -4249,7 +4249,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/diag15.md",
-      "sha256": "2c0da14d4bfb2fca4178d46061bffb30be64b5055c289475b393e8f7110f5a72"
+      "sha256": "bbff3b10943a0236ace3b13920840bef2718242b25cdc9964d514e9aeb6d7ac3"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/diag15.py",
@@ -4370,6 +4370,30 @@
     {
       "path": "docs/small-evals/blind-prediction-2026-12-19/FOLLOWUP.md",
       "sha256": "ac26b4c5ffd7085c5cae67061ca6d887fb0674b422e76735a62a655518a1f2e3"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/ab6.md",
+      "sha256": "646539c1f90950702ab4c3928a0023a5ddcba5c05897772e6971dce92b7a9eb6"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/ab6.json",
+      "sha256": "0aac47716dfffbdbc66f33b393319ca5dd842f437feef3f37d9e49ab88f3cb34"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/ab6.csv",
+      "sha256": "1b9095d70733115cd791027bd94690978f669258842d059f9f7c664faaa0a3e3"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/ab6_repeat.csv",
+      "sha256": "a2fb9213afde1440cebd07481c24886d00ee274a9a178ae8758a0da71989626f"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/ab6.py",
+      "sha256": "12a29308449b7a6be58cb1c1f50b054afaa6933996c948d0fc3b6eff9f77f02e"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/paused488.csv",
+      "sha256": "a9c7c23c9db48e1ffdbffe0e6c3157a00d5015ce87b76ecd095f206bed6ef74b"
     }
   ],
   "updates": [
@@ -5645,5 +5669,10 @@
   "generated_case_pilot": {
     "provenance": "docs/small-evals/generated-case-pilot-2026-12-18/provenance.json",
     "transformation": "Reduced numeric rows and verdicts; private source hashes retained; raw material withheld."
+  },
+  "e20_ab6_2026_12_19": {
+    "sources": "docs/small-evals/e20-livecodebench/ab6.json",
+    "status": "The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score.",
+    "transformation": "File ordinals and reduced counts, timings, equality flags and diagnostic verdicts only. No paired study grades."
   }
 }
