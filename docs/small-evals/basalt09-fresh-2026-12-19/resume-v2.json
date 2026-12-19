@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-19",
+  "state": "inference_in_progress",
+  "planned_attempts": 1050,
+  "completed_at_snapshot": 1,
+  "scored": 0,
+  "quality_comparison_available": false,
+  "profile": {
+    "engine": "Basalt v0.9.0 Windows x64",
+    "gpu": "RTX 5060 Ti 16 GB",
+    "context": 40960,
+    "max_output": 32768,
+    "answer_reserve": 8192,
+    "reasoning_effort": "high",
+    "reasoning_budget_tokens": "omitted",
+    "reproducible": true,
+    "spec": 0,
+    "gemma": {
+      "total_experts": 3840,
+      "fixed_experts": 2700,
+      "homes_gpu_per_layer": 90,
+      "homes_ram_per_layer": 38,
+      "freeze_control": "diag-tier-frozen",
+      "omitted_inapplicable_flags": [
+        "adapt-swaps",
+        "peer-adapt-swaps"
+      ],
+      "kv": "fp16"
+    },
+    "qwen": {
+      "fixed_experts": 7000,
+      "adapt_swaps": 0,
+      "peer_adapt_swaps": 0,
+      "kv": "int8",
+      "ple_io": "direct",
+      "reference": "Prior scored six-problem fixed-profile pilot; no fresh Qwen responses yet"
+    }
+  },
+  "effective_gemma": {
+    "thinking_budget": 24576,
+    "answer_reserve": 8192,
+    "output_cap": 32768
+  },
+  "startup": {
+    "both_loaded_context": 40960,
+    "health_requires_loaded": true,
+    "technical_stop_archived": true,
+    "new_stops_binding": true
+  },
+  "last_saved_observation": {
+    "model": "gemma26",
+    "repeat": 1,
+    "ordinal": 1,
+    "completion_tokens": 2742,
+    "seconds": 34.40168760006782,
+    "code_present": true,
+    "finish": "stop"
+  },
+  "limitations": [
+    "In progress: no model-quality comparison or paired overlap yet",
+    "Gemma high selects thinking on, not a graded effort level",
+    "Different KV precision, placement controls and fixed expert capacities compare configured systems",
+    "Gemma sampled reproducibility not established",
+    "Same benchmark as prior stopped study and diagnostics, not unseen tasks"
+  ],
+  "prior_attempts_included": 0,
+  "review_gate": "Score/control first 175 each before repeat 2; agent health review required",
+  "source_sha256": {
+    "freeze-v2.json": "f1b90bd87c56e388d23791d2e725e73075e95d7968f79ff937d384b89945c0b6",
+    "run-v2.py": "cd9be439e554522b5dd6927521dca306c7b1e5e4d1b30e3902371ce2573ea9c8",
+    "protocol-v2.md": "3f3c10a1b1490f70a1d79e21e18239e7db34517d899f3dadaf94b3ef1f52eafc",
+    "preflight-v2.py": "ac6c1f5ffc5ebce74bffff272ac5739bb846744f4c53de28d35d1f3c2bd0ca4e",
+    "STOP.technical-startup-20261219.archived": "37ca49c65523c441dc722462b9ca490bb3c43dc3115a26bb68f1bb6dc703b65f"
+  },
+  "original_rejected_freeze_sha256": "2c870f15b317f0eb38ce643252235faae58423912bc95938cca61a4b5ddc2295",
+  "data_sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+  "model_sha256": {
+    "gemma26": "47b5c5a4fcabee663544a4a6b1f7551bfe780b4925b02b6f1cd0ff5ae8e2db9d",
+    "qwen4": "82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371"
+  },
+  "transformations": "Only selected counts, profiles and hashes; no prompts, problem IDs, candidates, replies, raw logs, private code, paths or weights."
+}

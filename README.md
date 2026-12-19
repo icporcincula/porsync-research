@@ -1,3 +1,5 @@
+2026-12-19 - [Fresh Basalt09 corrected profile](docs/small-evals/basalt09-fresh-2026-12-19/README.md): generation verified after authorized technical STOP archive; 1/1050 at snapshot, unscored. Gemma fixed 2700 experts, Qwen verified 7000. E39 follow-ups unchanged.
+
 2026-12-19 - [Fresh Basalt v0.9.0 comparison](docs/small-evals/basalt09-fresh-2026-12-19/README.md): paused at Gemma startup, unsupported swap flag and cache-unit correction; 0/1050 generations, no scores. Prior 488 attempts separate. E39 follow-ups unresolved.
 
 2026-12-19 - [Scored Qwen4 pilot on Basalt v0.9.0](docs/small-evals/e20-livecodebench/pilot09.md). Qwen4 returned code on all six selected prompts and passed three, including one of three prior truncations. One earlier pass was lost. Study stopped at 488/1,050. E39 follow-ups unchanged.

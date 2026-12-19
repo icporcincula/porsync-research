@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a7152d621bc1d2ff59efb05970e9d79d6f71ab1ee1936981882562720d85e8e3"
+      "sha256": "1fde3b03768be3c7b43fe1629dd820c7af3393dd6fe1b1c00aa2e25b28050cf7"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "35d040bd6a61e57433c7bf2d68ea59bc39c182ac532dc5d7fd1bfe201e1a95f7"
+      "sha256": "2fbf52c6c0914850becbbc09d35a25978fdd58327fe9575d7ed759a534a5d6a3"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "0babe0f926bbd86656f4200bde22bb21edbb3328583089f2f4659cbc8d801e02"
+      "sha256": "0d080a80e170c339c735c4a0b0ad897db2a6ce69a87a04ae2fe512bd97c8cacf"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4458,6 +4458,14 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze.py",
       "sha256": "e3adcca0500a733214eba24853942e9ed0d3290e19226c0a7d0795a96bed43ea"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
+      "sha256": "a7076e1257899b1bac026c3558f2c146767b533cd0dd2f48129ffa25fee3828b"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/check_resume.py",
+      "sha256": "ac6cc10b3f591ec683d04c619949adac4b121ec802f6e0e8138764dd6f952289"
     }
   ],
   "updates": [
@@ -5756,8 +5764,9 @@
   },
   "fresh_basalt09_2026_12_19": {
     "package": "docs/small-evals/basalt09-fresh-2026-12-19",
-    "status": "paused_startup_incompatibility",
+    "status": "inference_in_progress",
     "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
-    "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged."
+    "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
+    "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json"
   }
 }
