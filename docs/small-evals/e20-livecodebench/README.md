@@ -1,5 +1,7 @@
 # Same score, different solutions
 
+December 19 follow-up. [Answer reserve and replay](replay.md). The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts.
+
 2026-12-19 - [Qwen4 diagnostic](ab6.md). The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score.
 
 2026-12-17 · [Gemma 4 26B A4B versus Qwen4 35B A3B on Basalt, reasoning on: protocol](basalt-reasoning.md). Original protocol. See the December 19 update above.

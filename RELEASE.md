@@ -1,3 +1,5 @@
+2026-12-19 - [Qwen4 answer reserve and replay](docs/small-evals/e20-livecodebench/replay.md). The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts. Study stopped at 488/1,050. E39 follow-ups unchanged.
+
 2026-12-19 - [Qwen4 budget, drafting and cache diagnostic](docs/small-evals/e20-livecodebench/ab6.md). The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score. E39 follow-ups unchanged.
 
 2026-12-19 — [Blind prediction independent follow-up](docs/small-evals/blind-prediction-2026-12-19/FOLLOWUP.md): 36 completed; returned repairs 12/12 stock, 9/12 generated, 3/12 verified. Separate zero-start admission failure preserved. Offline owner audit; reduced evidence only. E39 unresolved.

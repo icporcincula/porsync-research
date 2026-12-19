@@ -1,5 +1,7 @@
 # Why Qwen4 ran out of room on LiveCodeBench
 
+December 19 follow-up. [Answer reserve and replay](replay.md). The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts.
+
 December 19, 2026. The [paired Basalt study](basalt-reasoning.md) stopped at 488 of 1,050 planned generations. Its scores remain unknown. We preserved every completed response. The new diagnostic below is separate.
 
 ## What happened in the original run

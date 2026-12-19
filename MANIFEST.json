@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "e6ad95e8c6f4c40089fd62131dff1b62fa849b47c3e3fb3dcc73ede6d38b1a98"
+      "sha256": "9d539c59fc6679f36ed1ac0d2d2a7fb1bbf22df4852b3d1b39f4b1c41bf34c41"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "995f93a53affdd0c2a31e3d8d67d412b34f8b0dd063ae20ff1358d3e70962b1c"
+      "sha256": "584a833ac8f13c245e87aced4be2011bea131e1f6ede5b1d6cf5168dcc2e1fdd"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4185,7 +4185,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/README.md",
-      "sha256": "2af5b3a141d1700eb29b26b885a6eb745d10c0ec1558c3731d5eb925c65c038f"
+      "sha256": "72045efa7d9b29402940f30b997e85e22a48640858716b672c896b3350452ac4"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/sources.json",
@@ -4373,7 +4373,7 @@
     },
     {
       "path": "docs/small-evals/e20-livecodebench/ab6.md",
-      "sha256": "646539c1f90950702ab4c3928a0023a5ddcba5c05897772e6971dce92b7a9eb6"
+      "sha256": "4910c6abaa2ba60de175e77d662a0c45977474fcf21caa77c052b291695b80da"
     },
     {
       "path": "docs/small-evals/e20-livecodebench/ab6.json",
@@ -4394,6 +4394,26 @@
     {
       "path": "docs/small-evals/e20-livecodebench/paused488.csv",
       "sha256": "a9c7c23c9db48e1ffdbffe0e6c3157a00d5015ce87b76ecd095f206bed6ef74b"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/replay.md",
+      "sha256": "936d6b9623db8e390faff0ca1ce27c7f6b6abed9f0f239dae19d88057db5c5f5"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/replay.py",
+      "sha256": "6d54dacdad26b128044b7cdb023a4e7c219f35cbbb6437d8fbdb5587334c19f7"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/replay.json",
+      "sha256": "834fbac0eb155d65843304b5971b2df7b85c830ac67a1c7359defbc87af1221e"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/replay.csv",
+      "sha256": "04d37b07faee98ebcb56d029d60612880a10bbe29ef527e6e9a04fb01c558a52"
+    },
+    {
+      "path": "docs/small-evals/e20-livecodebench/reserve_answer.py",
+      "sha256": "a248d7868dba67cad429b4747d69de40f7d07bf451f39b82a45b993787143a3d"
     }
   ],
   "updates": [
@@ -5674,5 +5694,10 @@
     "sources": "docs/small-evals/e20-livecodebench/ab6.json",
     "status": "The paired run stopped at 488/1,050. Qwen returned no code on 94/313 attempts. Six selected problems tested separately. No full comparison score.",
     "transformation": "File ordinals and reduced counts, timings, equality flags and diagnostic verdicts only. No paired study grades."
+  },
+  "e20_replay_2026_12_19": {
+    "sources": "docs/small-evals/e20-livecodebench/replay.json",
+    "status": "The 8,192-token answer reserve was verified. With reproducible mode and expert swaps disabled, all 12 short repeat pairs and 18 restart comparisons matched across six prompts.",
+    "transformation": "Exact text equality flags by test6 ordinal. No prompts, outputs, private logs or scores."
   }
 }
