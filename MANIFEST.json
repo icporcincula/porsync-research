@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "ac7510c1f91a727ca1a5f9bad684fa116e508e66bf44a97155187344a4b39c21"
+      "sha256": "aa7a3572623319802a359ca61ccac43a7fa43b1e5f00d22ad5231ceafb34137d"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "89db09109cd86048f0b92b980b047c7f3bc95a09f8c28d05657aee5710b9acd0"
+      "sha256": "74da3fc00956cd06e3879e55b773fc893ef5b58bb3dca2c29a44a7f7d8381437"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "6c90fbe8f6d1ffb7e556d570260b3d4877d75ad62d64a1ce0b056923d8203370"
+      "sha256": "8c6d61cafdfcd9df5ef0c4a3c6a3dd575854d1aef4d171e75ad8dfe978eb7827"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4469,15 +4469,15 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/rows.csv",
-      "sha256": "c69943bc395a5d50223ad1b365411ec7f6cc299b3b713e1b9fc02c2ea53a4aa5"
+      "sha256": "d0fd202a76153bed2a3e6cd3ed1a596a72755ffe7137a6e2b54a533ad7f01ca3"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/summary.json",
-      "sha256": "23628df47b759fec4dbb0596dc67336003031e0a64ab41dd37e212bb6c85fc8d"
+      "sha256": "623fa73e9feb791129e70392377ec11e14fcb1d1d66b4081f0bc2a488149e20f"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/provenance.json",
-      "sha256": "c122cdab78dc46453e986ae6ba4cfcc9decce5893b8bcec0ee2e86257ef09360"
+      "sha256": "98070019e4f26cb8fc13bd0f592871b7a443736e925d002a68683dca725f6610"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
@@ -4485,7 +4485,11 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_progress.py",
-      "sha256": "73937a951659d279f916cb28ab52ef069aaae506af38358a4ec419200129ed55"
+      "sha256": "7a61ee1de00a4ba65745ecc1951da8212f1b1abd7094aa285716e4c20ccff83c"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/stop-review-20261220.json",
+      "sha256": "995ce390aca703b63f05cf9b2678f41aa2c5e01269c69a5f1ac599167881f5c2"
     }
   ],
   "updates": [
@@ -5784,10 +5788,11 @@
   },
   "fresh_basalt09_2026_12_19": {
     "package": "docs/small-evals/basalt09-fresh-2026-12-19",
-    "status": "inference_in_progress",
+    "status": "paused_new_stop_175_unscored",
     "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
     "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
-    "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json"
+    "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
+    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/stop-review-20261220.json"
   }
 }

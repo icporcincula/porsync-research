@@ -1,6 +1,20 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: 20 December 2026, 04:20 Shanghai snapshot
+## Current: 20 December 2026, new STOP
+
+20 December 2026, 05:07 Shanghai review: **paused at 175/1,050 saved generations, zero scored**, all Gemma repeat 1. Qwen has not started. At 04:49:07 the driver raised `AssertionError: scoring/inference overlap` before creating the first Docker control score. The new STOP remains binding; no restart, driver repair or repeat approval was applied. The existing one-time follow-up is disabled. There is no ETA while paused.
+
+The queue, recorded server and engine PIDs have exited. No Basalt engine, queue, listening service on port 8198, running Docker container or ambiguous inflight file was present at review. The guard checked all Basalt processes after terminating and waiting for the owned server, but did not record the offending engine identity. Delayed child teardown is plausible, not established. Later process absence does not invalidate the earlier guard observation. New user authorization is required before resuming.
+
+All 175 saved outputs contain final text and extracted code; drafting is zero throughout. Four length finishes (96, 106, 107, 110) have nonempty final text; three fail syntax parsing. The other syntax failure is ordinal 87, which finished with stop. These are the same four failures as the earlier snapshot. Host inspection used ast.parse only; no candidate was executed. Accuracy, paired overlap and the 350-attempt review remain pending; summary passed=0 with scored=0 is not zero accuracy.
+
+Gemma request-wall completion median 77.9683 tokens/s; server decode median 78.1 tokens/s; summed request wall time 8.171703 hours. These exclude loading/scoring and are not a model comparison. Device-wide sampled GPU peak 13,480 MiB, minimum free host RAM 7,444,013,056 bytes, owned RSS peak 8,364,044,288 bytes; 15-second samples can miss maxima. Effective thinking budget 24,576 with 13 wrap messages; reasoning usage reaches 24,577 including the wrap token. Answer reserve and nonempty final text do not establish completed code. No server error was observed; queue stderr contains the scoring-boundary assertion traceback (571 bytes).
+
+Frozen sources, old STOP and all old raw archive hashes verified unchanged. No old attempts included. Gemma fixed2700/diag-tier-frozen and Qwen reproducible7000/swaps0/drafting0 profiles remain frozen, context40960/output32768/reserve8192, high, reasoning_budget_tokens omitted. Qwen has no fresh generation measurements. Previously exposed benchmark and differing configured systems limit interpretation; no sampled Gemma replay, unseen-task or engine-version causal claim. E39 follow-ups unresolved. No site, social, PR or E80 action.
+
+[Current stop review](stop-review-20261220.json), [reduced rows](rows.csv), [summary](summary.json), [provenance](provenance.json), [offline checker](analyze_progress.py). Historical startup, resume and 162-attempt observation records remain unchanged; rows/summary/provenance now describe 175. Selected scalar metrics, ordinals and hashes only; benchmark text, IDs, code, replies, raw logs, weights and private scripts withheld. Public reproduction covers reduced accounting, not regeneration or scoring.
+
+## Historical progress: 20 December 2026, 04:20 Shanghai snapshot
 
 **162/1,050 saved generations, zero scored**, all from Gemma repeat 1. Qwen has not started. All saved outputs contain extracted code; all report zero draft tokens. Four finish with length and nonempty final text. Syntax-only parsing fails on four outputs: three length and one stop. This is delivery accounting, not accuracy. No candidate was executed outside the isolated Docker judge. First-pair accuracy, overlap and repeat approval remain pending at the 350-attempt review gate.
 

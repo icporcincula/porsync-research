@@ -1,0 +1,78 @@
+{
+  "snapshot_local": "2026-12-20T05:06:49.325609+08:00",
+  "state": "paused_new_stop",
+  "attempts": 175,
+  "scored": 0,
+  "quality_comparison_available": false,
+  "stop_reason": "AssertionError: scoring/inference overlap",
+  "stop_local": "2026-12-20T04:49:07+08:00",
+  "diagnosis": "The global Basalt-process assertion fired after owned-server taskkill and wait. It did not record the engine identity at failure. Delayed child teardown is plausible, not established; later process absence does not disprove the guard observation.",
+  "queue_server_engine_absent_at_review": true,
+  "port_unbound_at_review": true,
+  "running_docker_containers": 0,
+  "ambiguous_inflight": 0,
+  "driver_unchanged": true,
+  "frozen_sources_verified": true,
+  "old_stop_and_old_raw_hashes_verified": true,
+  "new_stop_present": true,
+  "approval_for_repeats_written": false,
+  "review_gate": 350,
+  "followup_enabled": false,
+  "prior_attempts_included": 0,
+  "syntax_parse_failures": [
+    {
+      "ordinal": 87,
+      "finish": "stop",
+      "exception": "SyntaxError"
+    },
+    {
+      "ordinal": 96,
+      "finish": "length",
+      "exception": "SyntaxError"
+    },
+    {
+      "ordinal": 106,
+      "finish": "length",
+      "exception": "SyntaxError"
+    },
+    {
+      "ordinal": 107,
+      "finish": "length",
+      "exception": "SyntaxError"
+    }
+  ],
+  "syntax_method": "ast.parse only; no candidate execution on host",
+  "length_ordinals": [
+    96,
+    106,
+    107,
+    110
+  ],
+  "length_with_final": 4,
+  "length_empty_final": 0,
+  "draft_tokens_all_zero": true,
+  "server_errors_observed": 0,
+  "queue_stderr_bytes": 571,
+  "thinking_budget": 24576,
+  "budget_wrap_log_lines": 13,
+  "median_server_decode_tokens_s": 78.1,
+  "mean_request_seconds": 168.10362828685768,
+  "max_reasoning_tokens": 24577,
+  "selected_private_source_sha256": {
+    "stop": "4f526325de1c7043228212bee785f60f9410b61c39aafab90f1b280b9796f2d2",
+    "queue_log": "bbab2c1577e862e1076edb125a54b107b34361b2b5d5a19b41de06b59e74251f",
+    "queue_stderr": "12de119389970c2b31e286d9ae6443a17a196d2ecdd502cad0c804ceeee3d5f7",
+    "status": "dba2b772fd7958460a6cb4430be364c19cb3b33667baac002694448fd9d64584",
+    "memory": "cf16c369d476551dd08b9eb8ab56ef06e406cc0073dcdf448e5d070348d3101e",
+    "server_log": "7f96970918a5353e5615f0b75ded1b2429e43bca51a2bdd9720e4946f51a6b59",
+    "engine_log": "a1e307885e80db8f767c38d4aabbfb28f6f0a35220024fb13d958dd396c7b032"
+  },
+  "limitations": [
+    "175 Gemma repeat-1 generations only; Qwen not started; no controls or candidates scored; no accuracy or paired overlap",
+    "Four length finishes have final text but completeness is not established; syntax parsing is not correctness",
+    "Usage can include reasoning wrap token; answer reserve does not guarantee completed code",
+    "GPU usage device-wide and memory peaks sampled every 15 seconds",
+    "Same previously exposed benchmark; configured systems differ; no isolated engine-version causal or unseen-task claim",
+    "New STOP requires renewed user authorization before any restart; no repair or approval applied; E39 follow-ups unresolved"
+  ]
+}
