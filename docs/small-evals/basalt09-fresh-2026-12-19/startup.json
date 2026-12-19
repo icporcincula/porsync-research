@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-19",
+  "state": "paused_startup_incompatibility",
+  "planned_problems": 175,
+  "planned_repeats": 3,
+  "planned_models": 2,
+  "completed_generations": 0,
+  "scored_generations": 0,
+  "quality_comparison_available": false,
+  "engine": "Basalt v0.9.0 Windows x64",
+  "gpu": "RTX 5060 Ti 16 GB",
+  "preflight_gpu_used_mib": 469,
+  "preflight_free_ram_kib": 17684452,
+  "failure": "Gemma engine rejects --adapt-swaps; no model passed startup checks",
+  "reserve_verification": {
+    "qwen": "Prior separate six-prompt pilot only: 24560 thinking tokens; not fresh-run evidence",
+    "gemma": "Unverified; no response"
+  },
+  "config": {
+    "context": 40960,
+    "max_output": 32768,
+    "answer_room": 8192,
+    "reasoning_effort": "high",
+    "reasoning_budget_tokens": "omitted",
+    "max_running": 1,
+    "spec": 0,
+    "reproducible": true,
+    "requested_adapt_swaps": 0,
+    "requested_peer_adapt_swaps": 0,
+    "proposed_cache": {
+      "gemma": 6000,
+      "qwen": 7000
+    },
+    "cache_units": "expert blobs, not MiB; original freeze prose was wrong",
+    "validity": "Rejected startup; Gemma cache proposal not validated and exceeds 30*128 expert count. Do not reuse as a valid profile."
+  },
+  "previous_study": {
+    "kept_stopped": true,
+    "completed_attempts": 488,
+    "included_in_fresh_results": 0
+  },
+  "next_steps": [
+    "Validate model-specific Gemma flags without generation; establish fixed expert placement/cache controls and reproducibility limits",
+    "Correct cache units and choose a supported Gemma count; preserve rejected freeze and create a versioned replacement",
+    "Obtain user authorization to resume this paused run; verify effective budgets from each model response",
+    "Score first 175 for each model, review health, then conditionally complete remaining repeats"
+  ],
+  "automation": "No restart or ETA follow-up scheduled because run paused before generation",
+  "source_sha256": {
+    "frozen_protocol": "85724e7370941dd51d7ccf0beb681fdfd1d4e9eb94d75005a2d444561a627f3f",
+    "frozen_driver": "2a241343eec28ee083d4c231ffdfa2bedf5583062ae0807ae033f6e62aa790ce",
+    "freeze": "2c870f15b317f0eb38ce643252235faae58423912bc95938cca61a4b5ddc2295",
+    "server_log": "c916c51011747ed41d97d5c8f17d1ccf23347ada5b8d193b001b738bd3a57165",
+    "queue_log": "821bf015a49c848a28cc4e08b1f86bb586abd08b976e72f8753bc42cd3018ae2",
+    "gemma_model_help": "6937762e3ce2e9836381fdbecd33ab63a75e5a2bd53ab289a4ee9667babf16f6"
+  },
+  "model_sha256": {
+    "gemma26": "47b5c5a4fcabee663544a4a6b1f7551bfe780b4925b02b6f1cd0ff5ae8e2db9d",
+    "qwen4": "82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371"
+  },
+  "data_sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+  "old_raw_sha256": [
+    "c79e2d6683530a5b2a4de91a6677b626f238831060021d497bbdb0c6190f7f79",
+    "0533adce941376f26766317a0caeecd8c4767a2e79e7c1eb53dfb60b102fceb1",
+    "99365c26eb6a354a9105544d45d431b21efba0fc604005ae8401d5565637fa00"
+  ],
+  "transformations": "Selected counts/configuration, generalized error and original SHA-256 only. Private paths, PID, prompts, question IDs, benchmark text, candidates, replies, raw logs, weights and private implementation excluded."
+}

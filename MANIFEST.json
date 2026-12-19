@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "977f038f4afce000a24e1666f11889a2476a882e8b5518361a259f21c268c528"
+      "sha256": "a7152d621bc1d2ff59efb05970e9d79d6f71ab1ee1936981882562720d85e8e3"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "5d63558d28371aa13ddd20c0ccba4e32880f4a3580771aa84303bea71027046b"
+      "sha256": "35d040bd6a61e57433c7bf2d68ea59bc39c182ac532dc5d7fd1bfe201e1a95f7"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4446,6 +4446,18 @@
     {
       "path": "docs/small-evals/e20-livecodebench/pilot09.csv",
       "sha256": "b3ede665696b78e04e8e19759bce6a655e9e26bdfbe2c5bda9c6703865c6322d"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
+      "sha256": "0babe0f926bbd86656f4200bde22bb21edbb3328583089f2f4659cbc8d801e02"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
+      "sha256": "45e3c72e06abe361b819829c3780fce3884df2a8064c6d6b7b0b98b59b9b909d"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze.py",
+      "sha256": "e3adcca0500a733214eba24853942e9ed0d3290e19226c0a7d0795a96bed43ea"
     }
   ],
   "updates": [
@@ -5741,5 +5753,11 @@
     "sources": "docs/small-evals/e20-livecodebench/pilot09.json",
     "status": "Qwen4 returned code on all six selected prompts and passed three, including one of three prior truncations. One earlier pass was lost.",
     "transformation": "Delivery, timing and verdicts for six selected test6 ordinals. No prompts, outputs, private logs or paired-study grades."
+  },
+  "fresh_basalt09_2026_12_19": {
+    "package": "docs/small-evals/basalt09-fresh-2026-12-19",
+    "status": "paused_startup_incompatibility",
+    "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
+    "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged."
   }
 }
