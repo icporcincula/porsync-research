@@ -1,0 +1,23 @@
+{
+  "truncation_caveat": "Length with empty final vs nonempty final are observable proxies; inspect budget-wrap logs before attributing thinking vs answer truncation.",
+  "status": "partial",
+  "attempts": 162,
+  "blocks": {
+    "gemma26_r1": {
+      "n": 162,
+      "scored": 0,
+      "passed": 0,
+      "missing_code": 0,
+      "length": 4,
+      "wall_hours": 7.683661666666667,
+      "median_wall_tokens_s": 77.73735
+    }
+  },
+  "sampled_memory": {
+    "gemma26": {
+      "peak_gpu_mib": 13480.0,
+      "min_free_ram_bytes": 7444013056,
+      "peak_owned_rss_bytes": 8364044288
+    }
+  }
+}

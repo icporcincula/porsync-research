@@ -1,3 +1,5 @@
+2026-12-20 - [Fresh Basalt09 progress](docs/small-evals/basalt09-fresh-2026-12-19/README.md): 162/1050 saved, zero scored; Gemma only, four capped outputs, four syntax failures. First-pair review pending; no comparison claim. E39 follow-ups unresolved.
+
 2026-12-19 - [Fresh Basalt09 corrected profile](docs/small-evals/basalt09-fresh-2026-12-19/README.md): generation verified after authorized technical STOP archive; 1/1050 at snapshot, unscored. Gemma fixed 2700 experts, Qwen verified 7000. E39 follow-ups unchanged.
 
 2026-12-19 - [Fresh Basalt v0.9.0 comparison](docs/small-evals/basalt09-fresh-2026-12-19/README.md): paused at Gemma startup, unsupported swap flag and cache-unit correction; 0/1050 generations, no scores. Prior 488 attempts separate. E39 follow-ups unresolved.

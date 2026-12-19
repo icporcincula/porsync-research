@@ -1,0 +1,47 @@
+{
+  "snapshot_local": "2026-12-20T04:20:00+08:00",
+  "state": "inference_in_progress",
+  "attempts": 162,
+  "scored": 0,
+  "quality_comparison_available": false,
+  "syntax_parse_failed_ordinals": [
+    87,
+    96,
+    106,
+    107
+  ],
+  "syntax_method": "ast.parse only; candidates never executed on host",
+  "draft_tokens_all_zero": true,
+  "server_errors_observed": 0,
+  "queue_stderr_bytes": 0,
+  "thinking_budget": 24576,
+  "observed_reasoning_wrap_tokens": 24577,
+  "wrap_caveat": "Usage can include the wrap token; reserve is not a guarantee that a final answer completes.",
+  "length_with_final": 4,
+  "length_empty_final": 0,
+  "budget_wrap_log_lines": 13,
+  "median_server_decode_tokens_s": 77.95,
+  "mean_request_seconds": 170.74803703703702,
+  "old_stop_and_old_raw_hashes_verified": true,
+  "frozen_sources_verified": true,
+  "new_stop_present": false,
+  "prior_attempts_included": 0,
+  "approval_for_repeats_written": false,
+  "review_gate": 350,
+  "startup_allocations": {
+    "expert_vram_gib": 8.41,
+    "projection_head_vram_gib": 2.24,
+    "expert_ram_gib": 3.65,
+    "embedding_ram_gib": 1.38,
+    "kv": "fp16"
+  },
+  "limitations": [
+    "Partial Gemma repeat 1 only; Qwen has not started; no paired accuracy or overlap",
+    "Unscored passed=0 in summary means zero observed scored passes, not zero accuracy",
+    "Memory peaks sampled every 15 seconds, not continuous peaks; GPU figure is device-wide",
+    "Four syntax failures include three capped outputs and one stop output; no causal attribution",
+    "Same benchmark previously exposed in diagnostics; configured systems differ",
+    "No sampled Gemma replay verification; high selects thinking on",
+    "Historical startup.json and resume-v2.json remain immutable dated snapshots"
+  ]
+}

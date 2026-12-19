@@ -1,4 +1,16 @@
-# Corrected fresh Basalt09 run: generation verified
+# Corrected fresh Basalt09 run: partial progress
+
+## Current: 20 December 2026, 04:20 Shanghai snapshot
+
+**162/1,050 saved generations, zero scored**, all from Gemma repeat 1. Qwen has not started. All saved outputs contain extracted code; all report zero draft tokens. Four finish with length and nonempty final text. Syntax-only parsing fails on four outputs: three length and one stop. This is delivery accounting, not accuracy. No candidate was executed outside the isolated Docker judge. First-pair accuracy, overlap and repeat approval remain pending at the 350-attempt review gate.
+
+Median completion tokens per request wall second: 77.73735; sampled device GPU peak 13,480 MiB; minimum free host RAM 7,444,013,056 bytes; peak owned process RSS 8,364,044,288 bytes. Peaks are 15-second samples and GPU usage is device-wide. These are partial Gemma observations, not a speed or memory comparison. The server reports effective thinking budget 24,576; 13 budget-wrap lines were observed. Usage can count a wrap token (24,577 reasoning tokens). A reserve does not guarantee complete final code; nonempty final text is not proof of no truncation.
+
+Frozen sources, prior archive hashes and old STOP verified unchanged. One existing queue and its server were verified; no new STOP, queue stderr or server error observed. The four syntax failures remain gate-review findings. No repeat approval is created from unscored data. New STOP always overrides continuation.
+
+[Reduced rows](rows.csv), [partial summary](summary.json), [progress observations](progress-20261220.json), [source hashes and transformations](provenance.json), and [offline arithmetic checker](analyze_progress.py) contain selected numeric ordinal accounting only. Summary passed=0 with scored=0 is not a zero-accuracy result. Original startup and one-response correction records below remain historical snapshots. Public reproduction is limited to reduced accounting; benchmark text, IDs, candidates, replies, raw logs, weights and private driver/reducer remain excluded. No engine-version causal or unseen-task claim. E39 follow-ups unresolved.
+
+## Historical correction snapshot: 19 December
 
 19 December 2026. The user authorized repair and continuation after the zero-generation technical startup failure. The original [startup record](startup.json) and rejected freeze hash remain historical evidence. Only the unchanged technical STOP was archived; any new STOP remains binding. The old 488-attempt archive stays excluded and stopped.
 
