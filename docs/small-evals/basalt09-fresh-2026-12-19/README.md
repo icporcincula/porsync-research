@@ -1,6 +1,18 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: repeat2 recovery and interruptions
+## Current: Qwen repeat2 scored
+
+At22:21 Shanghai on20December, **536/1,050 saved, 525 scored**. Qwen repeat2 completed generation21:56 and pinned-Docker scoring21:57: **108/175 (61.71%)**, easy40/43, medium38/52, hard30/80. Its exact Docker control matched. All175 saved requests, seeds, frozen extraction and score joins were checked; all finish stop, have nonempty finals and draft0. Empty extractions65/100/105 remain unchanged and all failed. No repair, exclusion, new model call or repeated completed scoring occurred during this review. The same driver is generating Gemma repeat2; first350 gate/checkpoints and frozen/amended sources remain byte-identical.
+
+Saved Q2 requests total23,843.642seconds (6.623h),2,063,488completion tokens; median completion tokens/request wall second84.30 versus median server decode85.7tokens/s. These exclude discarded partial work and deployment interruptions. The [numeric summary](qwen-repeat2-scored175.json) separately reports first-BEGIN-to-last-END elapsed time and each observed pause-to-resumed-request gap; these include recovery/loading and are not exact availability measurements. Prior RAM/HTTP500 and user reboot recoveries remain part of the record; no saved interrupted answers, same seeds under explicit authorization, discarded token cost unquantified.
+
+Q2 sampled GPU peak15,206MiB, owned RSS peak15,757,012,992bytes, minimum free RAM1,489,756,160bytes (~1.39GiB);15-second samples can miss peaks. Engine2GiB and driver1GiB45s guards remain active. The58 thinking-wrap events include interrupted requests, so they are not a count of completed outputs. Effective thinking budget24,560, reported reasoning maximum24,576 reflects wrap accounting. Nonempty finals and stop finish do not prove complete answers.
+
+No final1050 comparison or winner: only three of six blocks are scored. The frozen final analysis remains per-repeat/difficulty pass@1 and mean across three repeats,175-problem cluster bootstrap and paired within-problem permutation (10,000 each, seed1), secondary exact McNemar per repeat, overlap>=1 and>=2. Repeats of the same problem are not independent observations. Code/final/truncation, wall/decode, memory, interruptions and exclusion limits remain mandatory. Benchmark previously exposed; configured systems differ, no isolated version-causal or unseen-task claim. E39 unresolved; E80 stopped.
+
+First-repeat same-ordinal duration proxy: Gemma2 remaining~7.79h at22:21, around06:10Dec21 plus scoring; remaining generation~22.58h, broadlyDec21evening/Dec22early plus scoring, uncertain repeat lengths. One existing one-time Sol followup reused/bound for06:30Shanghai Dec21 (22:30UTC Dec20). New STOP/pause/anomaly remains binding, no automatic restart/archive. [175 scored ordinal rows](qwen-repeat2-scored175.csv), [provenance](qwen-repeat2-scored175-provenance.json), [offline checker](analyze_qwen_repeat2.py).
+
+## Historical: repeat2 recovery and interruptions
 
 At 21:02 Shanghai on 20 December, **490/1,050 saved, 350 scored**; Qwen repeat2 ordinal141 was active. The existing post-reboot driver and server/engine identities were verified. All first350 outputs/scores, both interruption checkpoints, frozen sources and old488/STOP remained byte-identical. No request, completed score or active driver was relaunched during this review.
 

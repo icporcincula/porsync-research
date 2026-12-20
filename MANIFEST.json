@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "611c1fe37ab39a3cf7d72c2e4824940a18d9c9deece4311dfbf9d843f5fc0d33"
+      "sha256": "94f237844d648bb5e3c36f73948a53cd2960c2da72f0e360cc8fba31c39a3071"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "ea034607e8549a23464ab19579cba73f5e443ed2c9d2781d05167da82d31219a"
+      "sha256": "1ef330293949a2a5f4989f8886dc9a6533c8b19a71bcf76afc4f87e2e37b8001"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "e950632900f6be0575461954497b4c5c368d3ac0f36116a7450f637de6cc6cc6"
+      "sha256": "a9bffbd69fa766075803e8fc927d19a45c9a53e7c81f001dcb74d88c10eac2b4"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4542,6 +4542,22 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_repeat2_progress140.py",
       "sha256": "4fb421cd1f9b3852415fb42917a5458117af956ec21c01253bf4c41ef9dd69bf"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
+      "sha256": "d25fb1a028b6648450690a8f19d46567dc2888638da2171a4c743f6fea99f49f"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.csv",
+      "sha256": "c974da146f025fc66f14e2f388c84572f77553a344e3b41e731781979441e18a"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175-provenance.json",
+      "sha256": "810c798cb955e9280c9e10cf1270e14e0c8b78bab0dfd39355cccead0bb15937"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_qwen_repeat2.py",
+      "sha256": "4fbf4237640e477ef7ed208f072062225d8d2d7c3be2a0e88fb09ae56232d3cb"
     }
   ],
   "updates": [
@@ -5845,8 +5861,9 @@
     "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
     "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
-    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/paired350-review.json",
+    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
     "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
-    "interruption_recovery": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json"
+    "interruption_recovery": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json",
+    "qwen_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json"
   }
 }

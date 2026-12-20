@@ -1,0 +1,100 @@
+{
+  "checked_at": "2026-12-20T22:21:43.901494+08:00",
+  "counts": {
+    "gemma26_r1": 175,
+    "gemma26_r2": 11,
+    "qwen4_r1": 175,
+    "qwen4_r2": 175
+  },
+  "total_saved": 536,
+  "scored": 525,
+  "passed": 108,
+  "difficulty": {
+    "easy": {
+      "n": 43,
+      "passed": 40
+    },
+    "hard": {
+      "n": 80,
+      "passed": 30
+    },
+    "medium": {
+      "n": 52,
+      "passed": 38
+    }
+  },
+  "missing_code_ordinals": [
+    65,
+    100,
+    105
+  ],
+  "syntax_failures": [],
+  "finish_counts": {
+    "stop": 175
+  },
+  "final_missing": 0,
+  "completed_request_seconds": 23843.64150550054,
+  "completed_request_tokens": 2063488,
+  "median_wall_tokens_s": 84.29816847892162,
+  "median_decode_tokens_s": 85.7,
+  "reasoning_tokens_total": 1942547,
+  "reasoning_tokens_max": 24576,
+  "sampled_min_free_ram_bytes": 1489756160,
+  "sampled_peak_gpu_mib": 15206.0,
+  "sampled_peak_owned_rss_bytes": 15757012992,
+  "thinking_budget": 24560,
+  "wrap_events_including_interrupted_requests": 58,
+  "checkpoint350_unchanged": true,
+  "interruption_checkpoints_verified": {
+    "ram-stop-20261220T173408": true,
+    "reboot-stop-20261220T184609": true
+  },
+  "frozen_sources_unchanged": true,
+  "old488_and_stop_unchanged": true,
+  "no_fresh_stop": true,
+  "control_matches": true,
+  "remaining_generation_proxy_hours": 22.57861991552759,
+  "gemma2_suffix_proxy_hours": 7.788965246833363,
+  "status": "partial_525_scored_qwen_repeat2_complete",
+  "final1050_complete": false,
+  "pass_at_1": 0.6171428571428571,
+  "extraction": "Three nonempty finals yield empty frozen extraction at ordinals65/100/105. Retained unchanged, all failed scoring; no repairs, exclusions or rescoring. Syntax-only parsing empty code succeeds.",
+  "throughput_scope": "Saved completed requests only; excludes discarded partial work, pauses/reboot/startup/scoring. Not uninterrupted deployment throughput. Interrupted token totals and wasted-work cost unquantified.",
+  "wrap_caveat": "58 wrap log events across three Q2 server lifetimes include interrupted requests; not a count of completed outputs. All175 finish stop and have nonempty finals, neither proves complete answers. Effective thinking budget24560, maximum reported reasoning24576 includes wrap accounting.",
+  "interruptions": [
+    {
+      "local_time": "2026-12-20T17:34:08+08:00",
+      "ordinal": 97,
+      "reason": "engine RAM guard HTTP500",
+      "saved_answers": 0
+    },
+    {
+      "local_time": "2026-12-20T18:46:09+08:00",
+      "ordinal": 100,
+      "reason": "user pause for reboot",
+      "saved_answers": 0
+    }
+  ],
+  "recovery": "Both manually reconciled, same seeds, explicit user authorization; original STOP/inflight/checkpoints retained. No new restart during this review.",
+  "limits": "Three of six blocks scored; no final three-repeat comparison or winner. Previously exposed benchmark, configured systems differ; no isolated engine-version causal or unseen-task claim. Memory15s samples may miss peaks. E39 unresolved, E80 stopped.",
+  "guards": "Engine2048MiB RAM guard; driver1GiB45s; shutdown wait90s fails closed; unchanged.",
+  "followup": "Exactly one existing one-time task reused, current Sol thread, next2026-12-20T22:30Z (06:30Shanghai Dec21). No duplicate or recurring watcher.",
+  "generation_elapsed_seconds": 28280.0,
+  "generation_first_begin_local": "2026-12-20T14:05:18+08:00",
+  "generation_last_end_local": "2026-12-20T21:56:38+08:00",
+  "observed_pause_to_resumed_request_gaps": [
+    {
+      "ordinal": 97,
+      "pause_local": "2026-12-20T17:34:08+08:00",
+      "next_begin_local": "2026-12-20T18:29:17+08:00",
+      "gap_seconds": 3309.0
+    },
+    {
+      "ordinal": 100,
+      "pause_local": "2026-12-20T18:46:09+08:00",
+      "next_begin_local": "2026-12-20T18:57:59+08:00",
+      "gap_seconds": 710.0
+    }
+  ],
+  "elapsed_caveat": "First BEGIN to last END includes discarded work, pause/reboot/startup and request gaps; separate pause-to-next-BEGIN gaps include recovery and loading, not a precise availability measurement. Neither is completed-request throughput."
+}
