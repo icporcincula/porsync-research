@@ -5877,7 +5877,7 @@
     "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
     "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
-    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
+    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175.json",
     "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
     "interruption_recovery": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json",
     "qwen_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
