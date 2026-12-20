@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-12-21T06:31:13.022359+08:00",
+  "counts": {
+    "gemma26_r1": 175,
+    "gemma26_r2": 175,
+    "gemma26_r3": 10,
+    "qwen4_r1": 175,
+    "qwen4_r2": 175
+  },
+  "total_saved": 710,
+  "scored": 700,
+  "passed": 138,
+  "difficulty": {
+    "easy": {
+      "n": 43,
+      "passed": 43
+    },
+    "hard": {
+      "n": 80,
+      "passed": 48
+    },
+    "medium": {
+      "n": 52,
+      "passed": 47
+    }
+  },
+  "missing_code_ordinals": [],
+  "syntax_failures": [
+    106
+  ],
+  "finish_counts": {
+    "stop": 173,
+    "length": 2
+  },
+  "final_missing": 0,
+  "completed_request_seconds": 29474.075661699968,
+  "completed_request_tokens": 2236554,
+  "median_wall_tokens_s": 78.53240336045931,
+  "median_decode_tokens_s": 78.7,
+  "reasoning_tokens_total": 2032350,
+  "reasoning_tokens_max": 24577,
+  "sampled_min_free_ram_bytes": 16200441856,
+  "sampled_peak_gpu_mib": 13453.0,
+  "sampled_peak_owned_rss_bytes": 8365178880,
+  "thinking_budget": 24576,
+  "wrap_events_including_interrupted_requests": 15,
+  "checkpoint350_unchanged": true,
+  "interruption_checkpoints_verified": {
+    "ram-stop-20261220T173408": true,
+    "reboot-stop-20261220T184609": true
+  },
+  "frozen_sources_unchanged": true,
+  "old488_and_stop_unchanged": true,
+  "no_fresh_stop": true,
+  "control_matches": true,
+  "remaining_generation_proxy_hours": 14.455661307722007,
+  "gemma3_suffix_proxy_hours": 7.837710791861141,
+  "status": "partial_700_scored_gemma_repeat2_complete",
+  "final1050_complete": false,
+  "pass_at_1": 0.7885714285714286,
+  "checkpoint525_unchanged": true,
+  "throughput_scope": "Saved completed G2 requests only; startup/scoring excluded. Prior Q2 discarded partial work excluded from its completed-request throughput; deployment downtime separately retained in Q2 summary.",
+  "wrap_caveat": "15 G2 wrap events; effective budget24576, reported reasoning maximum24577 includes wrap token. Nonempty code/final and stop do not prove complete answers; two length finishes and syntax failure106 retained unchanged.",
+  "limits": "Four of six blocks scored. Final three-repeat mean pass@1 and paired inference pending. Previously exposed benchmark; configured systems differ; no isolated version-causal or unseen-task claim. Memory15s samples may miss peaks. E39 unresolved,E80 stopped.",
+  "guards": "Engine2048MiB RAM guard; driver1GiB45s; shutdown90s fails closed; unchanged.",
+  "interruptions": "G2 has no observed error or interruption. Two Q2 interruptions remain reviewed/published, no saved interrupted answers; manually reconciled same seeds under explicit authorization. Q2 empty extractions65/100/105 retained unchanged and failed. No restart, regeneration, extraction repair, exclusion or repeated scoring during this review.",
+  "followup": "Existing single one-time task reused, current Sol thread, next2026-12-21T06:40Z (14:40Shanghai Dec21).",
+  "generation_first_begin_local": "2026-12-20T21:57:43+08:00",
+  "generation_last_end_local": "2026-12-21T06:09:06+08:00",
+  "generation_elapsed_seconds": 29483.0,
+  "elapsed_caveat": "First BEGIN to last END includes request gaps, distinct from sum of saved request wall seconds."
+}

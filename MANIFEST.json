@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "94f237844d648bb5e3c36f73948a53cd2960c2da72f0e360cc8fba31c39a3071"
+      "sha256": "16c9e7b896d82e50eec5f02c7c5eb030ffd9e86c9e235b52bd3917c1353b08bb"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "1ef330293949a2a5f4989f8886dc9a6533c8b19a71bcf76afc4f87e2e37b8001"
+      "sha256": "c32c84adc8b0637cef1fca3b03761d4c52a1d774cf57fc976050e4d55a854fa1"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "a9bffbd69fa766075803e8fc927d19a45c9a53e7c81f001dcb74d88c10eac2b4"
+      "sha256": "f613524244b88361ba7780b76130e98cfb363c8f5c66c3392c713b0b3f540d71"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4558,6 +4558,22 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_qwen_repeat2.py",
       "sha256": "4fbf4237640e477ef7ed208f072062225d8d2d7c3be2a0e88fb09ae56232d3cb"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175.json",
+      "sha256": "45cae7e5f6c14c6f5ce6e6dfffd9ef105097715b1f2069583226399715f63512"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175.csv",
+      "sha256": "a15efb1475ed9a05671dba54ca47b4c822df431b59182b3aeab7223b1738896a"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175-provenance.json",
+      "sha256": "d5332e2f2ed765bcf9c09187ec9ae028252f8f3caa2c15f798f7e6695579d1ce"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_gemma_repeat2.py",
+      "sha256": "476469686dbcb81717bd75fd4b4883b6fbe5043e66ddbf0d894ac767adc84781"
     }
   ],
   "updates": [
@@ -5864,6 +5880,7 @@
     "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
     "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
     "interruption_recovery": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json",
-    "qwen_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json"
+    "qwen_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
+    "gemma_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175.json"
   }
 }

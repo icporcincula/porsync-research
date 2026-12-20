@@ -1,6 +1,16 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: Qwen repeat2 scored
+## Current: Gemma repeat2 scored
+
+At06:31 Shanghai on21December, **710/1,050 saved,700 scored**. Gemma repeat2 finished pinned-Docker scoring06:10: **138/175 (78.86%)**, easy43/43,medium47/52,hard48/80. Exact Docker control matched. All175 saved requests/seeds/frozen extractions/score joins checked; all have final/code,draft0;173stop,2length; syntax failure106 retained unchanged. No repairs, exclusions, new model calls or repeated completed scoring during this review. Same driver now generates Gemma repeat3. All525 earlier saved/scored checkpoints and frozen/amended sources byte-identical; first350 gate unchanged.
+
+G2 saved requests:29,474.076seconds (8.187h),2,236,554 completion tokens; median wall78.53tokens/s versus server decode78.7tokens/s. [Numeric summary](gemma-repeat2-scored175.json) separates first-BEGIN-to-last-END elapsed time from completed-request wall seconds.15 thinking wraps,24576budget/24577reported reasoning maximum reflects wrap token; nonempty final/code or stop is not proof of completeness. Sampled peak GPU13,453MiB,owned RSS8,365,178,880bytes,minimum free RAM16,200,441,856bytes (~15.09GiB);15-second sampling may miss peaks. G2 has no observed server error or interruption. Existing engine2GiB/driver1GiB45s/shutdown90s guards unchanged.
+
+Both prior Q2 interruptions remain in the record: discarded partial work excluded from completed throughput, deployment downtime separately disclosed, no saved interrupted answers, same seeds under explicit authorization. Q2 frozen extraction misses65/100/105 unchanged and failed. New STOP/pause/anomaly binding; no automatic archive/restart. No final1050 comparison or winner; four of six blocks scored. Final problem-cluster bootstrap and within-problem permutation10,000 each/seed1,per-repeat/difficulty meanpass@1,exact McNemar,overlap>=1/>=2 and all code/truncation/speed/memory/exclusion caveats remain pending. Previously exposed benchmark; configured systems differ; no isolated version-causal or unseen-task claim. E39 unresolved,E80 stopped.
+
+G3 remaining first-repeat same-ordinal duration proxy7.84h from06:31 (~14:20plus scoring); all remaining generation14.46h (~21:00plus startup/scoring), broadlyDec21evening/Dec22early,uncertain repeat lengths. Exactly one existing one-time Sol followup reused/bound14:40Shanghai today. [Scored ordinal rows](gemma-repeat2-scored175.csv),[provenance](gemma-repeat2-scored175-provenance.json),[offline checker](analyze_gemma_repeat2.py).
+
+## Historical: Qwen repeat2 scored
 
 At22:21 Shanghai on20December, **536/1,050 saved, 525 scored**. Qwen repeat2 completed generation21:56 and pinned-Docker scoring21:57: **108/175 (61.71%)**, easy40/43, medium38/52, hard30/80. Its exact Docker control matched. All175 saved requests, seeds, frozen extraction and score joins were checked; all finish stop, have nonempty finals and draft0. Empty extractions65/100/105 remain unchanged and all failed. No repair, exclusion, new model call or repeated completed scoring occurred during this review. The same driver is generating Gemma repeat2; first350 gate/checkpoints and frozen/amended sources remain byte-identical.
 
