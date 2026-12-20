@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-20T16:24:37.773496+08:00",
+  "counts": {
+    "gemma26_r1": 175,
+    "qwen4_r1": 175,
+    "qwen4_r2": 77
+  },
+  "total_saved": 427,
+  "scored": 350,
+  "checkpoint350_unchanged": true,
+  "frozen_sources_unchanged": true,
+  "old488_and_stop_unchanged": true,
+  "no_fresh_stop": true,
+  "r2_missing_code_ordinals": [
+    65
+  ],
+  "r2_server_errors": [],
+  "r2_sampled_min_free_ram_bytes": 2069258240,
+  "r2_rough_remaining_hours_from_r1_suffix": 4.213531960194329,
+  "r2_prefix_wall_ratio": 0.9614026915373192,
+  "rough_remaining_all_generation_hours": 27.174890781721917,
+  "eta_caveat": "First-repeat same-ordinal durations as planning proxy only. Repeat lengths differ; startup and scoring additional. Not a completion guarantee.",
+  "status": "qwen_repeat2_active_final1050_pending",
+  "extraction_note": "Repeat2 ordinal65 has nonempty unfenced final text beginning python, so frozen fence extractor returns empty code. Retained unchanged for later scoring; no extraction repair or rerun. One of77 below frozen pause thresholds.",
+  "reviewed_gate": "14:04 first350 approval and repeat launch verified; no duplicate launch. Scheduled run failed afterward, underlying cause not established. Prepared publication had Windows default-encoding failure; versioned UTF8 publication helper recovered it.",
+  "followup": "Single existing one-time task reused, bound to GPT6.1Sol current thread, tool-confirmed2026-12-20T13:00:00Z (21:00Asia/Shanghai). Future completion not guaranteed.",
+  "limits": "350 scored only;77 repeat2 responses unscored. No final winner, independent inference/rescoring, unseen-task or engine-version causal claim. E39 unresolved; E80 stopped."
+}

@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "98eaf73925493626413ba40ccbdf526b1b602d1b70733f7948e8ce1fceefa9c3"
+      "sha256": "30fed93ec2473d1648243c46e5a80a75d77a777f3750c8fc5cb551d621942885"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "18f9e18da15a84dddda4fdf1338415e5fa75dabbc47a405c17e1c75ae85ff00d"
+      "sha256": "ef2d37d321453d29f477be417add97c9aaa65a123e2c0b389feb3b4410045c66"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "1ad3cb5210438fed88b36f80c46171ca4289dbb960aaf3b4e13ba174cb2c7b9d"
+      "sha256": "4ed70ea14aca08d752a3943bd9e9796f100964acf2c93fb48783768f4fd10fc1"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4506,6 +4506,26 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_scoring_v3.py",
       "sha256": "640e88d19691c64efe09b51d3fdac68720185dae3e5f8d85a787ef3d2bce996e"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/paired350.csv",
+      "sha256": "e77a412fa7a1cee91e3b4720dcb8af8fb1cef6348f20f19d83f824cbde6d23bb"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/paired350-review.json",
+      "sha256": "7426a5058320b72e2cb41fff32e70522a79c06a744ea5c6d411efa28921fc203"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/paired350-provenance.json",
+      "sha256": "5342ede8516518c464ccbe0ebf1c769a88610b9b97c2c8ec3797bee99ea8fd0c"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_paired350.py",
+      "sha256": "10d0a8ead657f98180efbd13c0cc7d1c069b1c4dc5b45d20107b1892f08b01d7"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
+      "sha256": "7259882a7d222c8b25532d6590356c27512aa7d2c8f9e6bdb617302cdfd91c4c"
     }
   ],
   "updates": [
@@ -5804,11 +5824,12 @@
   },
   "fresh_basalt09_2026_12_19": {
     "package": "docs/small-evals/basalt09-fresh-2026-12-19",
-    "status": "gemma175_scored_qwen_r1_advancing",
+    "status": "paired350_reviewed_repeats_resumed",
     "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
     "review": "Explicit selection of startup counts, configuration and original hashes; no raw private data. Existing E39 follow-ups unchanged.",
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
     "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
-    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/scoring-resume-v3.json"
+    "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/paired350-review.json",
+    "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json"
   }
 }
