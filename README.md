@@ -1,3 +1,5 @@
+2026-12-20 - [Fresh Basalt09 interruption recovery](docs/small-evals/basalt09-fresh-2026-12-19/README.md):490 saved/350 scored at21:02; two interrupted requests reconciled and resumed under authorization, discarded partial work excluded from completed throughput. Three frozen extraction misses retained; final1050 pending. E39 unresolved.
+
 2026-12-20 - [Fresh Basalt09 paired gate](docs/small-evals/basalt09-fresh-2026-12-19/README.md):350 scored, Gemma136/175,Qwen102/175; overlap98both/38G-only/4Q-only/35neither. Reviewed and authorized unchanged repeats; final1050 pending. E39 unresolved.
 
 2026-12-20 - [Fresh Basalt09 scoring resume](docs/small-evals/basalt09-fresh-2026-12-19/README.md): Gemma repeat1 136/175 (77.71%); control matched, Qwen repeat1 advancing. Guard repaired through versioned amendment; frozen sources/checkpoint preserved. Paired review350 pending; E39 unresolved.

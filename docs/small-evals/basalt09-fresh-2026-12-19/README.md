@@ -1,6 +1,16 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: paired350 review, repeats resumed
+## Current: repeat2 recovery and interruptions
+
+At 21:02 Shanghai on 20 December, **490/1,050 saved, 350 scored**; Qwen repeat2 ordinal141 was active. The existing post-reboot driver and server/engine identities were verified. All first350 outputs/scores, both interruption checkpoints, frozen sources and old488/STOP remained byte-identical. No request, completed score or active driver was relaunched during this review.
+
+Two interruptions: engine RAM guard caused HTTP500 on repeat2 ordinal97 at17:34; user pause for reboot interrupted ordinal100 at18:46. Neither produced a saved answer. Both were manually reconciled and resumed with the same original seeds under explicit user authorization; archived STOP/inflight/checkpoints retained. The engine log reports a2048MiB RAM guard, distinct from the driver's1GiB45s guard. Completed-request throughput includes saved answers only, excluding discarded partial work and reboot/pause/startup/scoring time; total interrupted token cost is unquantified. These figures do not measure uninterrupted deployment throughput.
+
+Three saved repeat2 finals (65,100,105) currently yield empty code under the frozen extractor despite nonempty text. Retain all unchanged for scoring, without repair/exclusion. Three nonconsecutive misses/140 remain below frozen pause triggers; empty code passing syntax-only parse is not delivered code. Sampled repeat2 minimum free RAM is now1,489,756,160bytes (~1.39GiB); guards remain unchanged. Current post-reboot server log has no observed errors, which does not erase the earlier RAM failure.
+
+First-repeat suffix timing suggests roughly1h remaining Q2 generation from21:02, broad22:00-22:30 plus scoring; all remaining generation proxy23.96h, aroundDec21late evening/Dec22early plus scoring, uncertain. Exactly one existing one-time Sol followup was reused, bound to the current thread for22:20Shanghai (14:20UTC). Final1050 analysis/publication pending; no winner claim. E39 remains unresolved; E80 stopped. [Reviewed interruption snapshot](recovery-interruptions-20261220.json), [140 unscored ordinal rows](repeat2-progress140.csv), [provenance](repeat2-progress140-provenance.json), [offline checker](analyze_repeat2_progress140.py).
+
+## Historical: paired350 review, repeats resumed
 
 Recovery review, 20 December 2026 16:24 Shanghai: 427/1,050 responses saved, 350 scored; Qwen repeat2 ordinal78 active under the single original repeat driver. First350 checkpoint and score files, frozen sources and old488/STOP hashes verified unchanged. The 14:00 scheduled task failed after approval and launch; no future run remained. The prepared publication helper failed on Windows default text decoding; a versioned UTF8 helper recovered this evidence update without restarting inference. Cause of the scheduled-session failure itself is not established.
 

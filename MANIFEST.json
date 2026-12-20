@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "30fed93ec2473d1648243c46e5a80a75d77a777f3750c8fc5cb551d621942885"
+      "sha256": "611c1fe37ab39a3cf7d72c2e4824940a18d9c9deece4311dfbf9d843f5fc0d33"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "ef2d37d321453d29f477be417add97c9aaa65a123e2c0b389feb3b4410045c66"
+      "sha256": "ea034607e8549a23464ab19579cba73f5e443ed2c9d2781d05167da82d31219a"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "4ed70ea14aca08d752a3943bd9e9796f100964acf2c93fb48783768f4fd10fc1"
+      "sha256": "e950632900f6be0575461954497b4c5c368d3ac0f36116a7450f637de6cc6cc6"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -4526,6 +4526,22 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
       "sha256": "7259882a7d222c8b25532d6590356c27512aa7d2c8f9e6bdb617302cdfd91c4c"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json",
+      "sha256": "a1ac8b4603cf5faf43f824bb07b54a334f51d3b47c4e00ba2f0c051067774266"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/repeat2-progress140.csv",
+      "sha256": "d6c3cf8ad92c9e746646f152bba3e0f26698c924b91e631312c3f8d9379b70f3"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/repeat2-progress140-provenance.json",
+      "sha256": "90bee3266f01d8ae0ec8e1713898e44aa4c40cc5e0d0a012ed8130a0a5e3a303"
+    },
+    {
+      "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_repeat2_progress140.py",
+      "sha256": "4fb421cd1f9b3852415fb42917a5458117af956ec21c01253bf4c41ef9dd69bf"
     }
   ],
   "updates": [
@@ -5830,6 +5846,7 @@
     "corrected_profile": "docs/small-evals/basalt09-fresh-2026-12-19/resume-v2.json",
     "progress_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/progress-20261220.json",
     "current_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/paired350-review.json",
-    "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json"
+    "continuation_snapshot": "docs/small-evals/basalt09-fresh-2026-12-19/continuation-20261220.json",
+    "interruption_recovery": "docs/small-evals/basalt09-fresh-2026-12-19/recovery-interruptions-20261220.json"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-20T21:02:16.205440+08:00",
+  "counts": {
+    "gemma26_r1": 175,
+    "qwen4_r1": 175,
+    "qwen4_r2": 140
+  },
+  "total_saved": 490,
+  "scored": 350,
+  "checkpoint350_unchanged": true,
+  "interruption_checkpoints_verified": {
+    "ram-stop-20261220T173408": true,
+    "reboot-stop-20261220T184609": true
+  },
+  "frozen_sources_unchanged": true,
+  "old488_and_stop_unchanged": true,
+  "no_fresh_stop": true,
+  "r2_missing_code_ordinals": [
+    65,
+    100,
+    105
+  ],
+  "r2_syntax_failures": [],
+  "r2_current_server_errors": [],
+  "r2_sampled_min_free_ram_bytes": 1489756160,
+  "r2_completed_request_seconds": 20369.047212000547,
+  "r2_completed_request_tokens": 1757623,
+  "r2_suffix_proxy_hours": 0.9985970635000396,
+  "remaining_generation_proxy_hours": 23.959955885027625,
+  "status": "partial_qwen_repeat2_inference",
+  "interruptions": [
+    {
+      "local_time": "2026-12-20T17:34:08+08:00",
+      "repeat": 2,
+      "ordinal": 97,
+      "kind": "engine RAM guard, HTTP500",
+      "saved_answers": 0,
+      "seed": 20263316,
+      "completed_at_pause": 446
+    },
+    {
+      "local_time": "2026-12-20T18:46:09+08:00",
+      "repeat": 2,
+      "ordinal": 100,
+      "kind": "user pause for reboot",
+      "saved_answers": 0,
+      "seed": 20263319,
+      "completed_at_pause": 449
+    }
+  ],
+  "recovery": "Both interrupted requests manually reconciled and resumed with identical seeds under explicit user authorization; archived STOP/inflight/checkpoints preserved. No new launch during this review.",
+  "throughput_scope": "Only saved completed requests: discarded partial work and pause/reboot/startup/scoring excluded. Not uninterrupted deployment throughput. Interrupted token totals and full wasted-work cost not quantified.",
+  "extraction": "Ordinals65,100,105 have nonempty finals but empty frozen extraction. All retained unchanged for scoring; no repair or exclusion. Three nonconsecutive misses/140, below frozen pause thresholds. Syntax-only parse of empty code succeeds.",
+  "followup": "Existing single one-time Sol task reused and bound to current thread for2026-12-20T14:20Z (22:20Shanghai), tool-confirmed. No recurring/duplicate task.",
+  "eta": "At21:02 first-repeat same-ordinal suffix proxy~1h for Q2; broad22:00-22:30Dec20 plus scoring. All remaining generation proxy23.96h, aroundDec21late evening/Dec22early plus scoring. Repeat lengths/startup/scoring uncertain.",
+  "limits": "350 scored only. Repeat2 numeric progress140 unscored; final1050/quality comparison pending. Benchmark previously exposed; systems differ. No isolated version-causal or unseen-task claim. E39 unresolved; E80 stopped.",
+  "memory_note": "Repeat2 minimum sampled free RAM1489756160B (~1.39GiB), lower than earlier1.93GiB snapshot. Engine2048MiB request RAM guard and driver1GiB45s guard unchanged. Samples may miss peaks."
+}
