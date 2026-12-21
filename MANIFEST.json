@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "530d9aa71786ddc1d6527647955e2fe62762902509c27d43c34838ab4c3bcd41"
+      "sha256": "a9914e90a70c811aed070880469513fe4d3fa2adc41433beb276e1738c759584"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "36f035e846eedaf015b667803b2e910f0322b2a5b0c837601d6aeeadf8bbab7a"
+      "sha256": "4b8a72feeedc8b89d39b0fec2180fbaf260be9b363ae3b235e4ffa2866c712d0"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4609,7 +4609,7 @@
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/README.md",
-      "sha256": "54f6addef5c93e018f0175085a42060ea38f1269617a498242d9001a631dcd42"
+      "sha256": "0aa90771c5b9eefe020a3c0a1ee15589ab4bb335507964e3d1594c0c81b74799"
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/check_qualification.py",
@@ -4658,6 +4658,14 @@
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/check_inference_blocked.py",
       "sha256": "e4fd737933e9c98a6241e68243dabda59de421cf84ae3ace9d2c42ac557822a7"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/scored.json",
+      "sha256": "0595c2f670ef459e3dc0c4141866ba49bdb30de2de80449191d2e384d3f25d12"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/check_scored.py",
+      "sha256": "30fa4c2b7ef9ded05655c77263cabce2370e8f7d73e5ea2f0560e8672a0203f6"
     }
   ],
   "updates": [
@@ -5980,7 +5988,8 @@
     "closeout875": "docs/small-evals/basalt09-fresh-2026-12-19/closeout875.md"
   },
   "gemma_speculation_resume_2026_12_21": {
-    "status": "qualification passed;96running unscored",
+    "status": "96 scored, 48 matched pairs, closed",
+    "results": "docs/small-evals/gemma-speculation-2026-12-21/scored.json",
     "provenance": "docs/small-evals/gemma-speculation-2026-12-21/resume-provenance.json",
     "freeze_sha256": "9afc47587c22af99e3c6e21c7bc62c84489241dd3e01e10dcda172364cd6402f"
   }

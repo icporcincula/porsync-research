@@ -1,4 +1,29 @@
-## Current - 21 December 2026: all 96 inferred; scoring blocked by a new STOP
+# Gemma 4 26B speculative decoding results, 21 December 2026
+
+Drafting cut the time to produce 48 answers by 43.7 minutes on the RTX 5060 Ti. All 48 matched requests finished sooner with drafting. The extracted code matched byte for byte in every pair, including the seven pairs where both answers failed.
+
+| Basalt v0.9.0 | Repeat 1 | Repeat 2 | Total | Request time | Operational time | Passes per operational hour |
+|---|---:|---:|---:|---:|---:|---:|
+| Off (spec 0) | 20/24 | 21/24 | 41/48 | 7,282.6 s | 8,122.2 s | 18.17 |
+| On (spec 7) | 20/24 | 21/24 | 41/48 | 4,673.0 s | 5,501.3 s | 26.83 |
+
+Operational time includes fresh server startup and shutdown per answer. Judging ran separately. The drafter had 365,286 of 506,448 proposals accepted (72.1%). The [inference snapshot](inference-blocked.json) retains medians, p90s and sampled memory.
+
+## What the sample supports
+
+Four problems per difficulty and platform/interface group, two matched seeds each. With equal group weights, both passed 85.42% and the throughput ratio was 1.476 (95% interval 1.449 to 1.506). Weighting the six groups by their counts in the 175-problem set gives an estimated 78.14% for both, 13.80 versus 20.29 passes/hour and a ratio of 1.470 (1.440 to 1.510).
+
+The frozen analysis resampled problems within groups 10,000 times with seed 20261222. Both estimates met the planned thresholds of a lower ratio bound above 1 and a lower pass difference bound of at least -10 percentage points. Delivery was 48/48 each. With zero discordances the pass and delivery differences and their bootstrap bounds are all zero. Resampling cannot introduce unseen disagreements. These 24 previously exposed problems cannot establish equivalence on new problems or predict repository work. No default changes. Pi and Patchsmith testing is deferred.
+
+## Scoring recovery and reproduction
+
+After authorization, the earlier scoring STOP was archived. The revised guard checks the driver's creation time and blocks ambiguous identities. All 108 frozen hashes, 1,056 saved artifacts and four candidate inputs were rechecked. The repeated isolated control matched all three expected verdicts and exited successfully. The pinned E20 judge ran each candidate once with a six-second test timeout in network-disabled Docker. Results matched by ID and evaluator index. No regeneration or candidate retry occurred. The mounted evaluator source tree lacked a separate premeasurement pin.
+
+Run `python -B check_scored.py` here to compare [reduced results and original scoring hashes](scored.json) against the earlier rows and recompute [the frozen analysis](analyze.py). We added one Boolean verdict per attempt using the existing anonymous cluster numbers. Raw problems, code, IDs, judge logs and local scripts stay private. The public check reproduces arithmetic only. Code equality and hidden-test verdicts require the private files.
+
+## Historical snapshot before scoring recovery
+
+### Historical - 21 December 2026: all 96 inferred; scoring blocked by a new STOP
 
 All 96 scheduled Gemma-only attempts completed at 21:01:43 Shanghai. Every final answer delivered extractable code; no inference failures, retries or additional diagnostic requests. All 96 request/seed/final-only extraction and artifact joins, quiet descendant/port receipts, and 108 frozen source/model/control/guard hashes were checked after inference. The original driver exited; measurement stderr is empty. Three synthetic qualification smokes remain excluded.
 
