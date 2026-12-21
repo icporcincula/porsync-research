@@ -1,3 +1,5 @@
+2026-12-21 — [Basalt09 comparison closeout](docs/small-evals/basalt09-fresh-2026-12-19/closeout875.md): two paired repeats274/350vs210/350;G3supplementary134/175;post-results shortening,875scored,permanentSTOP. Article and subsequent Gemma studies pending. E39 follow-up unresolved.
+
 2026-12-21 - [Basalt09 revised scope](docs/small-evals/basalt09-fresh-2026-12-19/README.md). Two paired repeats after reviewing results and RAM use. Gemma repeat 3 is supplementary. Qwen repeat 3 is cancelled.
 
 2026-12-21 - [Fresh Basalt09 Gemma repeat2](docs/small-evals/basalt09-fresh-2026-12-19/README.md):138/175;710saved/700scored at06:31; G3 generating, final1050 pending. Two capped outputs/syntax106 retained; prior interruptions and limitations preserved. E39 unresolved.

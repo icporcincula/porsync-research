@@ -1,3 +1,7 @@
+## Current closeout — 2026-12-21
+
+[Two-paired-repeat final report](closeout875.md): Gemma274/350,Qwen210/350;G3supplementary134/175. Post-results shortening;875scored;permanent plannedSTOP,Q3neverlaunched. All older snapshots below are historical, including predictions of1050.
+
 # Corrected fresh Basalt09 run: partial progress
 
 ## Revised scope on 21 December 2026

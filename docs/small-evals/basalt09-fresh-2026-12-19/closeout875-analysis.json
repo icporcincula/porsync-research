@@ -1,0 +1,198 @@
+{
+  "scope": "Descriptive after post-results shortening; 175 paired problem clusters, two repeats, 700 primary attempts. Gemma R3 supplementary only.",
+  "blocks": {
+    "gemma26_r1": {
+      "passed": 136,
+      "difficulty": {
+        "easy": {
+          "n": 43,
+          "passed": 43
+        },
+        "medium": {
+          "n": 52,
+          "passed": 45
+        },
+        "hard": {
+          "n": 80,
+          "passed": 48
+        }
+      },
+      "seconds": 29418.134950200096,
+      "tokens": 2222485,
+      "median_wall_tokens_s": 77.96833212480128,
+      "median_decode_tokens_s": 78.1,
+      "finish_counts": {
+        "stop": 171,
+        "length": 4
+      },
+      "missing_code": []
+    },
+    "qwen4_r1": {
+      "passed": 102,
+      "difficulty": {
+        "easy": {
+          "n": 43,
+          "passed": 42
+        },
+        "medium": {
+          "n": 52,
+          "passed": 35
+        },
+        "hard": {
+          "n": 80,
+          "passed": 25
+        }
+      },
+      "seconds": 23824.62185709912,
+      "tokens": 2051516,
+      "median_wall_tokens_s": 83.89137630428773,
+      "median_decode_tokens_s": 85.5,
+      "finish_counts": {
+        "stop": 175
+      },
+      "missing_code": []
+    },
+    "qwen4_r2": {
+      "passed": 108,
+      "difficulty": {
+        "easy": {
+          "n": 43,
+          "passed": 40
+        },
+        "medium": {
+          "n": 52,
+          "passed": 38
+        },
+        "hard": {
+          "n": 80,
+          "passed": 30
+        }
+      },
+      "seconds": 23843.64150550054,
+      "tokens": 2063488,
+      "median_wall_tokens_s": 84.29816847892162,
+      "median_decode_tokens_s": 85.7,
+      "finish_counts": {
+        "stop": 175
+      },
+      "missing_code": [
+        65,
+        100,
+        105
+      ]
+    },
+    "gemma26_r2": {
+      "passed": 138,
+      "difficulty": {
+        "easy": {
+          "n": 43,
+          "passed": 43
+        },
+        "medium": {
+          "n": 52,
+          "passed": 47
+        },
+        "hard": {
+          "n": 80,
+          "passed": 48
+        }
+      },
+      "seconds": 29474.075661699968,
+      "tokens": 2236554,
+      "median_wall_tokens_s": 78.53240336045931,
+      "median_decode_tokens_s": 78.7,
+      "finish_counts": {
+        "stop": 173,
+        "length": 2
+      },
+      "missing_code": []
+    },
+    "gemma26_r3": {
+      "passed": 134,
+      "difficulty": {
+        "easy": {
+          "n": 43,
+          "passed": 43
+        },
+        "medium": {
+          "n": 52,
+          "passed": 43
+        },
+        "hard": {
+          "n": 80,
+          "passed": 48
+        }
+      },
+      "seconds": 29823.163220699964,
+      "tokens": 2262194,
+      "median_wall_tokens_s": 78.65331196440079,
+      "median_decode_tokens_s": 78.9,
+      "finish_counts": {
+        "stop": 172,
+        "length": 3
+      },
+      "missing_code": []
+    }
+  },
+  "paired_repeats": {
+    "1": {
+      "overlap": {
+        "both": 98,
+        "gemma_only": 38,
+        "qwen_only": 4,
+        "neither": 35
+      },
+      "exact_mcnemar_p": 5.65314621780999e-08
+    },
+    "2": {
+      "overlap": {
+        "both": 104,
+        "gemma_only": 34,
+        "qwen_only": 4,
+        "neither": 33
+      },
+      "exact_mcnemar_p": 6.038535502739251e-07
+    }
+  },
+  "primary": {
+    "gemma_passed": 274,
+    "qwen_passed": 210,
+    "attempts_per_model": 350,
+    "gemma_mean_pass_at_1": 0.7828571428571428,
+    "qwen_mean_pass_at_1": 0.6,
+    "difference": 0.18285714285714286,
+    "problem_cluster_bootstrap_95": [
+      0.13428571428571429,
+      0.23142857142857143
+    ],
+    "resamples": 10000,
+    "seed": 1,
+    "within_problem_model_swap_p": 9.999000099990002e-05,
+    "difficulty": {
+      "easy": {
+        "gemma26": 86,
+        "qwen4": 82
+      },
+      "medium": {
+        "gemma26": 92,
+        "qwen4": 73
+      },
+      "hard": {
+        "gemma26": 96,
+        "qwen4": 55
+      }
+    },
+    "overlap_at_least_one": {
+      "both": 123,
+      "gemma_only": 23,
+      "qwen_only": 2,
+      "neither": 27
+    },
+    "overlap_both_repeats": {
+      "both": 81,
+      "gemma_only": 47,
+      "qwen_only": 4,
+      "neither": 43
+    }
+  }
+}

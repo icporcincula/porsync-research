@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-12-21T14:42:17.262365+08:00",
+  "planned_closure_verified": true,
+  "driver_engine_exited": true,
+  "qwen3_launches": 0,
+  "total_saved_scored": 875,
+  "primary_attempts": 700,
+  "primary_problems": 175,
+  "supplementary_gemma3": 175,
+  "frozen_sources_checkpoints_old488_verified": true,
+  "stop_sha256": "b489346295b243f553d0d1f8529438d631dedefeca1ccd4d3c180a4bab282f0e",
+  "guard_sha256": "22d2074cb2c8f148a0a14fca1ce85de0445549480d1464969bfd3b061a87b063",
+  "blocks": {
+    "gemma26_r1": {
+      "passed": 136,
+      "syntax_failures": [
+        87,
+        96,
+        106,
+        107
+      ],
+      "missing_code": [],
+      "finish_counts": {
+        "stop": 171,
+        "length": 4
+      },
+      "seconds": 29418.134950200096,
+      "tokens": 2222485,
+      "median_wall_tokens_s": 77.96833212480128,
+      "median_decode_tokens_s": 78.1,
+      "sampled_min_free_ram_bytes": 7444013056,
+      "sampled_peak_gpu_mib": 13480.0,
+      "sampled_peak_owned_rss_bytes": 8364044288
+    },
+    "qwen4_r1": {
+      "passed": 102,
+      "syntax_failures": [],
+      "missing_code": [],
+      "finish_counts": {
+        "stop": 175
+      },
+      "seconds": 23824.62185709912,
+      "tokens": 2051516,
+      "median_wall_tokens_s": 83.89137630428773,
+      "median_decode_tokens_s": 85.5,
+      "sampled_min_free_ram_bytes": 2480685056,
+      "sampled_peak_gpu_mib": 15232.0,
+      "sampled_peak_owned_rss_bytes": 11626242048
+    },
+    "qwen4_r2": {
+      "passed": 108,
+      "syntax_failures": [],
+      "missing_code": [
+        65,
+        100,
+        105
+      ],
+      "finish_counts": {
+        "stop": 175
+      },
+      "seconds": 23843.64150550054,
+      "tokens": 2063488,
+      "median_wall_tokens_s": 84.29816847892162,
+      "median_decode_tokens_s": 85.7,
+      "sampled_min_free_ram_bytes": 1489756160,
+      "sampled_peak_gpu_mib": 15206.0,
+      "sampled_peak_owned_rss_bytes": 15757012992
+    },
+    "gemma26_r2": {
+      "passed": 138,
+      "syntax_failures": [
+        106
+      ],
+      "missing_code": [],
+      "finish_counts": {
+        "stop": 173,
+        "length": 2
+      },
+      "seconds": 29474.075661699968,
+      "tokens": 2236554,
+      "median_wall_tokens_s": 78.53240336045931,
+      "median_decode_tokens_s": 78.7,
+      "sampled_min_free_ram_bytes": 16200441856,
+      "sampled_peak_gpu_mib": 13453.0,
+      "sampled_peak_owned_rss_bytes": 8365178880
+    },
+    "gemma26_r3": {
+      "passed": 134,
+      "syntax_failures": [
+        102
+      ],
+      "missing_code": [],
+      "finish_counts": {
+        "stop": 172,
+        "length": 3
+      },
+      "seconds": 29823.163220699964,
+      "tokens": 2262194,
+      "median_wall_tokens_s": 78.65331196440079,
+      "median_decode_tokens_s": 78.9,
+      "sampled_min_free_ram_bytes": 15908450304,
+      "sampled_peak_gpu_mib": 13577.0,
+      "sampled_peak_owned_rss_bytes": 8361025536
+    }
+  }
+}
