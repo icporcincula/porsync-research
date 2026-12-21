@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "40681b7d2d327646d9498d4db0d49f9d1d15aa3a81c63558d33749a245b24d63"
+      "sha256": "0720fa9286b1477b13bcf46c3cf8c3329122809d9c9d5648b863d7e97e87dd02"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "65bda221971992d50dc4ce04546baef744dc629863f20f889c111715161f6456"
+      "sha256": "6e3c7e92521781555e4a41f29bf0a85e120aef1e5309d163ac954232daa79462"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4609,7 +4609,19 @@
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/README.md",
-      "sha256": "5e850dbe624cf93a6706e6bf90ad0eab4c30f0121f7e65f9b7a3f6c3b7867226"
+      "sha256": "42fab5845f6a54c9bc9f61d421455ca4d6b255e1d9dc996c0cb86789adf805a5"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/check_qualification.py",
+      "sha256": "f8d4a249b356fb27d96f247056708228cb3514028dfaeb8a6527b9831a5873df"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/qualification-provenance.json",
+      "sha256": "930c4ca204adf1ee8df340c0e2bef190f0090be23d7e620ce7059a7c58a723b1"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/qualification-stop.json",
+      "sha256": "4ecb041edeca6d95844863d993962a9399b68ddacac57e3caf523dc5cdf84fbb"
     }
   ],
   "updates": [

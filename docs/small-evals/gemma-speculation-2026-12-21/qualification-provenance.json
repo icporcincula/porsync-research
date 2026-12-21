@@ -1,0 +1,17 @@
+{
+  "original_source_sha256": {
+    "qualify.py": "5dbae62f235215e5ca89accafa1aae7d15f8aa2e46c7d73756753895518df7b1",
+    "test_qualify.py": "55171aa5d195bf165e8d5c9b048e7a80cc86be10001ab4da3d7a4dc86d44b4aa",
+    "qualification.json": "d8e7340849384e9b098e26e3367ede6a0290445ce0081cf761c8340fa0c50f43",
+    "STOP": "777cd2bc714689f73451e0c7804fa302a7a366df797d43a454a2be477faaa86d",
+    "configs.json": "b3c0792424b44db8fd27c1c462ddf8afa43453654fd50f82b3337662ad69e63d",
+    "qualification-memory.jsonl": "a92414d44c0be3fe8a4ca8272edd14c302e83fa15059900e64bbf174df5e0dab",
+    "smoke-off/record.json": "d763a33dbf96e8b2fd2c8db6db4180c8e025a08fd73b837b7e4dab3e7f13784f",
+    "smoke-off/request.json": "6747e2d9a61b688b5102d6037b8817bdae136e8a521e3719aa208b277f42a31f",
+    "smoke-off/response.json": "31a885b3e3fd5d7269ef4844730e93fb75fd5199d248de5d7f6a764d47bcc029",
+    "smoke-off/server.log": "dc924ef012f36e2522b50fbcbd06a8af0750a1a129ee7764c68f3e9cf1dc6749",
+    "smoke-off/engine.log": "3cb4d728bfbf644afd83cbc3baeb2240f84a622b3edfab3aeb2ee50992d26ad0"
+  },
+  "transformations": "Selected numeric counters, effective settings, timings and sampled-memory aggregates; removed paths, process IDs, raw synthetic prompt/output and private driver. No benchmark content or generated code distributed.",
+  "limits": "Source hashes establish provenance, not public reproduction of inference or shutdown attribution."
+}

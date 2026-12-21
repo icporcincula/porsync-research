@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-21T15:04:52.923468+08:00",
+  "state": "paused_unexpected_STOP",
+  "reason": "active engine conflict",
+  "bounded_smoke_requests": 1,
+  "smoke_off_completed": true,
+  "smoke_on_started": false,
+  "measured_attempts": 0,
+  "planned_measurements": 96,
+  "measurement_frozen": false,
+  "actual_off_drafts": {
+    "proposed": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "rejection_definition": "proposed minus accepted; not rejected windows"
+  },
+  "effective_off": {
+    "context": 40960,
+    "cache": 2700,
+    "thinking": 24576,
+    "output": 32768,
+    "answer_room": 8192
+  },
+  "off_startup_seconds": 12.76600000000326,
+  "off_request_seconds": 9.85899999999674,
+  "off_provisional_operational_seconds": 22.906000000002678,
+  "operational_limit": "Parent exit was awaited; complete descendant exit and quiet GPU were not established before advancing. This is not a qualified operational latency measurement.",
+  "completion_tokens": 697,
+  "engine_decode_tokens_s": 82.6,
+  "sampled_min_free_ram_bytes": 17880608768,
+  "sampled_peak_owned_rss_bytes": 8165711872,
+  "sampled_peak_gpu_mib": 12619.0,
+  "memory_sample_count": 2,
+  "memory_interval_seconds": 15,
+  "safety_unit_tests": {
+    "passed": 4,
+    "elapsed_seconds": 0.14,
+    "scope": "Synthetic counters, effective budget/cache/window, STOP/guard changes and single-use lock; did not cover descendant shutdown race."
+  },
+  "stop_preserved": true,
+  "permanent_guards_verified": true,
+  "engine_processes_at_review": [],
+  "attribution": "Active engine identity was not captured at the conflict. Own descendant teardown race is plausible but unproven. Later process enumeration found no Basalt engine. No OOM or unsupported-fit conclusion.",
+  "on_fit_and_activation": "unqualified",
+  "gg_attempts": 0,
+  "wider_2x2": "unrun",
+  "defaults_changed": false,
+  "remaining": "Review and test owned descendant identity/quiet shutdown gate, effective source/model/KV checks and bounded smoke gates. No relaunch under this STOP; explicit later owner direction required. Then qualify on and matched pair, freeze method/runner before 96 measurements, infer once, isolated pinned-image/control judge, review and publish. GG adapter/revision/fixture qualification and 40 GG pipelines follow study closeout; human acceptance still pending.",
+  "exclusions": "Synthetic smoke is excluded from the 96. No scored retries, replay requests, Qwen inference or candidate judging."
+}
