@@ -1,0 +1,45 @@
+{
+  "status": "preparation_only_no_inference",
+  "planned_attempts": 96,
+  "problems": 24,
+  "repeats": 2,
+  "arms": [
+    "off",
+    "on"
+  ],
+  "model": "Gemma4 26B A4B NVFP4-F8",
+  "selection": "Original outcome-independent six-stratum hash ranking; four problems per stratum, unchanged selection; paired seeds and counterbalanced original order restricted to Gemma.",
+  "gpu_plans": {
+    "off": {
+      "spec": 0,
+      "context": 40960,
+      "kv": "fp16",
+      "planner_verdict": "ram",
+      "gpu_experts": 2700,
+      "planned_gpu_used_bytes": 12886333440,
+      "planned_host_total_bytes": 5290178368,
+      "error": "",
+      "warning": ""
+    },
+    "on": {
+      "spec": 7,
+      "context": 40960,
+      "kv": "fp16",
+      "planner_verdict": "ram",
+      "gpu_experts": 2700,
+      "planned_gpu_used_bytes": 13308997632,
+      "planned_host_total_bytes": 5290178368,
+      "error": "",
+      "warning": ""
+    }
+  },
+  "activation_qualified": false,
+  "runner_frozen": false,
+  "measured_attempts": 0,
+  "limits": "Planner estimates are not actual allocation, fit or drafting activation. No accepted/rejected draft counters yet. Matched2700 expert cache must remain fixed. No Qwen or diagnostic replays. New separate endpoint/scratch; original permanent comparison STOP and guard intact.",
+  "next": "Build and test owned serialized STOP-aware runner, qualify off/on activation and budgets, freeze before96 measurements; isolated pinned-control scoring after inference. Then GG-only pi brief + Patchsmith v5 implementation20 existing repository tasks x2 repeats, fixture qualification required, speculation off. No wider2x2, no defaults changed.",
+  "article": "https://www.porsync.com/research/gemma-26b-qwen4-35b-basalt09-livecodebench-16gb",
+  "article_source_commit": "33cc274063b064ccb5bde16d767da3bb1de5e5a4",
+  "pinned_comparison_evidence": "e342314ebe20fc8142f12e9adf684d3818b30918",
+  "article_live_verified": true
+}

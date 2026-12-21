@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f18b6faf8ab7d899f92128f01ce2eb3f1d56a280b3779f8bd85ff73725ebc289"
+      "sha256": "40681b7d2d327646d9498d4db0d49f9d1d15aa3a81c63558d33749a245b24d63"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "535e0c3bab64b2e61ba1b946b1828af7467dc12489300011b8ca25a4e3960f1d"
+      "sha256": "65bda221971992d50dc4ce04546baef744dc629863f20f889c111715161f6456"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4598,6 +4598,18 @@
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/analyze_closeout875.py",
       "sha256": "f30171da3bd960b1414d6fff47975fbbe941f241353f05fe9a6fc0a4d542d218"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/preparation.json",
+      "sha256": "788bd27b4479c76bb88f590ea6f796f4be9057eddd86d22ffa3757f04732d736"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/provenance.json",
+      "sha256": "7987acb71e90572127497a1a58e3086b9e560afe184c10a2399a61f90c362665"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/README.md",
+      "sha256": "5e850dbe624cf93a6706e6bf90ad0eab4c30f0121f7e65f9b7a3f6c3b7867226"
     }
   ],
   "updates": [

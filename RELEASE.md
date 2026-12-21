@@ -1,3 +1,5 @@
+2026-12-21 — [Gemma-only speculation preparation](docs/small-evals/gemma-speculation-2026-12-21/README.md): comparison article live-verified;96-attempt restricted schedule prepared, both GPU-plan queries saved. Zero new inference; activation,runner and freeze pending. GG repository validation follows; defaults unchanged.
+
 2026-12-21 — [Basalt09 comparison closeout](docs/small-evals/basalt09-fresh-2026-12-19/closeout875.md): two paired repeats274/350vs210/350;G3supplementary134/175;post-results shortening,875scored,permanentSTOP. Article and subsequent Gemma studies pending. E39 follow-up unresolved.
 
 2026-12-21 - [Basalt09 revised scope](docs/small-evals/basalt09-fresh-2026-12-19/README.md). Two paired repeats after reviewing results and RAM use. Gemma repeat 3 is supplementary. Qwen repeat 3 is cancelled.

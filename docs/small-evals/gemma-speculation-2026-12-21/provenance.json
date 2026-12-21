@@ -1,0 +1,10 @@
+{
+  "original_sha256": {
+    "configs.json": "b3c0792424b44db8fd27c1c462ddf8afa43453654fd50f82b3337662ad69e63d",
+    "schedule.json": "c76725509f8a74becf81d0f28f2403e5c5fa503a5efbb76878bff6b9ff37ff3c",
+    "problems.json": "e675e18069579309d531c92f51ae8c55678056f75aeeaa81d6a8b851c59e2c12",
+    "evidence/gpu-plans.json": "da6240eafb6f264a27940e8ef7c8ce95f38bd1fedeb56b9a7b06af03f869af12",
+    "evidence/preparation.json": "ba353388d55346b2aaac9b1c7f6dbb30f7d0b14f89dad1b748ad4774e69e3012"
+  },
+  "transformation": "Selected numeric GPU planner fields and method/status prose only; raw operational paths, original benchmark IDs and private code withheld. No inference rows exist."
+}
