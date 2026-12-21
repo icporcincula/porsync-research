@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "bf49b7a67654243798f0cf81239025d5649c514349dc5564c2a4ef15fcfa1690"
+      "sha256": "530d9aa71786ddc1d6527647955e2fe62762902509c27d43c34838ab4c3bcd41"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "4a0750bd2d91c49f8c2889b054a7a073c53fb3f0d3eceb52c4aa50fc60199e95"
+      "sha256": "36f035e846eedaf015b667803b2e910f0322b2a5b0c837601d6aeeadf8bbab7a"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4609,7 +4609,7 @@
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/README.md",
-      "sha256": "19949867239a439a71e73bfc6c3b0e158355e0636c7204fed2dbb5ac204af646"
+      "sha256": "54f6addef5c93e018f0175085a42060ea38f1269617a498242d9001a631dcd42"
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/check_qualification.py",
@@ -4646,6 +4646,18 @@
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/analyze.py",
       "sha256": "d5dda01467e4ce6bbc5730e83333f755c4e89ebbd6cbe49728bf8f73be9eb3a4"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/inference-blocked.json",
+      "sha256": "2d5a4dbabf16d3d4a02a45784eddfe7df1fb2269894db2e8c28f67765cfcd634"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/inference-blocked-provenance.json",
+      "sha256": "9b0da57bd6150b7c75bdf0c7c78f15f7aa2c21efce021c4c6742d104dfd39dca"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/check_inference_blocked.py",
+      "sha256": "e4fd737933e9c98a6241e68243dabda59de421cf84ae3ace9d2c42ac557822a7"
     }
   ],
   "updates": [
