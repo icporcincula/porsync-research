@@ -1,3 +1,5 @@
+2026-12-21 - [Basalt09 revised scope](docs/small-evals/basalt09-fresh-2026-12-19/README.md). Two paired repeats after reviewing results and RAM use. Gemma repeat 3 is supplementary. Qwen repeat 3 is cancelled.
+
 2026-12-21 - [Fresh Basalt09 Gemma repeat2](docs/small-evals/basalt09-fresh-2026-12-19/README.md):138/175;710saved/700scored at06:31; G3 generating, final1050 pending. Two capped outputs/syntax106 retained; prior interruptions and limitations preserved. E39 unresolved.
 
 2026-12-20 - [Fresh Basalt09 Qwen repeat2](docs/small-evals/basalt09-fresh-2026-12-19/README.md):108/175;536 saved/525 scored at22:21. Three frozen extraction misses retained and failed. Gemma2 generating; final1050 pending. Interruptions and completed-request throughput limits retained; E39 unresolved.

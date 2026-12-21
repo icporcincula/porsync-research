@@ -1,6 +1,14 @@
 # Corrected fresh Basalt09 run: partial progress
 
-## Current: Gemma repeat2 scored
+## Revised scope on 21 December 2026
+
+The original plan called for three repeats per model. On 21 December at 11:59 Shanghai time, after reviewing both models' first two scores and observing less free system RAM during Qwen runs, we decided to skip Qwen repeat 3. We wanted to keep the workstation usable for other work. Gemma repeat 3 had 115 saved responses at the decision point. We will finish and score it separately.
+
+The comparison uses repeats 1 and 2 only, with 175 shared problems and 700 attempts. Gemma passed 136 and 138, Qwen passed 102 and 108. That gives mean pass rates of 78.29% and 60.00%. The decision came after seeing results, so treat the gap as descriptive. Repeated attempts share problems. Background activity affects available memory. These scores alone cannot establish which model works better on repository tasks.
+
+The revised target is 875 attempts. A guard at the next block's output path prevents Qwen repeat 3 from starting. The original queue will report a directory creation error there after Gemma scoring. We will verify scoring and shutdown separately. Earlier entries retain the original plan. Gemma speculative decoding and repository testing are separate follow-ups.
+
+## Earlier checkpoint after Gemma repeat 2
 
 At06:31 Shanghai on21December, **710/1,050 saved,700 scored**. Gemma repeat2 finished pinned-Docker scoring06:10: **138/175 (78.86%)**, easy43/43,medium47/52,hard48/80. Exact Docker control matched. All175 saved requests/seeds/frozen extractions/score joins checked; all have final/code,draft0;173stop,2length; syntax failure106 retained unchanged. No repairs, exclusions, new model calls or repeated completed scoring during this review. Same driver now generates Gemma repeat3. All525 earlier saved/scored checkpoints and frozen/amended sources byte-identical; first350 gate unchanged.
 

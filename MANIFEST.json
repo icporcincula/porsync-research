@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "16c9e7b896d82e50eec5f02c7c5eb030ffd9e86c9e235b52bd3917c1353b08bb"
+      "sha256": "97765ee5b40852227773f520ca0e83e0bb8e570436c64b20da9048a9215177f1"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "c32c84adc8b0637cef1fca3b03761d4c52a1d774cf57fc976050e4d55a854fa1"
+      "sha256": "4bac191384f36badf4d2a442c8bf78329498b6afbc2e2a30208be5624e4bae9d"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4449,7 +4449,7 @@
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/README.md",
-      "sha256": "f613524244b88361ba7780b76130e98cfb363c8f5c66c3392c713b0b3f540d71"
+      "sha256": "bac651b0d3d0637c2b77d3335c55fe0eae96231e3428fc1677efbf513633b4b9"
     },
     {
       "path": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
@@ -5871,6 +5871,7 @@
     "transformation": "Delivery, timing and verdicts for six selected test6 ordinals. No prompts, outputs, private logs or paired-study grades."
   },
   "fresh_basalt09_2026_12_19": {
+    "scope_amendment_20261221": {"paired_repeats": [1, 2], "supplementary": "Gemma repeat 3 pending", "cancelled": "Qwen repeat 3", "decision_after_results": true, "target": 875, "guard_sha256": "22d2074cb2c8f148a0a14fca1ce85de0445549480d1464969bfd3b061a87b063"},
     "package": "docs/small-evals/basalt09-fresh-2026-12-19",
     "status": "paired350_reviewed_repeats_resumed",
     "provenance": "docs/small-evals/basalt09-fresh-2026-12-19/startup.json",
