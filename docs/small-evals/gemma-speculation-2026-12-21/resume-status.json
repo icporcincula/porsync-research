@@ -1,0 +1,71 @@
+{
+  "checked_at": 1797844536.853205,
+  "state": "measurement_running",
+  "completed_at_snapshot": 0,
+  "planned_attempts": 96,
+  "judge_started": false,
+  "offline_tests_passed": 16,
+  "original_stop_archived_once": true,
+  "any_new_stop_binds": true,
+  "permanent_guards_unchanged": true,
+  "smokes_excluded": 3,
+  "matched_effective": {
+    "context": 40960,
+    "cache": 2700,
+    "thinking": 24576,
+    "output": 32768,
+    "answer_room": 8192
+  },
+  "qualification": [
+    {
+      "arm": "off",
+      "state": "qualified",
+      "startup_seconds": 12.811999999990803,
+      "request_seconds": 9.625,
+      "drafts": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "rejection_definition": "proposed minus accepted; not rejected windows"
+      },
+      "effective": {
+        "context": 40960,
+        "cache": 2700,
+        "thinking": 24576,
+        "output": 32768,
+        "answer_room": 8192
+      },
+      "operational_seconds": 25.202999999994063
+    },
+    {
+      "arm": "on",
+      "state": "qualified",
+      "startup_seconds": 12.73399999999674,
+      "request_seconds": 5.0,
+      "drafts": {
+        "proposed": 667,
+        "accepted": 581,
+        "rejected": 86,
+        "rejection_definition": "proposed minus accepted; not rejected windows"
+      },
+      "effective": {
+        "context": 40960,
+        "cache": 2700,
+        "thinking": 24576,
+        "output": 32768,
+        "answer_room": 8192
+      },
+      "operational_seconds": 20.468999999997322
+    }
+  ],
+  "model": "Gemma-4-26B-A4B-it-NVFP4-F8",
+  "model_sha256": "47b5c5a4fcabee663544a4a6b1f7551bfe780b4925b02b6f1cd0ff5ae8e2db9d",
+  "measurement_freeze_sha256": "9afc47587c22af99e3c6e21c7bc62c84489241dd3e01e10dcda172364cd6402f",
+  "limitations": [
+    "Synthetic smokes establish compatibility and activation, not benchmark speed or correctness.",
+    "Measurements ongoing; no verified accuracy or comparison yet.",
+    "Memory peaks are sampled lower bounds.",
+    "24 exposed historical benchmark clusters; not unseen validation.",
+    "GG pi/Patchsmith deferred until speculation closeout; no defaults changed."
+  ]
+}

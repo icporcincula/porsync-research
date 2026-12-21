@@ -1,3 +1,13 @@
+## Current ? 21 December 2026: matched qualification passed; 96-attempt study running
+
+The owner explicitly authorized one archive of the unchanged original engine-conflict STOP after offline review, fixes and tests. All later STOPs bind. Owned descendant cleanup now retains PID/creation-time identities after parent exit and confirms engine absence and dedicated port release twice. Sixteen final offline checks passed, including real descendant cleanup, active HTTP STOP, metadata-error terminal records, PID reuse, port conflicts, model/KV mismatch, paired schedule and analysis arithmetic. Premeasurement fixture/indentation/transcript handling failures were corrected and retained privately; none produced a scored request or retry.
+
+A new matched excluded smoke pair qualified effective cache2700, fp16 KV identity, context40960, thinking24576, output32768 and answer reserve8192. Off actual drafts0/0/0; on667 proposed,581 accepted,86 rejected (proposed minus accepted). Both completed quiet shutdown. These synthetic counting requests are compatibility evidence, not a speed or accuracy result. Three total synthetic smokes, including the original off, stay outside the96.
+
+Protocol, serialized runner, schedule, source/model/control hashes and analysis were frozen before measurement. The restricted96 Gemma-only attempts have started on a dedicated endpoint with fresh server per attempt. No judging yet. [Reduced snapshot](resume-status.json), [offline checker](check_resume.py), [frozen protocol](protocol.md), [analysis](analyze.py), and [provenance/transformations](resume-provenance.json). Final off/on evidence awaits all96 plus isolated pinned-image/control scoring, verification and release. Raw benchmark artifacts and private runner remain withheld. Permanent comparison/old488 STOPs and Q3 guard unchanged. Defaults unchanged; pi/Patchsmith remains pending until speculation closeout. E39 follow-up remains unresolved.
+
+## Historical qualification stop (superseded only by the explicit authorization above)
+
 ## 21 December 2026: unexpected STOP during qualification
 
 The hidden single-use serialized scratch runner passed four synthetic safety tests. One excluded off smoke completed on the fresh endpoint: actual proposed/accepted/rejected draft tokens 0/0/0, fixed 2700 expert cache, context 40960, thinking 24576, output cap 32768, answer reserve 8192. It used the prepared sampling profile and a synthetic counting prompt, not a benchmark problem. Startup 12.766 s, request 9.859 s; 697 completion tokens. The smoke checks final delivery, not answer correctness or benchmark performance.

@@ -1,3 +1,5 @@
+2026-12-21 ? [Gemma speculation](docs/small-evals/gemma-speculation-2026-12-21/README.md): authorized original STOP archive,16offlinechecks,matched off/on qualification passed; protocol frozen and96Gemma-only attempts running,unscored. No result claim; GG deferred,defaults unchanged,E39 unresolved.
+
 2026-12-21 — [Gemma speculation qualification STOP](docs/small-evals/gemma-speculation-2026-12-21/README.md): one excluded off smoke, zero scored measurements; active-engine conflict before on. STOP preserved, no recovery. On fit/activation and GG validation pending; defaults unchanged.
 
 2026-12-21 — [Gemma-only speculation preparation](docs/small-evals/gemma-speculation-2026-12-21/README.md): comparison article live-verified;96-attempt restricted schedule prepared, both GPU-plan queries saved. Zero new inference; activation,runner and freeze pending. GG repository validation follows; defaults unchanged.

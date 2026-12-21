@@ -1,0 +1,19 @@
+{
+  "original_source_sha256": {
+    "qualify.py": "4f83a501fbc7c849e3cb7a1d63175b70eaaf946431b66ab5d5350463da97b414",
+    "measure.py": "b5516e3c7c1d3446f8bac4c775260a6380563f5457fa6b1e89eb920a94868b83",
+    "test_qualify.py": "1495884fcea0c0985fca2a21c0b5f8d8cbcbbfec5630fb55639494c0fa81b87b",
+    "analyze.py": "d5dda01467e4ce6bbc5730e83333f755c4e89ebbd6cbe49728bf8f73be9eb3a4",
+    "measurement-freeze.json": "9afc47587c22af99e3c6e21c7bc62c84489241dd3e01e10dcda172364cd6402f",
+    "offline-tests-final.txt": "32c788df0159b8d7bb82f00bfab78a17b0a258d9bc1da49f49fa69e963b34047",
+    "offline-tests-failed-before-freeze.txt": "357138bc4b5e2217ae82b5ecf4c7952d7d60c18682a2443cb4903f7f348a7b1b",
+    "measurement-preflight-failure.err": "18b0c1314a064bd6cf6153a346694417c989865d7e046d0ee1bfcf57c4d0be74",
+    "qualification-v2.json": "8c32e8a44c92cc244d4e4fc162874f9d0db65f9f67df489c0464a6421ffa88dd",
+    "qualification-v2-off/shutdown-quiet.json": "6fba584f530133947da9e151d2a469d2931355e384d49f9b4f63706779f8f7b3",
+    "qualification-v2-on/shutdown-quiet.json": "e6827cb64d40fc37d3cccc6134d196edfd2df931107d255795d50038fc49eb29",
+    "STOP.authorized-archive-20261221": "777cd2bc714689f73451e0c7804fa302a7a366df797d43a454a2be477faaa86d"
+  },
+  "transformations": "Released selected numeric smoke settings/counters/timings and snapshot status; host paths/PIDs, raw prompts/outputs, engine logs, private runner and benchmark input withheld. Protocol path names describe private contracts; no private source code redistributed.",
+  "premeasurement_corrections": "A test HTTP fixture initially had a syntax error; corrected before final16checks. A later edit had an indentation error; final checks passed. A UTF16 transcript assertion prevented freeze; an unconditional shell launch then exited before any attempt because freeze was absent. Corrected text decoding and guarded launch; logs preserved. No request or scored retry resulted.",
+  "original_stop": "active engine conflict, conflicting engine attribution still unproven; archived once after explicit later user authorization and offline review/tests"
+}

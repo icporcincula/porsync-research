@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "0720fa9286b1477b13bcf46c3cf8c3329122809d9c9d5648b863d7e97e87dd02"
+      "sha256": "bf49b7a67654243798f0cf81239025d5649c514349dc5564c2a4ef15fcfa1690"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "6e3c7e92521781555e4a41f29bf0a85e120aef1e5309d163ac954232daa79462"
+      "sha256": "4a0750bd2d91c49f8c2889b054a7a073c53fb3f0d3eceb52c4aa50fc60199e95"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4609,7 +4609,7 @@
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/README.md",
-      "sha256": "ca8392e54d37f15bbb63a256983636bdafd825d78cff6e407b625d5126c9f66b"
+      "sha256": "19949867239a439a71e73bfc6c3b0e158355e0636c7204fed2dbb5ac204af646"
     },
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/check_qualification.py",
@@ -4626,6 +4626,26 @@
     {
       "path": "docs/small-evals/gemma-speculation-2026-12-21/runner-candidate.json",
       "sha256": "a6935d2366832a75dc92ba2a8e6796a9d7362de3863bb31d76b42764bb71a2b8"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/resume-status.json",
+      "sha256": "3e9a8599b8a442849390a2654a391835b7af881f608f1c99558225d7a0e7d411"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/resume-provenance.json",
+      "sha256": "c1d381b0d0cca39ecbdeff639ac973c3f92c73a6d23b6ed517b1208f78bc1a86"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/check_resume.py",
+      "sha256": "5285269240934137d0ed22a33eb4bdfa316d675f75f064afb316f76e1cfceda0"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/protocol.md",
+      "sha256": "55eaa9fd50c8cdf56946d4bac731167fd150f7a51785d9ec8ee3c9b09b66957f"
+    },
+    {
+      "path": "docs/small-evals/gemma-speculation-2026-12-21/analyze.py",
+      "sha256": "d5dda01467e4ce6bbc5730e83333f755c4e89ebbd6cbe49728bf8f73be9eb3a4"
     }
   ],
   "updates": [
@@ -5946,5 +5966,10 @@
     "qwen_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/qwen-repeat2-scored175.json",
     "gemma_repeat2_scored": "docs/small-evals/basalt09-fresh-2026-12-19/gemma-repeat2-scored175.json",
     "closeout875": "docs/small-evals/basalt09-fresh-2026-12-19/closeout875.md"
+  },
+  "gemma_speculation_resume_2026_12_21": {
+    "status": "qualification passed;96running unscored",
+    "provenance": "docs/small-evals/gemma-speculation-2026-12-21/resume-provenance.json",
+    "freeze_sha256": "9afc47587c22af99e3c6e21c7bc62c84489241dd3e01e10dcda172364cd6402f"
   }
 }
