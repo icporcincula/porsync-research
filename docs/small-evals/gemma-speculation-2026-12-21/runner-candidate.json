@@ -1,0 +1,14 @@
+{
+  "status": "offline_candidate_not_live_qualified",
+  "tests_passed": 7,
+  "changes": "Capture owned descendant PID/creation times before tree termination, save termination receipt, await descendant disappearance, observe engine absence and port release twice before advancing.",
+  "limits": "Synthetic checks cover waiting, timeout and PID reuse. Full shutdown/error-path review, STOP-under-active-request test and bounded live requalification remain pending. No restart or new inference occurred after STOP.",
+  "current_source_sha256": {
+    "qualify.py": "c25ac3cfe007c7df7513b8c8816aafc9f988003a1e745871c9854fa3a29e026f",
+    "test_qualify.py": "2c1bc83cad6e9141ebbbadc2ab39976bd107300c61b9fed5cae39fb3f4046ab3"
+  },
+  "executed_source_archive_sha256": {
+    "qualify.executed.py": "5dbae62f235215e5ca89accafa1aae7d15f8aa2e46c7d73756753895518df7b1",
+    "test_qualify.executed.py": "55171aa5d195bf165e8d5c9b048e7a80cc86be10001ab4da3d7a4dc86d44b4aa"
+  }
+}
