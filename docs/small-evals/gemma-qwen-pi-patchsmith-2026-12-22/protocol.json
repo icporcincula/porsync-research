@@ -1,0 +1,178 @@
+{
+ "freeze_sha256": "c01fa81a575c72110a7f0bf9a8f24219536a69bb2de2cebcd4e574283be75cdc",
+ "rule": {
+  "question": "Which model should be the default for pi + Patchsmith?",
+  "primary": "Verified tasks out of 30 per model (15 tasks, 2 repeats): visible, hidden and full tests all pass on a fresh checkout and only named files change.",
+  "clear_winner": "A model is the default if it leads by at least 4 of 30 and is not behind in either repeat.",
+  "otherwise": "The models count as level on quality, and the one with less total attempt time per verified task is the default.",
+  "also_reported": "Whether each model reaches the earlier bar of 12 of 15 in each repeat.",
+  "failures": "Timeouts, missing briefs, Patchsmith errors, unapplicable patches and out-of-scope changes count as failures. No scored retries.",
+  "infrastructure": "An attempt with no row (process killed, server or harness exception) is moved to interrupted/ and run again from zero. Two harness exceptions on one attempt stop the run for review.",
+  "known_bias": "The 15 tasks were used before, and the three fixes were chosen after reading Gemma failures on them."
+ },
+ "blocks": [
+  [
+   "gemma",
+   1
+  ],
+  [
+   "qwen",
+   1
+  ],
+  [
+   "qwen",
+   2
+  ],
+  [
+   "gemma",
+   2
+  ]
+ ],
+ "task_indices": [
+  0,
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "patchsmith_revision": "29e7179e4dedf7102b200cd7ad5a928fdd5ecd52",
+ "patchsmith_revision_public": false,
+ "server_arguments": {
+  "gemma": [
+   "python",
+   "-B",
+   "C:\\basalt\\bin\\basalt-v0.9.0-windows-x64\\serve\\server.py",
+   "--engine-bin",
+   "C:\\basalt\\bin\\basalt-v0.9.0-windows-x64\\bin\\basalt.exe",
+   "--model",
+   "C:\\basalt\\models\\Gemma-4-26B-A4B-it-NVFP4-F8.basalt",
+   "--max-context",
+   "40960",
+   "--spec",
+   "0",
+   "--reproducible",
+   "--expert-cache",
+   "2700",
+   "--diag-tier-frozen",
+   "--suffix-draft",
+   "0",
+   "--alias",
+   "gg26",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8211",
+   "--max-running",
+   "1",
+   "--thinking-loop-tokens",
+   "0",
+   "--answer-room",
+   "2048",
+   "--request-lines"
+  ],
+  "qwen": [
+   "python",
+   "-B",
+   "C:\\basalt\\bin\\basalt-v0.9.0-windows-x64\\serve\\server.py",
+   "--engine-bin",
+   "C:\\basalt\\bin\\basalt-v0.9.0-windows-x64\\bin\\basalt.exe",
+   "--model",
+   "C:\\basalt\\models\\Qwen4-35B-A3B-NVFP4.basalt",
+   "--max-context",
+   "40960",
+   "--spec",
+   "0",
+   "--reproducible",
+   "--expert-cache",
+   "7000",
+   "--adapt-swaps",
+   "0",
+   "--peer-adapt-swaps",
+   "0",
+   "--kv",
+   "int8",
+   "--ple-io",
+   "direct",
+   "--alias",
+   "qw35",
+   "--host",
+   "127.0.0.1",
+   "--port",
+   "8211",
+   "--max-running",
+   "1",
+   "--thinking-loop-tokens",
+   "0",
+   "--answer-room",
+   "2048",
+   "--request-lines",
+   "--reasoning-effort",
+   "low"
+  ]
+ },
+ "pinned_files": 86,
+ "ripgrep_sha256": "a140ac0ec5346e6aa59e13bdb09f001237632bafcede54c13b885e08efcecf64",
+ "engine_sha256": "d560556aa314c0da5722aeb1d72953ce2f48ab89f53a0a8146ae7921f204de9f",
+ "scripts": {
+  "run.py": {
+   "released_sha256": "d6dd540b39c26ed953427e3835f297f65bd324654bf40aa8c1181a155d027b38",
+   "source_sha256": "d6dd540b39c26ed953427e3835f297f65bd324654bf40aa8c1181a155d027b38",
+   "redacted": false
+  },
+  "launch.py": {
+   "released_sha256": "b8c0b54d64646651f22d3fd19774e346a5aca9f447d12e663dcd41a1d56ed6a6",
+   "source_sha256": "b8c0b54d64646651f22d3fd19774e346a5aca9f447d12e663dcd41a1d56ed6a6",
+   "redacted": false
+  },
+  "pipeline.py": {
+   "released_sha256": "f6855a7a002e2246615cb6bf6f8a25deed7c7d95d09f13a1e7bd628e0ae9add1",
+   "source_sha256": "f6855a7a002e2246615cb6bf6f8a25deed7c7d95d09f13a1e7bd628e0ae9add1",
+   "redacted": false
+  },
+  "models.py": {
+   "released_sha256": "d53e82e0dbb9888d50e411ed0f7be33b887e6e5b48f47cad72c071e0359f050e",
+   "source_sha256": "d53e82e0dbb9888d50e411ed0f7be33b887e6e5b48f47cad72c071e0359f050e",
+   "redacted": false
+  },
+  "handoff.py": {
+   "released_sha256": "b77cfc9447331eb41d960feb863c90e59be96a860d69fc20141d7a158e080870",
+   "source_sha256": "b77cfc9447331eb41d960feb863c90e59be96a860d69fc20141d7a158e080870",
+   "redacted": false
+  },
+  "guard.ts": {
+   "released_sha256": "0957d5759437b18df1b71e56a51e2dd12a5e35adee5d8337b318cce47efe1d26",
+   "source_sha256": "0957d5759437b18df1b71e56a51e2dd12a5e35adee5d8337b318cce47efe1d26",
+   "redacted": false
+  },
+  "gate.py": {
+   "released_sha256": "43ae0fd62e6a3bfec136cfe1084ff5bd853e0063af8b7373ff73f34949f9adae",
+   "source_sha256": "43ae0fd62e6a3bfec136cfe1084ff5bd853e0063af8b7373ff73f34949f9adae",
+   "redacted": false
+  },
+  "run_pytest.py": {
+   "released_sha256": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640",
+   "source_sha256": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640",
+   "redacted": false
+  },
+  "fixture.py": {
+   "released_sha256": "8af063602f7d88f8eb8867179e4e522722b3859d2d8f32aeaf6acc98fdf0c11c",
+   "source_sha256": "536037b7129e7086ec9814c5396dcf5bc2a24b36462651c790b43fed8e59e44b",
+   "redacted": true
+  },
+  "check_v3.py": {
+   "released_sha256": "82a17c5b531a8f9ace58b5088aaaa098cfb7f2b2d9a1f8b411390f532c4d0980",
+   "source_sha256": "82a17c5b531a8f9ace58b5088aaaa098cfb7f2b2d9a1f8b411390f532c4d0980",
+   "redacted": false
+  }
+ }
+}
