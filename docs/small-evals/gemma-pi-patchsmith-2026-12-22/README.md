@@ -1,3 +1,20 @@
+# Gemma repository pilot stopped on a false success
+
+The Gemma-only pi and Patchsmith run stopped on a scope violation after two of 30 attempts. One brief was missing on disk. The other led to a reproduction script with no fix. Patchsmith reported success, but the upstream regression failed. The setup missed the practical gate. There is no model accuracy estimate. No Qwen run or default change. E80 stays stopped and E39 remains open.
+
+## What failed
+
+1. Click. The model returned a plan in its final message without writing BRIEF.md. The handoff failed, so Patchsmith never started on that task.
+2. Rich. The 123-word brief identified the correct file and method and included a reproduction example. Patchsmith only added a separate reproduction script. It left the intended source byte-identical to the parent. The three visible tests passed twice and v5 automatically finished after five turns. The runner rejected the extra file in a disposable scoring copy and stopped as programmed. The implementation checkout remained clean.
+
+A separate diagnostic on that scoring copy passed all three original tests, then failed the added isatty regression (one failure, three passes). The reference fix passed all four during qualification. The diagnostic did not change the rejection. No generated reproduction script was run as a command. No full candidate suite was needed after rejection.
+
+The zero-violation criterion already failed. The remaining 28 attempts were never run and do not count as failures. This shows a handoff problem and a completion check that can accept irrelevant changes. It cannot identify a better model. The unavailable find dependency and restricted tool set also limit interpretation.
+
+Before another run, validate that the brief exists, enforce editable paths before writing and require a relevant production change before automatic success. Keep the independent regression check. No fixes or retries were tested here.
+
+[Reduced observations](attempts.json) omit private text, IDs, paths and timestamps. The added check in check.py verifies reported counts and gate logic only. The original launch record follows.
+
 # Can Gemma handle both roles in local repository repairs?
 
 ## December 22, 2026 launch
