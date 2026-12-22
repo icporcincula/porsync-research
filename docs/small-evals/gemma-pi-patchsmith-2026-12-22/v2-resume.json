@@ -1,0 +1,70 @@
+{
+  "status": "resume rule recorded before any resumed attempt",
+  "recorded_unix": 1797910412.1678436,
+  "cause": "driver and server were children of the launching agent session and ended with it (inferred from timing; no crash record or reboot)",
+  "cut_off": {
+    "repeat": 1,
+    "index": 10,
+    "stage": "pi brief",
+    "outcome_observed": false,
+    "partial_pi_log_sha256": "e4088ffde28e46c1ad8a2f14899be84c1bb2f14e610188e0be2e4f8e7d2dfdf8",
+    "handling": "preserved, then run again from zero as an infrastructure interruption"
+  },
+  "finished_rows": [
+    {
+      "repeat": 1,
+      "index": 0,
+      "row_sha256": "5b8b57e5dbfe462218da1781c851a97996d79d0c60f22adbcd2ae9309c598152"
+    },
+    {
+      "repeat": 1,
+      "index": 1,
+      "row_sha256": "2a5df64de1b32ece831497bbab5e81d5ceb60350b7ae46fd3c9a34ac5dad1685"
+    },
+    {
+      "repeat": 1,
+      "index": 2,
+      "row_sha256": "4acc79e17694fba6206590b94ad7389dc36125996e44bbdcaf60a0b36442d52b"
+    },
+    {
+      "repeat": 1,
+      "index": 4,
+      "row_sha256": "7697cdf1354dce4c7082a2b92dec9ce4dfe7a2f4dbdfe983e86aaa89fc6c6187"
+    },
+    {
+      "repeat": 1,
+      "index": 5,
+      "row_sha256": "1868a4608acfda298ebb3d6017217ae4f95d023d945370b0132ef517fe484477"
+    },
+    {
+      "repeat": 1,
+      "index": 6,
+      "row_sha256": "bc2084e1da298891f9d1d27fd73d768e814995ecb3abf25593d0018c872dbbdb"
+    },
+    {
+      "repeat": 1,
+      "index": 7,
+      "row_sha256": "b23a0aeb00e0e3db04eb07d7dae6ed06d8c5071e68c1c731177c6136dda6fe69"
+    },
+    {
+      "repeat": 1,
+      "index": 9,
+      "row_sha256": "76395ea21d9d5f0106bbaf11056b9301f122ab838f01c0ee7363f8dc3b2cdcd1"
+    }
+  ],
+  "changes": [
+    "a separate resume runner calls the same frozen brief, implement and score functions and per-attempt checks, and skips attempts that have a row",
+    "server and driver are started by one-shot Windows scheduled tasks, outside the agent session, with the original environment variables re-applied",
+    "the server restart rewrites its process record, which was hash-pinned; the runner requires identical server arguments and checks every other pinned hash exactly",
+    "the old driver lock and logs are archived and new ones are used"
+  ],
+  "resume_runner_sha256": "bba0a983086ed2aaffaca39cda2a9b9ea8d4b311036d18da1b7ae49bd3dc1e67",
+  "launcher_sha256": "2e15cbc7fd48551d967718dd8e3086b45bf1a0bfbb00427d0d00de054c9ffea1",
+  "freeze_sha256": "31bf5c81e0d58384d55c73870b1764ec11ea890cee9288a69ad9ba1e31b5b5f8",
+  "rule_changed": false,
+  "scored_retries": 0,
+  "known_limitation": {
+    "issue": "the pi grep tool fails because ripgrep is missing; left unfixed so conditions do not change mid-run",
+    "failures_so_far": 6
+  }
+}

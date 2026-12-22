@@ -1,3 +1,7 @@
+## Interruption and resume rule
+
+The corrected Gemma-only run was interrupted after 8 of 30 attempts, when the driver and server ended with the agent session that had launched them. The cause is inferred from timing. Attempt 9 was cut off while pi was writing its brief and had no recorded outcome. It will run again from zero. The 8 finished rows are kept unchanged and are not rerun. The protocol and the practical rule are unchanged. Results are pending. A [resume record](v2-resume.json) with the row hashes was published before the first resumed attempt.
+
 # Corrected Gemma repository run
 
 ## December 22, 2026 relaunch
