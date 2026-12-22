@@ -1,0 +1,43 @@
+{
+  "status": "launched, results pending",
+  "eligible_indices": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "repeats": 2,
+  "planned_attempts": 30,
+  "minimum_verified_each_repeat": 12,
+  "allowed_scope_violations": 0,
+  "freeze_sha256": "31bf5c81e0d58384d55c73870b1764ec11ea890cee9288a69ad9ba1e31b5b5f8",
+  "patchsmith_revision": "d421ba6a5d91a6d364cb2884fcae5b3eb22eaf52",
+  "patchsmith_revision_public": false,
+  "scripts": {
+    "handoff.py": "b77cfc9447331eb41d960feb863c90e59be96a860d69fc20141d7a158e080870",
+    "run.py": "993b3f2d73d208efc19aa16bcf75e667df6d8c98ca89bc70ed948d06ba00a0f3",
+    "pipeline.py": "41221faf0e098a25cc17eca73d0ead653fd2dac2de4ca79e3fc47fd71d7e7fca",
+    "fixture.py": "536037b7129e7086ec9814c5396dcf5bc2a24b36462651c790b43fed8e59e44b",
+    "server.py": "b253aa8f51896b2519b674157c5940e75dbe9eaf1d66ce1f4a6c68381d47c4c1",
+    "gate.py": "43ae0fd62e6a3bfec136cfe1084ff5bd853e0063af8b7373ff73f34949f9adae",
+    "guard.ts": "0957d5759437b18df1b71e56a51e2dd12a5e35adee5d8337b318cce47efe1d26",
+    "run_pytest.py": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640"
+  },
+  "engine_sha256": "d560556aa314c0da5722aeb1d72953ce2f48ab89f53a0a8146ae7921f204de9f",
+  "smoke": {
+    "scored": false,
+    "delivery": "file",
+    "verified": true
+  }
+}

@@ -1,3 +1,22 @@
+# Corrected Gemma repository run
+
+## December 22, 2026 relaunch
+
+A corrected Gemma-only pi and Patchsmith run has started from zero on the same 15 qualified tasks, two repeats each. Patchsmith now refuses writes outside the named files and needs a net edit there before it can finish. A complete brief returned as a message is accepted and labeled. Results are pending. The earlier stopped run stays on record. No Qwen run or default change. E80 stays stopped and E39 remains open.
+
+The protocol was frozen before the first scored attempt. A [reduced record](v2-protocol.json) lists its hash and settings. The order, tasks, server settings, budgets, independent judge and practical rule match the first run. The setup must verify at least 12 of 15 tasks in each repeat with no applied change outside the named files. No scored retries and no attempts carried over.
+
+What changed after the two failures below:
+
+1. Brief delivery. A brief file created by pi is used as is. If pi created no file but its complete final message is a Markdown brief that meets the format and length checks and names every target file, the runner writes that text unchanged. Each attempt records which channel was used.
+2. Edit scope. Patchsmith d421ba6 has an opt-in strict mode. It refuses native writes outside the exact listed files and does not finish on passing tests without a net edit in them. This revision has not been published. A refused write is reported separately from an applied change.
+3. Tools. The unavailable find tool is no longer offered to pi. Its prompt says not to create a reproduction script and explains the message fallback.
+4. Judging. A candidate that hangs an independent check past 300 seconds now counts as a failed attempt instead of stopping the run.
+
+We replayed both original failures offline before launch. The missing Click brief was recovered and the Rich false success was refused. An excluded addition repair passed end to end. These checks do not measure repair quality.
+
+The fixes were designed after seeing failures on two of these tasks, and all tasks were exposed in earlier work. This run cannot isolate the effect of any one change, compare Gemma with Qwen, show human acceptance or predict results on unseen tasks. The original stop record follows.
+
 # Gemma repository pilot stopped on a false success
 
 The Gemma-only pi and Patchsmith run stopped on a scope violation after two of 30 attempts. One brief was missing on disk. The other led to a reproduction script with no fix. Patchsmith reported success, but the upstream regression failed. The setup missed the practical gate. There is no model accuracy estimate. No Qwen run or default change. E80 stays stopped and E39 remains open.
