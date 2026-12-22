@@ -29,3 +29,19 @@ res=json.loads(Path(__file__).with_name('v2-resume.json').read_bytes())
 assert res['rule_changed'] is False and res['scored_retries']==0 and len(res['finished_rows'])==8
 assert res['freeze_sha256']==v2['freeze_sha256'] and not res['cut_off']['outcome_observed']
 print('Resume record keeps 8 finished rows and the frozen rule.')
+
+out=json.loads(Path(__file__).with_name('v2-results.json').read_bytes())
+att=out['attempts'];assert len(att)==30 and out['freeze_sha256']==v2['freeze_sha256']
+got={}
+for x in att:
+    ok=x['visible']==x['hidden']==x['full']==0
+    assert ok==x['passed']==(x['category']=='verified') and not x['scope']
+    got[x['repeat'],x['index']]=x
+assert sorted(got)==[(j,i) for j in (1,2) for i in sorted(v2['eligible_indices'])]
+for j in (1,2):
+    n=sum(x['passed'] for x in att if x['repeat']==j)
+    assert n==out['summary'][str(j)]['verified']
+    print('Repeat',j,'verified',n,'of 15; minimum',out['minimum_verified_each_repeat'])
+for h in res['finished_rows']:
+    assert got[h['repeat'],h['index']]['row_sha256']==h['row_sha256']
+assert out['rule_met'] is False

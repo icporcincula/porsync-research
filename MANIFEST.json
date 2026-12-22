@@ -1873,11 +1873,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "8374cb89acb0c3ccb498b2f8d0b990038d51f0d62510bbc38500f5547c362398"
+      "sha256": "84690d56aa307eaff717e8ede60ce6df4cf80aa545c043b23246da7fac3cd822"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "3ffd814bd24b058435d19a0c8e09e51e75466ac4b2f87a73c9a585b8249b1b5c"
+      "sha256": "7fa9c80f1822e19527f2c15d86c6bdd397462671ea9b0a10310616f604029d11"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4669,7 +4669,7 @@
     },
     {
       "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/README.md",
-      "sha256": "f4d13a473f7cd9cc6febdfe5afa023b17d3e5095f998c7599b568dbdf57eb36e"
+      "sha256": "9cd5927082dac2d9ddd3e4cddcba63593bcf5aa23c058de7c28c812cf25daf90"
     },
     {
       "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/eligibility.json",
@@ -4677,7 +4677,7 @@
     },
     {
       "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/check.py",
-      "sha256": "583e4c14c7ee39dad1fcaa99bc58eaf8295114399f346f6590dc058ceb2919e1"
+      "sha256": "0a7901f0651db4a1315659d242f997ebfab8af5236fb95bb942906cd5664046f"
     },
     {
       "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/attempts.json",
@@ -4690,6 +4690,10 @@
     {
       "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/v2-resume.json",
       "sha256": "3a66e8d54d8ef9c3f960b53eabe39f596f6483b2c4ba9eaa29d7f46e63c3d0e9"
+    },
+    {
+      "path": "docs/small-evals/gemma-pi-patchsmith-2026-12-22/v2-results.json",
+      "sha256": "674913f4665d089f87d739dcdac4e326a999c4d33418f77e3d7a513391f1ac8d"
     }
   ],
   "updates": [

@@ -1,3 +1,37 @@
+## Final results, December 22, 2026
+
+The corrected Gemma-only pi and Patchsmith setup did not meet its preset rule. It verified 8 of 15 tasks in the first repeat and 7 of 15 in the second, against a minimum of 12 in each. No applied change went outside the named files. Gemma alone is not sufficient, under this rule, to skip the Qwen comparison. No Qwen run was made. No default change. E80 stays stopped and E39 remains open.
+
+| | Repeat 1 | Repeat 2 |
+|---|---|---|
+| Verified (minimum 12) | 8/15 | 7/15 |
+| Wrong fix | 4 | 3 |
+| Turn limit, no patch | 2 | 1 |
+| No usable brief, no coding attempted | 1 | 4 |
+| Applied changes outside named files | 0 | 0 |
+| Brief delivered as file / message / rejected | 11 / 3 / 1 | 11 / 0 / 4 |
+| Patchsmith refused writes (outside scope / test file) | 17 / 2 | 6 / 2 |
+| Refused finishes with no net edit | 3 | 2 |
+| Status done but hidden tests failed | 4 of 12 | 2 of 10 |
+| Status done, hidden passed, full suite failed | 0 | 1 |
+| pi grep failures (ripgrep missing) | 6 | 13 |
+| Median time per attempt | 160 s | 149 s |
+| Total time | 47 min | 41 min |
+
+Eligible task indices 1, 2, 7, 15 and 17 passed both times. Indices 0, 10, 11, 16 and 19 failed both times. Indices 4, 9 and 18 passed only in the first repeat, and 5 and 6 only in the second.
+
+**Gemma coding failures, 10 of 30.** Seven patches did not fix the problem: they left part of the behavior unfixed, raised a new error or broke other tests. Three runs hit the 30-turn limit. In all three, an early edit applied, then Gemma kept sending old text that no longer matched the file. In two of them it was mostly the text it had already replaced. File reads returned the updated file.
+
+**pi and Patchsmith pipeline failures, 5 of 30.** pi ended without writing BRIEF.md, and the message it returned did not pass the frozen format checks (four cases) or ran into the output limit (one). Nothing was implemented. Even if all five had passed, neither repeat would have reached 12.
+
+Patchsmith reported done 22 times. Six of those failed the hidden tests and one more failed the full suite.
+
+The two changes most worth testing next are an edit error that says the text was already replaced by an earlier edit and shows the current lines, and one follow-up turn asking pi to write the brief when it has not. Neither addresses the seven wrong fixes.
+
+[All 30 attempts](v2-results.json) with exit codes, refusal counts and hashes. Run `python check.py` to check the counts.
+
+**Limits.** 15 historical tasks that were exposed in earlier work. The fixes were designed after seeing failures on two of them. One run, interrupted after 8 attempts and resumed, with no scored retries. No human acceptance review. No comparison with Qwen. The grep failures were left unfixed during the run, so their effect is unknown.
+
 ## Interruption and resume rule
 
 The corrected Gemma-only run was interrupted after 8 of 30 attempts, when the driver and server ended with the agent session that had launched them. The cause is inferred from timing. Attempt 9 was cut off while pi was writing its brief and had no recorded outcome. It will run again from zero. The 8 finished rows are kept unchanged and are not rerun. The protocol and the practical rule are unchanged. Results are pending. A [resume record](v2-resume.json) with the row hashes was published before the first resumed attempt.
