@@ -1,0 +1,339 @@
+{
+ "tasks": [
+  {
+   "index": 0,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 1,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 2,
+   "repo": "marshmallow",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 3,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 1,
+    "refFull": 1,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": false,
+   "eligible": false
+  },
+  {
+   "index": 4,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 5,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 6,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 7,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 8,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 2,
+    "refFull": 2,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": false
+  },
+  {
+   "index": 9,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 10,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 11,
+   "repo": "rich",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 12,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 1,
+    "refFull": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": false
+  },
+  {
+   "index": 13,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 1,
+    "refFull": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": false
+  },
+  {
+   "index": 14,
+   "repo": "marshmallow",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 1,
+    "refFull": 1,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": false,
+   "eligible": false
+  },
+  {
+   "index": 15,
+   "repo": "marshmallow",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseEnv": 1,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refEnv": 1,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 16,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 17,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 18,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  },
+  {
+   "index": 19,
+   "repo": "click",
+   "results": {
+    "baseVisible": 0,
+    "baseFull": 0,
+    "baseHidden": 1,
+    "refVisible": 0,
+    "refFull": 0,
+    "refHidden": 0,
+    "refCombined": 0
+   },
+   "env_match": true,
+   "eligible": true
+  }
+ ],
+ "minimum_each": 12,
+ "repeats": 2,
+ "freeze_sha256": "679f6e667ea0d27d9a25cae77372dfb560ed6203bbec74f72ce300a6a61a0952",
+ "source_matrix_sha256": "23c020f9c2315c850ad8550fde834ed4127df1e5d560a9792597c29602b268e7",
+ "task_manifest_sha256": "b59f63e5c31f168a3ff928309721ec793fc5064d4b326f36894519a8129b261e",
+ "engine_sha256": "d560556aa314c0da5722aeb1d72953ce2f48ab89f53a0a8146ae7921f204de9f",
+ "scripts": {
+  "run.py": "82dca92574f7ac54663ef8ef4e2171df0f666ff3fbdec18347086b31e5e002d5",
+  "pipeline.py": "1be530ae6e3152fd81d5b1deb8075cf63ce33b9eccdc3127aba6863ec3ea8ea1",
+  "fixture.py": "cd37b3259531b405bc1eb380348317858f4e474002e9f263a169349fb827a2ec",
+  "server.py": "b253aa8f51896b2519b674157c5940e75dbe9eaf1d66ce1f4a6c68381d47c4c1",
+  "gate.py": "1a78ab019a260ac904f7a292f31c684d450078cab463680efe7b92a5580e59b7",
+  "guard.ts": "0957d5759437b18df1b71e56a51e2dd12a5e35adee5d8337b318cce47efe1d26",
+  "run_pytest.py": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640"
+ }
+}

@@ -1,3 +1,5 @@
+2026-12-22 - [Gemma pi and Patchsmith pilot](docs/small-evals/gemma-pi-patchsmith-2026-12-22/README.md). Gemma 4 26B is writing pi briefs and implementing them through Patchsmith v5. Fifteen of 20 historical tasks qualified for two repeats. Five failed the original visible checks with upstream fixes. Final scores are pending. Qwen and E80 stay off. Defaults are unchanged and E39 remains open.
+
 2026-12-21 - [Gemma speculative decoding results](docs/small-evals/gemma-speculation-2026-12-21/README.md) - Both settings passed 41/48. Drafting delivered 47.6% more passes per operational hour on 24 historical problems. Scoring complete. Defaults unchanged and E39 remains open.
 
 2026-12-21 - [Gemma speculation scoring blocker](docs/small-evals/gemma-speculation-2026-12-21/README.md): all96 inference attempts complete; zero candidate scores. New scoring guard mistook reused PID for original driver; NEW STOP preserved, no relaunch. Exact control output present, no success receipt. Reduced inference accounting only; GG deferred, defaults unchanged, E39 unresolved.
