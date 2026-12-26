@@ -1,3 +1,5 @@
+2026-12-26 - [Trusted verification and recovery: preparation](docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md). 50 cases and the harness are frozen and checked offline with scripted replies. No model has run; there is no result.
+
 2026-12-26 - [Three more vision reviewers](docs/small-evals/vision-review-2026-12-26/README.md). Qwen3.5-4B named 5/16 target defects, Qwen3-VL-8B 2/16 and Gemma 3 4B 1/16. Archived Qwen4 named 12/16. E39 remains open.
 
 2026-12-26 - [Small vision reviewer](docs/small-evals/vision-review-2026-12-26/README.md). The 4B model flagged one of 16 target defects with the production prompt. Qwen4 flagged 12. Keep manual review. E39 remains open.
