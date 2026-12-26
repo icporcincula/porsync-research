@@ -2,6 +2,12 @@
   "release": "2026-11-16",
   "source_revision": "b8089e63a33a22515c73c2f7d8144c87b8489c80",
   "sources": [
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-run.json", "source_sha256": "a7f88fa3f09301deaf7842de0a5fcde3bb3140db0d6c1756d533e938b6d56ffc", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-run.json", "source_sha256": "eadc695796e10cc64965fdae014264fd0d46177035c0d2721ea57e5282337c4c", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-run.json", "source_sha256": "78a42d0523adc2b1b0a3b70c764251443706b410cd2fa4bd925c124dfc337507", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-memory.txt", "source_sha256": "d760302d4cb7d5d948063956e71731b918e58e1b422c3a8e5706a96eb628edb5", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-memory.txt", "source_sha256": "f06ea007d9029e8c0eb25b1197267c534c47aee32297afcbfb723fc533c9f74d", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-memory.txt", "source_sha256": "dff2c10a4aceedb020a134619aa16d40de90e373dbec8b7d6b10824598b7a16d", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
     {"path": "docs/small-evals/vision-review-2026-12-26/withheld/qwen.json", "source_sha256": "2d79321f191ec74a17a1d586bad04048438b1fb4a9f3b2f0e848b0870b210cfd", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
     {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl4.json", "source_sha256": "3b2ff9d001537758c232c7644ea629b7aac2e2b64b34d1c3cc890ecbf597c5bb", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
     {"path": "docs/small-evals/vision-review-2026-12-26/withheld/check.json", "source_sha256": "e3931192e7b028a07754d025c8953f5478b7d6a97eea53ad0f44627b712b235a", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
@@ -1840,8 +1846,9 @@
     }
   ],
   "files": [
-    {"path": "docs/small-evals/vision-review-2026-12-26/README.md", "sha256": "27bc605d2da76908175db597f1b3409ce909cb29cbaeefef532d5b34a2780116"},
-    {"path": "docs/small-evals/vision-review-2026-12-26/results.json", "sha256": "84d2fd01273364b61b1eeff7316074f84431372ab9c8661940d13c94cdef2886"},
+
+    {"path": "docs/small-evals/vision-review-2026-12-26/README.md", "sha256": "8c3be0e417d92886c5e544bd114c90c93da039664ee6703a958bc7cc7436692a"},
+    {"path": "docs/small-evals/vision-review-2026-12-26/results.json", "sha256": "7ce8ff8b4f2e20c0a0b870698cbb9cd3636ec66103532eeee305e94b3de3d4ab"},
     {"path": "docs/small-evals/vision-review-2026-12-26/score.py", "sha256": "67d68b29df293562ade9811041298e2224500b1dcbaf445accf481282a024537"},
     {
       "path": "packages/porsync-eval/.gitignore",
@@ -1881,11 +1888,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "52cc97a20737ef5e75a7f9c709a0a4b5ab126d974ef8ef63d6058d246513ecb9"
+      "sha256": "422fa4951153e8bdc8ba7c6b6c73b42567e9f9902a7f19d7b525a4d13262a2e8"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "a3cfe77985017230b1ff7fa90301ebab68a17f6c7afbd4ecc29e78fe2cb937a0"
+      "sha256": "41a28c82d7ab2b902a7141ea8d21f5aa86f2f2dd9b1f8a309d48d58c799c5543"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",

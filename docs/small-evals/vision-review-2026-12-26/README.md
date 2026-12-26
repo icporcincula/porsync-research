@@ -1,4 +1,24 @@
-# Can a 4B vision model review basketball illustrations?
+# Vision reviewers for basketball illustrations
+
+## Three more reviewers, 26 December 2026
+
+All three used the production prompt and one pass with the settings below. Each input image SHA-256 and prompt matched the saved Qwen3-VL-4B production run. The same 34 items are reused, so this is a screen for candidates. No training or change to production. Rank by the count of labeled problems explicitly flagged in the defects field. A denial, a generic complaint, a different defect or an unparseable response earns no hit. Responses were shuffled within each defective case for manual grading. Style can reveal the model. Good-score counts at 90 are illustrative and do not measure all false alarms.
+
+| Reviewer | Still hits /9 | Sheet hits /7 | Parsed /34 | AUC | Median seconds | Total seconds | GiB |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Qwen3.5-4B | 2 | 3 | 29 | .726 | 1.935 | 142.08 | 4.04 |
+| Qwen3-VL-8B | 2 | 0 | 34 | .562 | 2.395 | 88.58 | 7.05 |
+| Gemma 3 4B | 0 | 1 | 34 | .755 | 2.080 | 69.14 | 3.91 |
+
+Qwen3.5 led on identifying the target, far below Qwen4's 12/16. It caught both face violations, multiple balls and an exposed stamp underside. We credited the contested shot because it flagged the failed upward exit and the defender's involvement, though it did not clearly describe possession. Excluding it gives 4/16. Five token-limit failures included two bad, one good and two ambiguous cases. Its batch took almost as long as the historical Qwen4 pass (149.86 s).
+
+The 8B caught the two faces. Gemma caught the double ball. We did not count a generic text-or-logo complaint on a stamp as identifying its emblem. Gemma ranked best among the new models, but gave all ten sheets scores below 90, including all three usable ones. At 90, defective/usable counts passing were 11/12 for Qwen3.5, 13/13 for 8B and 3/9 for Gemma, with invalid answers held for review. Keep Qwen4 and manual inspection. Test any future routing rule on new material.
+
+Memory is the largest Windows dedicated allocation sampled for each server process, excluding shared memory. Samples can miss spikes. Background GPU work overlapped some requests, so timings are indicative. Request totals sum rounded durations across 34 cases, including failures, excluding startup. JSON validity uses the original extraction of an object between the first and last braces after a normal stop, allowing markdown fences. AUC excludes missing scores.
+
+The three Q4_K_M builds ran in llama.cpp 11408 with the same 8192 context and 1600 output limit. Qwen3.5 used reasoning off for direct responses. Projectors were F16 for both 4B models and Q8_0 for 8B. Pinned sources are [unsloth/Qwen3.5-4B-GGUF](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/tree/e87f176479d0855a907a41277aca2f8ee7a09523), [ggml-org/gemma-3-4b-it-GGUF](https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/tree/d0976223747697cb51e056d85c532013931fe52e), [Qwen/Qwen3-VL-8B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/tree/f982a07559d4a2f6c8744d840bf6fccab30eea96). The original first comparison follows.
+
+## Original 4B comparison
 
 Keep the current reviewer and manual inspection. With the production prompt Qwen3-VL identified the double ball but missed every targeted still defect. Its scores are unsafe for automatic approval.
 

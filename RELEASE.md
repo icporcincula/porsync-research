@@ -1,3 +1,5 @@
+2026-12-26 - [Three more vision reviewers](docs/small-evals/vision-review-2026-12-26/README.md). Qwen3.5-4B named 5/16 target defects, Qwen3-VL-8B 2/16 and Gemma 3 4B 1/16. Archived Qwen4 named 12/16. E39 remains open.
+
 2026-12-26 - [Small vision reviewer](docs/small-evals/vision-review-2026-12-26/README.md). The 4B model flagged one of 16 target defects with the production prompt. Qwen4 flagged 12. Keep manual review. E39 remains open.
 
 2026-12-22 - [Gemma vs Qwen in pi + Patchsmith](docs/small-evals/gemma-qwen-pi-patchsmith-2026-12-22/README.md). Gemma 4 26B verified 19 of 30 attempts and Qwen4 35B 21 of 30 in pi + Patchsmith on 15 previously used repository tasks, two repeats each. A 2-task lead is under the frozen 4-task margin, so the models count as level on quality and the frozen rule picks Qwen on time: 97 against 244 seconds of attempt time per verified task. Neither model reached 12 of 15 in either repeat. The fixes were chosen after reading Gemma failures on these tasks. No default has been changed.
