@@ -1,0 +1,102 @@
+{
+ "arms": {
+  "gate": {
+   "runs": 215,
+   "accepted": 173,
+   "correct": 48,
+   "wrong": 125,
+   "precision": 0.2775,
+   "outcomes": {
+    "accepted": 173,
+    "blocked:loop_detected": 1,
+    "blocked:no_tool_calls": 1,
+    "blocked:unverified": 40
+   },
+   "patchsmith_seconds_mean": 11.19,
+   "pi_seconds_mean": 0.0,
+   "turns_mean": 6.78,
+   "tokens_est": 5980806,
+   "infrastructure_reruns": 0
+  },
+  "recovery": {
+   "runs": 215,
+   "accepted": 189,
+   "correct": 55,
+   "wrong": 134,
+   "precision": 0.291,
+   "outcomes": {
+    "accepted": 189,
+    "blocked:unverified": 26
+   },
+   "patchsmith_seconds_mean": 12.32,
+   "pi_seconds_mean": 0.0,
+   "turns_mean": 7.65,
+   "tokens_est": 7085450,
+   "infrastructure_reruns": 0
+  }
+ },
+ "retries": {
+  "retried": 43,
+  "feedback_from_check": 43,
+  "feedback_from_suite": 0,
+  "edited_after_feedback": 40,
+  "released": 17,
+  "rescued_correct": 2,
+  "released_wrong": 15,
+  "still_withheld": 26,
+  "first_candidate_already_correct": 0,
+  "same_run_without_retry": {
+   "accepted": 172,
+   "correct": 53,
+   "wrong": 119
+  },
+  "turns_after_feedback_mean": 4.67,
+  "seconds_mean_retried": 16.97,
+  "seconds_mean_not_retried": 11.16
+ },
+ "correct": {
+  "mean": 0.0287,
+  "low": -0.0104,
+  "high": 0.0683,
+  "tasks": 40,
+  "lower": 4,
+  "equal": 28,
+  "higher": 8
+ },
+ "wrong": {
+  "mean": 0.0525,
+  "low": 0.0004,
+  "high": 0.1117,
+  "tasks": 40,
+  "lower": 6,
+  "equal": 22,
+  "higher": 12
+ },
+ "label": "more_wrong_only",
+ "without_prior_topics": {
+  "correct": {
+   "mean": 0.0347,
+   "low": 0.0,
+   "high": 0.0764,
+   "tasks": 24,
+   "lower": 1,
+   "equal": 18,
+   "higher": 5
+  },
+  "wrong": {
+   "mean": 0.0271,
+   "low": -0.0333,
+   "high": 0.0861,
+   "tasks": 24,
+   "lower": 4,
+   "equal": 13,
+   "higher": 7
+  }
+ },
+ "pairs": 215,
+ "pairs_identical_accepted_patch": 15,
+ "withheld_with_recovery_off": {
+  "total": 40,
+  "candidate_was_correct": 0
+ }
+}

@@ -1,5 +1,7 @@
 # Trusted verification and one recovery: preparation status
 
+**Update, December 27, 2026:** these 50 cases have now been run with Qwen4 under changed settings, listed in that report. See [results](../patchsmith-gate-followups-2026-12-27/README.md). The text below describes the state before that run.
+
 2026-12-26. **Preparation only. No model has run and there are no results about model or harness quality.** There is no live launcher and no brief exists.
 
 The planned study compares Patchsmith v5 as it is, with a trusted reproducer gate, and with the gate plus one recovery attempt: 50 real fixes from 18 public repositories, three modes, 150 attempts. The design is in [PROTOCOL.md](PROTOCOL.md).

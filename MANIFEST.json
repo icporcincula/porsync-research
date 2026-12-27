@@ -1848,8 +1848,13 @@
     }
   ],
   "files": [
+    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/README.md", "sha256": "027affd6545ff0166d88578e47c6af55f8a28e98d5e12390c2a5cc97cf3e7d03"},
+    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/check.py", "sha256": "f9e96354aa0bc21eb29efc1b81bb8002b1ddd92602c95f217383efd4aefc073c"},
+    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/next-protocol.md", "sha256": "d229fe6332915b1747893fab0684439b3d1feb0f2225213b80c8568896ddec34"},
+    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/protocol.md", "sha256": "7524ee3c0c496929dbc1fc0279a6e7947eabae725980d7c635de7ecbc3b2c0fd"},
+    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/results.json", "sha256": "ec2bb2be3f0eb4ed5934d7da03e7e8178d437dcf37607c57484d3c52043be755"},
     {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md", "sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a"},
-    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md", "sha256": "035adec3a9a14149503945f58c25b5e0978a9a1abaaef102ec7cd16cc2495ea9"},
+    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md", "sha256": "8515b32d8ab2e7bf8d4a47b90428e39f90b9567316c9194d281642da093fa0a2"},
 
     {"path": "docs/small-evals/vision-review-2026-12-26/README.md", "sha256": "8c3be0e417d92886c5e544bd114c90c93da039664ee6703a958bc7cc7436692a"},
     {"path": "docs/small-evals/vision-review-2026-12-26/results.json", "sha256": "7ce8ff8b4f2e20c0a0b870698cbb9cd3636ec66103532eeee305e94b3de3d4ab"},
@@ -1892,11 +1897,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f8bc74f9f16e9c212e4535b2ad7fd7bde0d7d1a87b53241e8f7354dfa5401a85"
+      "sha256": "4260e9797a66a38af46b7be3f3ded3ca96f8a5645662ab366e7e4432c470c9a8"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "480cdafaf2d6ad54e4947314a3aa650fd49f3864c50b8ae6308212983d387496"
+      "sha256": "1708742df67ac7fb3c44c67db7ccb61e2d6a939754418761a5a8e0085c756237"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4769,7 +4774,23 @@
     {
       "path": "docs/small-evals/gemma-qwen-pi-patchsmith-2026-12-22/scripts/run_pytest.py",
       "sha256": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640"
-    }
+    },
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analysis.json", "sha256": "e896b9c28d1b580b6a0380972ac1a9f2f97952ecaacb65235658f88aa4772556"},
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analyze.py", "sha256": "6634610a1a3017373fc790d6a0d5d100cf9116656d8025c549ae97d3a9c5466c"},
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/check.py", "sha256": "a8b657c0d89291a611b79e3af4d47d7c362fc3668cfc9fff28c6be2fd1becdf8"},
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/protocol.md", "sha256": "8d4a78fb04684564cf2f0dceefb04f0f2aef3adcd9249beb98954d64a0306afc"},
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/README.md", "sha256": "ce2bc5ce585468916e89160bab7cd2501f32688c31bb40ab4dad5543db83f651"},
+    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/results.json", "sha256": "74b1fabe91895a4dbc083275d48a01d602854db74254553284267c071647d1cd"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-a.json", "sha256": "d1d8f5b88bb0b92c25583e24905c147b677bdf89d686b75e35c51c56b17e1601"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-b.json", "sha256": "a0506826ce4d360131b334f3f4836d7993e24d6e1f4dc487b1bc0f56ac388889"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-c.json", "sha256": "a6f87fcfb3a7ad2534e0a1872c9dcf08b1dbc0990c848c1ee122df199d8a878c"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze.py", "sha256": "18c89e7b698be42393bfc7352d0047700121122dbad134b649dcf17981fcff0b"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze_real_repos.py", "sha256": "2820bf9b70a8ff94df562d8006674b1e8d0293c390b378a3b1d01d8979562ff6"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/check.py", "sha256": "c0cb939121e7446c20e0f7007e7d1ec61e44728b8daba61b7225870f2773ee11"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/missing-briefs.json", "sha256": "93bb37c5824452edaf0e53a25480bd1c92c5a30032a79e4439d7245558262911"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/protocol.md", "sha256": "35bf1691539a5961293f999bb27f6da4a47896992ad7d701cabb1ef5da974db9"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/README.md", "sha256": "eb42a410b6579234904544debfd59e34177bf7b2d459faa4810bd7d6ab4c6327"},
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/results.json", "sha256": "8f9e3273b76a797d304949f01ed5e5087c5045f1147bef056e69c32f421543e9"}
   ],
   "updates": [
     {
@@ -6095,5 +6116,79 @@
     "results": "docs/small-evals/gemma-speculation-2026-12-21/scored.json",
     "provenance": "docs/small-evals/gemma-speculation-2026-12-21/resume-provenance.json",
     "freeze_sha256": "9afc47587c22af99e3c6e21c7bc62c84489241dd3e01e10dcda172364cd6402f"
+  },
+  "patchsmith_gate_off_on_2026_12_26": {
+    "private_source_sha256": {
+      "attempts.jsonl": "366c5a12987e56225e88db83d8df00181cac327ef544913a6a2ee15c14d3432e",
+      "scores.jsonl": "df888cd2797615329c130c430260e322351804eb6786bf934d85b2e394ecd5d1",
+      "manifest.json": "3396e42f82821a1be1cfa5356641879055818efe24426f2b679bae40fa88c135",
+      "freeze.json": "edf4b431c4368d7963d575633927de827fcf436022b0f0c362d3d9a41670bbaf",
+      "drive.py": "1a4846fcf06c4b7a3f0127eef0b31ccb25f1d5fc6900738251cd910327a69576"
+    },
+    "released_unchanged": [
+      "protocol.md",
+      "analyze.py",
+      "analysis.json"
+    ],
+    "transformations": [
+      "results.json: private task ids replaced by schedule indices; check hashes, start times and internal fields dropped; judge results joined to runs"
+    ],
+    "withheld": "task text, tests, checks, briefs, patches, transcripts, logs, runner"
+  },
+  "patchsmith_gate_followups_2026_12_27": {
+    "private_source_sha256": {
+      "PROTOCOL.md": "5c49a39b5ea32b325323e2545ba359781733d04be05152d36f6f37266e5bd862",
+      "freeze.json": "985756b94497a801e6220a17417d3dacb68cb62d5bd5c72fc407c63914cade9b",
+      "schedule.json": "3731b3d913a98a1c54467ba41d382fdb47d1ad42064664a924ec17727e255c04",
+      "drive.py": "64c3b34f61abbd4d3a775b025875934b2e48b752aab55a9a170cb532bb1a6f4b",
+      "verify_results.py": "6b68c064a6ac20eb9232a4fa8d97127afc6f8e7637cb13369b5791a1e4bb77c9",
+      "attempts-a.jsonl": "3d9ae26d5d1868b37a020023d76aaf65457634855e08a9eceb84c7e92882bb86",
+      "attempts-b.jsonl": "e77ce5149cad3175ca61c086a86753c73d8054b04ef96123fe1abf8a712bf5c4",
+      "attempts-c.jsonl": "9db8b5a450bc58c6c3fb3b001c2134040f2c2095f9014ca9848f2ff9c52009be",
+      "scores-a.jsonl": "2c529c6c5449434ab2812e2081650dc69d842da8cf39b1ffcc8de95c078eb666",
+      "scores-b.jsonl": "9a474cbb6828bc0bbeec1631aa207d6e14c2c56704ab7d9919b62ad3c066de3f",
+      "scores-c.jsonl": "ef80743e88f23fb6dbdfb3d13bc803386f9e0d9cd2c36c92928fc7d9d00f2d2a",
+      "analyze.py": "6979cc8be4be02625b73772f675cc27c5befbf432b8bbefd8b1ecca66f5e24d2"
+    },
+    "released_unchanged": [
+      "analyze_real_repos.py",
+      "analysis-a.json",
+      "analysis-b.json",
+      "analysis-c.json"
+    ],
+    "transformations": [
+      "protocol.md: local path replaced by study description",
+      "analyze.py: one private file path replaced",
+      "results.json: task, case and repository ids replaced by opaque numbers; start times, check hashes and internal fields dropped; scores joined to runs",
+      "missing-briefs.json: run numbers dropped"
+    ],
+    "withheld": "task text, case identities, tests, reproducers, briefs, patches, feedback text, transcripts, logs, runner"
+  },
+  "patchsmith_adjacent_check_2026_12_27": {
+    "private_source_sha256": {
+      "nine/SHA256SUMS": "572473c97ebf932d2acbd74a90d030b7ddede02a22d97edbe75efaf5c486800a",
+      "nine/probes/SHA256SUMS": "e099c668630b7db81bf9566c9f325b452fadadc81feae5ecaa4c0a7ac445fd1d",
+      "fresh/SHA256SUMS": "7d9360649f4f5529d33c06ce183a955df3cbffa479734a78fddca49cc95873ad",
+      "blind_score.py": "b252d5a77c89918588ca7fc42ef84f137a8fe8a48c830686f5fae5d4dd8ed0c2",
+      "blind_nodes.py": "68f962e0dd56390b6caac8e2ec1f3b10fb17aff593cfd262cb8abcf82999f564",
+      "blind_probes.py": "cfc95e68ef2ca0d59322693f6abeca8f24c25613e06d27c7fabe7be11d8abdbb",
+      "select_fresh.py": "f0cc9b12feb4269a9b0c6d2d736e65211d0154b320555981fc9e44699445f8d6",
+      "validate.py": "5f4c8c417fd4f42dad1bf1499e6a63104a4c9d9b15d931ca688a459cc53e8a84",
+      "variants.py": "9cfb07538bc24bf5573dc63906b4507deee50f9d3ae6971be7d2eb94fa44a427",
+      "PROTOCOL.md": "7524ee3c0c496929dbc1fc0279a6e7947eabae725980d7c635de7ecbc3b2c0fd",
+      "NEXT-PROTOCOL.md": "2a499e790a5327a91dcf3af58b79f41393a8d5b2038cfcee119db4b1956373fd",
+      "nine-patches.jsonl": "58b98a6962ee188bd59aa9e2799f2f815be853f8954e82db85a1bcc2d7fb24ba",
+      "fresh-checks.jsonl": "4700031e9ee30d1791a2593e8e160edac906bc144845977291e33db0a5c9ce82",
+      "fresh-variants.jsonl": "6851b2785b468285494abe0d40e0dd12d3494cd9af982ebd67f768da0ece04a8"
+    },
+    "released_unchanged": [
+      "protocol.md"
+    ],
+    "transformations": [
+      "next-protocol.md: one private path replaced",
+      "results.json: case, repository, probe and variant ids replaced by opaque numbers or dropped; upstream test names reduced to counts",
+      "gate follow-ups README: one note about two doubtful labels added; results unchanged"
+    ],
+    "withheld": "bug identities, issues, checks, probes, test names, patches, error text, runner"
   }
 }

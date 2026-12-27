@@ -1,0 +1,619 @@
+{
+ "affected": {
+  "current": {
+   "runs": 48,
+   "accepted": 34,
+   "correct": 3,
+   "wrong": 31,
+   "precision": 0.0882,
+   "outcomes": {
+    "accepted": 34,
+    "blocked:no_brief": 3,
+    "blocked:unverified": 11
+   },
+   "patchsmith_seconds_mean": 10.57,
+   "pi_seconds_mean": 18.48,
+   "turns_mean": 7.17,
+   "tokens_est": 1513029,
+   "infrastructure_reruns": 0,
+   "usable_briefs": 45,
+   "second_try": 40,
+   "rejected_words": [
+    [
+     432
+    ],
+    [
+     406
+    ],
+    [
+     446
+    ],
+    [
+     413
+    ],
+    [
+     423
+    ],
+    [
+     444
+    ],
+    [
+     502
+    ],
+    [
+     484
+    ],
+    [
+     456
+    ],
+    [
+     470,
+     408
+    ],
+    [
+     439
+    ],
+    [
+     477
+    ],
+    [
+     432
+    ],
+    [
+     451
+    ],
+    [
+     417
+    ],
+    [
+     525
+    ],
+    [
+     500
+    ],
+    [
+     418
+    ],
+    [
+     437
+    ],
+    [
+     413
+    ],
+    [
+     449
+    ],
+    [
+     420
+    ],
+    [
+     435
+    ],
+    [
+     492
+    ],
+    [
+     437
+    ],
+    [
+     575,
+     432
+    ],
+    [
+     467
+    ],
+    [
+     485
+    ],
+    [
+     400
+    ],
+    [
+     480
+    ],
+    [
+     430
+    ],
+    [
+     473
+    ],
+    [
+     463
+    ],
+    [
+     447
+    ],
+    [
+     447
+    ],
+    [
+     447
+    ],
+    [
+     412
+    ],
+    [
+     440
+    ],
+    [
+     426,
+     418
+    ],
+    [
+     499
+    ]
+   ],
+   "brief_words": [
+    293,
+    312,
+    326,
+    331,
+    334,
+    335,
+    340,
+    340,
+    341,
+    341,
+    343,
+    348,
+    351,
+    352,
+    353,
+    353,
+    353,
+    356,
+    357,
+    360,
+    361,
+    363,
+    363,
+    364,
+    365,
+    365,
+    367,
+    368,
+    374,
+    376,
+    377,
+    377,
+    377,
+    380,
+    381,
+    382,
+    382,
+    382,
+    384,
+    384,
+    385,
+    388,
+    394,
+    397,
+    398
+   ]
+  },
+  "counted": {
+   "runs": 48,
+   "accepted": 34,
+   "correct": 2,
+   "wrong": 32,
+   "precision": 0.0588,
+   "outcomes": {
+    "accepted": 34,
+    "blocked:max_turns": 1,
+    "blocked:no_brief": 1,
+    "blocked:unverified": 12
+   },
+   "patchsmith_seconds_mean": 11.08,
+   "pi_seconds_mean": 19.43,
+   "turns_mean": 7.29,
+   "tokens_est": 1534753,
+   "infrastructure_reruns": 0,
+   "usable_briefs": 47,
+   "second_try": 36,
+   "rejected_words": [
+    [
+     405
+    ],
+    [
+     466
+    ],
+    [
+     410
+    ],
+    [
+     461
+    ],
+    [
+     453
+    ],
+    [
+     411
+    ],
+    [
+     427
+    ],
+    [
+     426
+    ],
+    [
+     464
+    ],
+    [
+     456,
+     400
+    ],
+    [
+     420
+    ],
+    [
+     613
+    ],
+    [
+     455
+    ],
+    [
+     438
+    ],
+    [
+     460
+    ],
+    [
+     408
+    ],
+    [
+     440
+    ],
+    [
+     476
+    ],
+    [
+     423
+    ],
+    [
+     404
+    ],
+    [
+     517
+    ],
+    [
+     448
+    ],
+    [
+     458
+    ],
+    [
+     429
+    ],
+    [
+     440
+    ],
+    [
+     537
+    ],
+    [
+     413
+    ],
+    [
+     476
+    ],
+    [
+     528
+    ],
+    [
+     403
+    ],
+    [
+     456
+    ],
+    [
+     452
+    ],
+    [
+     487
+    ],
+    [
+     434
+    ],
+    [
+     436
+    ],
+    [
+     438
+    ]
+   ],
+   "brief_words": [
+    299,
+    314,
+    315,
+    315,
+    316,
+    316,
+    317,
+    317,
+    317,
+    318,
+    321,
+    327,
+    330,
+    331,
+    332,
+    337,
+    337,
+    338,
+    338,
+    341,
+    341,
+    343,
+    347,
+    349,
+    349,
+    351,
+    353,
+    353,
+    355,
+    357,
+    358,
+    358,
+    358,
+    359,
+    362,
+    363,
+    371,
+    371,
+    375,
+    375,
+    377,
+    382,
+    383,
+    390,
+    393,
+    396,
+    399
+   ]
+  },
+  "counted_minus_current": {
+   "usable": {
+    "mean": 0.0417,
+    "low": -0.0417,
+    "high": 0.125,
+    "tasks": 16,
+    "lower": 1,
+    "equal": 12,
+    "higher": 3
+   },
+   "correct": {
+    "mean": -0.0208,
+    "low": -0.125,
+    "high": 0.0625,
+    "tasks": 16,
+    "lower": 1,
+    "equal": 14,
+    "higher": 1
+   },
+   "wrong": {
+    "mean": 0.0208,
+    "low": -0.1458,
+    "high": 0.1875,
+    "tasks": 16,
+    "lower": 3,
+    "equal": 10,
+    "higher": 3
+   }
+  }
+ },
+ "other": {
+  "current": {
+   "runs": 24,
+   "accepted": 21,
+   "correct": 7,
+   "wrong": 14,
+   "precision": 0.3333,
+   "outcomes": {
+    "accepted": 21,
+    "blocked:unverified": 3
+   },
+   "patchsmith_seconds_mean": 11.72,
+   "pi_seconds_mean": 16.48,
+   "turns_mean": 6.54,
+   "tokens_est": 676719,
+   "infrastructure_reruns": 0,
+   "usable_briefs": 24,
+   "second_try": 13,
+   "rejected_words": [
+    [
+     445
+    ],
+    [
+     407
+    ],
+    [
+     407
+    ],
+    [
+     445
+    ],
+    [
+     416
+    ],
+    [
+     436
+    ],
+    [
+     416
+    ],
+    [
+     401
+    ],
+    [
+     433
+    ],
+    [
+     427
+    ],
+    [
+     469
+    ],
+    [
+     441
+    ],
+    [
+     448
+    ]
+   ],
+   "brief_words": [
+    322,
+    331,
+    336,
+    337,
+    345,
+    347,
+    351,
+    358,
+    360,
+    368,
+    372,
+    373,
+    378,
+    379,
+    379,
+    380,
+    381,
+    382,
+    388,
+    389,
+    390,
+    392,
+    393,
+    394
+   ]
+  },
+  "counted": {
+   "runs": 24,
+   "accepted": 20,
+   "correct": 6,
+   "wrong": 14,
+   "precision": 0.3,
+   "outcomes": {
+    "accepted": 20,
+    "blocked:unverified": 4
+   },
+   "patchsmith_seconds_mean": 10.26,
+   "pi_seconds_mean": 13.92,
+   "turns_mean": 6.62,
+   "tokens_est": 605238,
+   "infrastructure_reruns": 0,
+   "usable_briefs": 24,
+   "second_try": 12,
+   "rejected_words": [
+    [
+     412
+    ],
+    [
+     441
+    ],
+    [
+     476
+    ],
+    [
+     430
+    ],
+    [
+     425
+    ],
+    [
+     457
+    ],
+    [
+     443
+    ],
+    [
+     410
+    ],
+    [
+     407
+    ],
+    [
+     439
+    ],
+    [
+     423
+    ],
+    [
+     410
+    ]
+   ],
+   "brief_words": [
+    293,
+    302,
+    302,
+    310,
+    318,
+    321,
+    329,
+    330,
+    331,
+    334,
+    343,
+    348,
+    350,
+    350,
+    374,
+    380,
+    382,
+    390,
+    390,
+    392,
+    393,
+    394,
+    397,
+    399
+   ]
+  },
+  "counted_minus_current": {
+   "usable": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "tasks": 24,
+    "lower": 0,
+    "equal": 24,
+    "higher": 0
+   },
+   "correct": {
+    "mean": -0.0417,
+    "low": -0.1667,
+    "high": 0.0833,
+    "tasks": 24,
+    "lower": 2,
+    "equal": 21,
+    "higher": 1
+   },
+   "wrong": {
+    "mean": 0.0,
+    "low": -0.125,
+    "high": 0.125,
+    "tasks": 24,
+    "lower": 1,
+    "equal": 22,
+    "higher": 1
+   }
+  }
+ },
+ "saved_overlong": {
+  "runs": 25,
+  "accepted": 21,
+  "correct": 1,
+  "wrong": 20,
+  "precision": 0.0476,
+  "outcomes": {
+   "accepted": 21,
+   "blocked:unverified": 4
+  },
+  "patchsmith_seconds_mean": 11.21,
+  "pi_seconds_mean": 0.0,
+  "turns_mean": 7.36,
+  "tokens_est": 776740,
+  "infrastructure_reruns": 0
+ },
+ "label": "not_shown"
+}
