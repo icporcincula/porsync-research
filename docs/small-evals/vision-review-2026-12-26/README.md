@@ -1,5 +1,30 @@
 # Vision reviewers for basketball illustrations
 
+## Second batch with thinking on, 27 December 2026
+
+Keep Qwen4 as the reviewer. No small model matched it. Qwen3.5-9B is the best candidate for fine-tuning, with a caveat about how it words its answers.
+
+| Reviewer and setup | Hits in defects /16 | Hits counting reason /16 | Usable items flagged /13 | Usable items under 90 /13 | AUC | Median seconds | GiB |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Qwen4-35B (current), new | 13 | 13 | 4 | 2 | 0.885 | 4.5 | 14.26 |
+| Qwen3.5-9B, new | 2 | 11 | 2 | 2 | 0.820 | 31.6 | 7.1 |
+| Qwen3.5-9B, original | 3 | 8 | 4 | 0 | 0.762 | 2.2 | 6.6 |
+| Gemma 4 12B, new | 7 | 10 | 5 | 3 | 0.692 | 16.0 | 8.95 |
+| Gemma 4 12B, original | 6 | 6 | 1 | 1 | 0.697 | 2.4 | 7.96 |
+| Qwen3.5-4B, new | 7 | 10 | 9 | 4 | 0.719 | 27.7 | 4.55 |
+| Qwen4-14.8B Edge-VL, new | 8 | 8 | 6 | 7 | 0.786 | 14.2 | 10.43 |
+| Qwen4-14.8B Edge-VL, original | 1 | 2 | 1 | 0 | 0.517 | 2.1 | 9.96 |
+
+The first hits column follows the rule fixed before the runs: the labeled defect must be named in the defects list. Several small models instead copied checklist wording from the prompt, such as "readable text or logos", and named the real defect only in the reason field. The second column credits the reason field for every model. It was added after seeing the answers, so treat it as exploratory. Under the fixed rule Qwen3.5-9B scores 2/16 with thinking. Counting reasons it scores 11/16 and flagged two of 13 usable items, against 13/16 and four of 13 for Qwen4. The fixed 8/16 bar for fine-tuning was met only by Qwen4-14.8B Edge-VL, which marked seven of 13 usable items under 90.
+
+Original setup: production prompt and six-frame sheet, thinking off, 1600 tokens. New setup: thinking on, JSON schema, clips sent as six separate 576x1024 frames, 4096 output tokens with a 3056-token thinking budget. The small models used 1024 to 1120 image tokens per image, Qwen4 used Basalt's own sizing and low effort. Several settings changed at once, so the gain cannot be assigned to one of them. Thinking made the small models 3 to 7 times slower than Qwen4, whose Basalt build also uses speculative decoding.
+
+With its experts in system RAM, Qwen4-14.8B Edge-VL used 4.13 GiB of GPU memory on six items and took 16 to 56 seconds each, against 11 to 40 seconds fully on the GPU.
+
+All replies were valid JSON. One pass each, temperature zero, seed 109. llama.cpp b13731 CUDA 12.4 for the small models and Basalt 0.7.0 for Qwen4. The rules were written before the runs, with one amendment to the thinking budget after a three-item Qwen4 check ([protocol](PROTOCOL-batch2.md)). One grader worked from shuffled answers with names hidden, but had seen Qwen4's and some small-model replies while monitoring the runs, and writing style can reveal a model. The same 34 heavily reused items were used, so this is a screen. Memory is the highest dedicated allocation sampled every two seconds or slower. Pinned sources: [unsloth/Qwen3.5-9B-GGUF](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5), [unsloth/gemma-4-12b-it-GGUF](https://huggingface.co/unsloth/gemma-4-12b-it-GGUF/tree/fc034cfff751157913579611efad8462ac1be606), [pocis/Qwen4-14.8B-A3B-Edge-VL-GGUF](https://huggingface.co/pocis/Qwen4-14.8B-A3B-Edge-VL-GGUF/tree/01d38a82c0fc96ac77048c4de83875875e71708a). The 9B weights match unsloth's Q4_K_M by hash.
+
+Run `python score_batch2.py` offline. Rows hold medium, label, score, seconds, hit in defects, hit counting reason, and number of defects listed. Images, prompts and replies are withheld. Next: ask for specific defects in the prompt and test Qwen3.5-9B against Qwen4 on fresh shots before any fine-tuning or routing change. No training or production change.
+
 ## Three more reviewers, 26 December 2026
 
 All three used the production prompt and one pass with the settings below. Each input image SHA-256 and prompt matched the saved Qwen3-VL-4B production run. The same 34 items are reused, so this is a screen for candidates. No training or change to production. Rank by the count of labeled problems explicitly flagged in the defects field. A denial, a generic complaint, a different defect or an unparseable response earns no hit. Responses were shuffled within each defective case for manual grading. Style can reveal the model. Good-score counts at 90 are illustrative and do not measure all false alarms.

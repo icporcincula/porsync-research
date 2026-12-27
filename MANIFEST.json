@@ -3,6 +3,69 @@
   "source_revision": "b8089e63a33a22515c73c2f7d8144c87b8489c80",
   "sources": [
     {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-qwen4-new.json",
+      "source_sha256": "fed1786da0fe7c6eecb72286ab01611615b0d70a6b6a9848c76664bd9cc8e483",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-q9-new.json",
+      "source_sha256": "a3b70a15cf7c24776d442986087b122b9c9894123d6cefef7a18266edec4d9bd",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-q9-prod.json",
+      "source_sha256": "fc1a0b88c0f4ffad3429863ac61a3a5ca14c452388dfcc3002d669c7fdef55e7",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-g12-new.json",
+      "source_sha256": "b6c71dd68faff09e561ef9594117436965a05de5808a2424174e0e43e117501c",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-g12-prod.json",
+      "source_sha256": "a1aa0d2263366127f2a955a6c562f0fc00384f31e3a73dbad9cd015c19961118",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-q4-new.json",
+      "source_sha256": "9cc5076cbeddb3c407a00cdbefd316aa79417e723dfd423eb7012008436eae86",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-e14-new.json",
+      "source_sha256": "9aee230e81f201b7a07f7068914a02d7220ef392fa0f7da56972aa798aff29f1",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-e14-prod.json",
+      "source_sha256": "98fbbb132ef01a1c94a3b82a0b085c7b5bff8a84cf4952413100b4f13631adad",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/batch2-e14-offload.json",
+      "source_sha256": "9fe6b4c5764dbb95c75e96ffc767f69cfcd65b068412a0dd90fe4c20f1128c99",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
       "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md",
       "source_sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a",
       "transformations": [
@@ -1955,8 +2018,20 @@
       "sha256": "8515b32d8ab2e7bf8d4a47b90428e39f90b9567316c9194d281642da093fa0a2"
     },
     {
+      "path": "docs/small-evals/vision-review-2026-12-26/PROTOCOL-batch2.md",
+      "sha256": "133ce8c6c5248ea33fc9ac4f3566cda831da28f00cd06f4db388cc62285cc3c0"
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/results-batch2.json",
+      "sha256": "88941bd7d74b269e6259ce6354412ca9ddc4296bf670fa54cc1565aaac85e293"
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/score_batch2.py",
+      "sha256": "8082c55961d665dfde66dfb447d8f830a442204b45887bf99b1212d867ea6c69"
+    },
+    {
       "path": "docs/small-evals/vision-review-2026-12-26/README.md",
-      "sha256": "8c3be0e417d92886c5e544bd114c90c93da039664ee6703a958bc7cc7436692a"
+      "sha256": "a9c2c9e24e7656876cb257b28e9af72c87edfba7d7ac1eb23235c13bb8cce749"
     },
     {
       "path": "docs/small-evals/vision-review-2026-12-26/results.json",
@@ -2004,11 +2079,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "596e6b231af8ae8277b07a838f2840191f886af39e63642151bd97ec716bebe1"
+      "sha256": "c37a9d8cecdd5e85d04857e8028892b9c50d8034e6cfbb7a74827b1836d79dfe"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "5c8033481471a4dad72da2faacb93b3efc8de07d74e5c9adf44999c256b60a53"
+      "sha256": "41ccad983ca7ac8fa23d6472a30fd9ed53e63be5becc66ef87e977c8b9602a02"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
