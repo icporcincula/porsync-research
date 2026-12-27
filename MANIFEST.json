@@ -2,19 +2,97 @@
   "release": "2026-11-16",
   "source_revision": "b8089e63a33a22515c73c2f7d8144c87b8489c80",
   "sources": [
-    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md", "source_sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a", "transformations": ["Exact copy."]},
-    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md", "source_sha256": "f968426b1f24827a92cf7ade846cd7dfa238d7d44bde60d4976e795f4b9d45be", "transformations": ["Written for publication from the private verification record. Cases, controller and raw logs excluded."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-run.json", "source_sha256": "a7f88fa3f09301deaf7842de0a5fcde3bb3140db0d6c1756d533e938b6d56ffc", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-run.json", "source_sha256": "eadc695796e10cc64965fdae014264fd0d46177035c0d2721ea57e5282337c4c", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-run.json", "source_sha256": "78a42d0523adc2b1b0a3b70c764251443706b410cd2fa4bd925c124dfc337507", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-memory.txt", "source_sha256": "d760302d4cb7d5d948063956e71731b918e58e1b422c3a8e5706a96eb628edb5", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-memory.txt", "source_sha256": "f06ea007d9029e8c0eb25b1197267c534c47aee32297afcbfb723fc533c9f74d", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-memory.txt", "source_sha256": "dff2c10a4aceedb020a134619aa16d40de90e373dbec8b7d6b10824598b7a16d", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/qwen.json", "source_sha256": "2d79321f191ec74a17a1d586bad04048438b1fb4a9f3b2f0e848b0870b210cfd", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/vl4.json", "source_sha256": "3b2ff9d001537758c232c7644ea629b7aac2e2b64b34d1c3cc890ecbf597c5bb", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/check.json", "source_sha256": "e3931192e7b028a07754d025c8953f5478b7d6a97eea53ad0f44627b712b235a", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/labels.json", "source_sha256": "34e07e7e0541868845a6a048b299b4726e807324dba9d8bb3edebdb988366f00", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
-    {"path": "docs/small-evals/vision-review-2026-12-26/withheld/memory.txt", "source_sha256": "fe3aa2669a0949a80636a285d7ab1eb7f89c41dc4269c845537a8f14b98df642", "transformations": ["Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."]},
+    {
+      "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md",
+      "source_sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a",
+      "transformations": [
+        "Exact copy."
+      ]
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md",
+      "source_sha256": "f968426b1f24827a92cf7ade846cd7dfa238d7d44bde60d4976e795f4b9d45be",
+      "transformations": [
+        "Written for publication from the private verification record. Cases, controller and raw logs excluded."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-run.json",
+      "source_sha256": "a7f88fa3f09301deaf7842de0a5fcde3bb3140db0d6c1756d533e938b6d56ffc",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-run.json",
+      "source_sha256": "eadc695796e10cc64965fdae014264fd0d46177035c0d2721ea57e5282337c4c",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-run.json",
+      "source_sha256": "78a42d0523adc2b1b0a3b70c764251443706b410cd2fa4bd925c124dfc337507",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/q35-memory.txt",
+      "source_sha256": "d760302d4cb7d5d948063956e71731b918e58e1b422c3a8e5706a96eb628edb5",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/gem3-memory.txt",
+      "source_sha256": "f06ea007d9029e8c0eb25b1197267c534c47aee32297afcbfb723fc533c9f74d",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/vl8-memory.txt",
+      "source_sha256": "dff2c10a4aceedb020a134619aa16d40de90e373dbec8b7d6b10824598b7a16d",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/qwen.json",
+      "source_sha256": "2d79321f191ec74a17a1d586bad04048438b1fb4a9f3b2f0e848b0870b210cfd",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/vl4.json",
+      "source_sha256": "3b2ff9d001537758c232c7644ea629b7aac2e2b64b34d1c3cc890ecbf597c5bb",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/check.json",
+      "source_sha256": "e3931192e7b028a07754d025c8953f5478b7d6a97eea53ad0f44627b712b235a",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/labels.json",
+      "source_sha256": "34e07e7e0541868845a6a048b299b4726e807324dba9d8bb3edebdb988366f00",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/withheld/memory.txt",
+      "source_sha256": "fe3aa2669a0949a80636a285d7ab1eb7f89c41dc4269c845537a8f14b98df642",
+      "transformations": [
+        "Private source withheld. Only anonymous scores, manual grades, durations or memory summaries released."
+      ]
+    },
     {
       "path": "docs/small-evals/e07-results.md",
       "source_sha256": "16f6f53da43910b1cddab8f8ecbf79850229feaccef1830d4456bd8cde38dba4",
@@ -1848,17 +1926,46 @@
     }
   ],
   "files": [
-    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/README.md", "sha256": "027affd6545ff0166d88578e47c6af55f8a28e98d5e12390c2a5cc97cf3e7d03"},
-    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/check.py", "sha256": "f9e96354aa0bc21eb29efc1b81bb8002b1ddd92602c95f217383efd4aefc073c"},
-    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/next-protocol.md", "sha256": "d229fe6332915b1747893fab0684439b3d1feb0f2225213b80c8568896ddec34"},
-    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/protocol.md", "sha256": "7524ee3c0c496929dbc1fc0279a6e7947eabae725980d7c635de7ecbc3b2c0fd"},
-    {"path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/results.json", "sha256": "ec2bb2be3f0eb4ed5934d7da03e7e8178d437dcf37607c57484d3c52043be755"},
-    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md", "sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a"},
-    {"path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md", "sha256": "8515b32d8ab2e7bf8d4a47b90428e39f90b9567316c9194d281642da093fa0a2"},
-
-    {"path": "docs/small-evals/vision-review-2026-12-26/README.md", "sha256": "8c3be0e417d92886c5e544bd114c90c93da039664ee6703a958bc7cc7436692a"},
-    {"path": "docs/small-evals/vision-review-2026-12-26/results.json", "sha256": "7ce8ff8b4f2e20c0a0b870698cbb9cd3636ec66103532eeee305e94b3de3d4ab"},
-    {"path": "docs/small-evals/vision-review-2026-12-26/score.py", "sha256": "67d68b29df293562ade9811041298e2224500b1dcbaf445accf481282a024537"},
+    {
+      "path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/README.md",
+      "sha256": "027affd6545ff0166d88578e47c6af55f8a28e98d5e12390c2a5cc97cf3e7d03"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/check.py",
+      "sha256": "f9e96354aa0bc21eb29efc1b81bb8002b1ddd92602c95f217383efd4aefc073c"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/next-protocol.md",
+      "sha256": "d229fe6332915b1747893fab0684439b3d1feb0f2225213b80c8568896ddec34"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/protocol.md",
+      "sha256": "7524ee3c0c496929dbc1fc0279a6e7947eabae725980d7c635de7ecbc3b2c0fd"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-adjacent-check-2026-12-27/results.json",
+      "sha256": "ec2bb2be3f0eb4ed5934d7da03e7e8178d437dcf37607c57484d3c52043be755"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/PROTOCOL.md",
+      "sha256": "d1bd07e011b9c771c41622f3598109df81ea246f3f0d2aeda23a995ba97c5d5a"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/README.md",
+      "sha256": "8515b32d8ab2e7bf8d4a47b90428e39f90b9567316c9194d281642da093fa0a2"
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/README.md",
+      "sha256": "8c3be0e417d92886c5e544bd114c90c93da039664ee6703a958bc7cc7436692a"
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/results.json",
+      "sha256": "7ce8ff8b4f2e20c0a0b870698cbb9cd3636ec66103532eeee305e94b3de3d4ab"
+    },
+    {
+      "path": "docs/small-evals/vision-review-2026-12-26/score.py",
+      "sha256": "67d68b29df293562ade9811041298e2224500b1dcbaf445accf481282a024537"
+    },
     {
       "path": "packages/porsync-eval/.gitignore",
       "sha256": "e982c1a92cf30a04a25cc753da3ccb902d964f8d4f778cb7e5a969c0bf6f85ab"
@@ -1897,11 +2004,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "4260e9797a66a38af46b7be3f3ded3ca96f8a5645662ab366e7e4432c470c9a8"
+      "sha256": "b127f15350512e470f1e5b2f63f512af711905b20d127971da0d7a86a5edec41"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "1708742df67ac7fb3c44c67db7ccb61e2d6a939754418761a5a8e0085c756237"
+      "sha256": "282d683527c1a8a0d19c408f9c9c3fe76d5ddbe7c99174f79ff290d7f06b3b1e"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4775,22 +4882,74 @@
       "path": "docs/small-evals/gemma-qwen-pi-patchsmith-2026-12-22/scripts/run_pytest.py",
       "sha256": "2f4465517908221cbe63579535cad3443aa9bd4e2240cfd07e75ceed72b61640"
     },
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analysis.json", "sha256": "e896b9c28d1b580b6a0380972ac1a9f2f97952ecaacb65235658f88aa4772556"},
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analyze.py", "sha256": "6634610a1a3017373fc790d6a0d5d100cf9116656d8025c549ae97d3a9c5466c"},
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/check.py", "sha256": "a8b657c0d89291a611b79e3af4d47d7c362fc3668cfc9fff28c6be2fd1becdf8"},
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/protocol.md", "sha256": "8d4a78fb04684564cf2f0dceefb04f0f2aef3adcd9249beb98954d64a0306afc"},
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/README.md", "sha256": "ce2bc5ce585468916e89160bab7cd2501f32688c31bb40ab4dad5543db83f651"},
-    {"path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/results.json", "sha256": "74b1fabe91895a4dbc083275d48a01d602854db74254553284267c071647d1cd"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-a.json", "sha256": "d1d8f5b88bb0b92c25583e24905c147b677bdf89d686b75e35c51c56b17e1601"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-b.json", "sha256": "a0506826ce4d360131b334f3f4836d7993e24d6e1f4dc487b1bc0f56ac388889"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-c.json", "sha256": "a6f87fcfb3a7ad2534e0a1872c9dcf08b1dbc0990c848c1ee122df199d8a878c"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze.py", "sha256": "18c89e7b698be42393bfc7352d0047700121122dbad134b649dcf17981fcff0b"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze_real_repos.py", "sha256": "2820bf9b70a8ff94df562d8006674b1e8d0293c390b378a3b1d01d8979562ff6"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/check.py", "sha256": "c0cb939121e7446c20e0f7007e7d1ec61e44728b8daba61b7225870f2773ee11"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/missing-briefs.json", "sha256": "93bb37c5824452edaf0e53a25480bd1c92c5a30032a79e4439d7245558262911"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/protocol.md", "sha256": "35bf1691539a5961293f999bb27f6da4a47896992ad7d701cabb1ef5da974db9"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/README.md", "sha256": "eb42a410b6579234904544debfd59e34177bf7b2d459faa4810bd7d6ab4c6327"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/results.json", "sha256": "a99b664fb957491deef4d36e2a14466cc4f1c20f8fdd9d62cdbd1d40080799a2"}
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analysis.json",
+      "sha256": "e896b9c28d1b580b6a0380972ac1a9f2f97952ecaacb65235658f88aa4772556"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/analyze.py",
+      "sha256": "6634610a1a3017373fc790d6a0d5d100cf9116656d8025c549ae97d3a9c5466c"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/check.py",
+      "sha256": "a8b657c0d89291a611b79e3af4d47d7c362fc3668cfc9fff28c6be2fd1becdf8"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/protocol.md",
+      "sha256": "8d4a78fb04684564cf2f0dceefb04f0f2aef3adcd9249beb98954d64a0306afc"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/README.md",
+      "sha256": "ce2bc5ce585468916e89160bab7cd2501f32688c31bb40ab4dad5543db83f651"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-off-on-2026-12-26/results.json",
+      "sha256": "74b1fabe91895a4dbc083275d48a01d602854db74254553284267c071647d1cd"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-a.json",
+      "sha256": "d1d8f5b88bb0b92c25583e24905c147b677bdf89d686b75e35c51c56b17e1601"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-b.json",
+      "sha256": "a0506826ce4d360131b334f3f4836d7993e24d6e1f4dc487b1bc0f56ac388889"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analysis-c.json",
+      "sha256": "a6f87fcfb3a7ad2534e0a1872c9dcf08b1dbc0990c848c1ee122df199d8a878c"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze.py",
+      "sha256": "18c89e7b698be42393bfc7352d0047700121122dbad134b649dcf17981fcff0b"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/analyze_real_repos.py",
+      "sha256": "2820bf9b70a8ff94df562d8006674b1e8d0293c390b378a3b1d01d8979562ff6"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/check.py",
+      "sha256": "c0cb939121e7446c20e0f7007e7d1ec61e44728b8daba61b7225870f2773ee11"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/missing-briefs.json",
+      "sha256": "93bb37c5824452edaf0e53a25480bd1c92c5a30032a79e4439d7245558262911"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/protocol.md",
+      "sha256": "35bf1691539a5961293f999bb27f6da4a47896992ad7d701cabb1ef5da974db9"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/README.md",
+      "sha256": "eb42a410b6579234904544debfd59e34177bf7b2d459faa4810bd7d6ab4c6327"
+    },
+    {
+      "path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/results.json",
+      "sha256": "a99b664fb957491deef4d36e2a14466cc4f1c20f8fdd9d62cdbd1d40080799a2"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/preflight-2026-12-27.md",
+      "sha256": "1ddf7fd682bcc4ca393d9448b6465cb41e5e358eea4041fd0b1ac24415186343"
+    }
   ],
   "updates": [
     {
@@ -6190,5 +6349,16 @@
       "gate follow-ups README: one note about two doubtful labels added; results unchanged"
     ],
     "withheld": "bug identities, issues, checks, probes, test names, patches, error text, runner"
+  },
+  "trusted_recovery_preflight_20261227": {
+    "source_report_sha256": "32bd6cc02555912ae48945e1415adf37c3a2bd68cf738c572ca17ef01734c753",
+    "private_collector_sha256": "8d41b8cc8fabbd90ac27cf83076d6e1f3da751f067cb57dfce351492b22e93ce",
+    "private_snapshot_sha256": "6efe215d487c90cf3ded41afdde9d614e9a3edb8cec19bf87b342096c065deaf",
+    "freeze_sha256": "96108c4d4097d08ab919567e9f7c2bc2d1351acfe41f1ec7afbbe4e92064a66f",
+    "transformation": "Manually reviewed reduced operational status only; no raw private artifacts exported",
+    "new_inference_calls": 0,
+    "new_briefs": 0,
+    "new_attempts": 0,
+    "withheld": "Runtime paths, raw logs, cases, packets, reproducers, tests, briefs, patches and private controller"
   }
 }
