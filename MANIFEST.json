@@ -4948,7 +4948,7 @@
     },
     {
       "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/preflight-2026-12-27.md",
-      "sha256": "a9281b5b584f9158e18724eb79c7cd61dc889152e37cbef45d80990be8b82897"
+      "sha256": "fff31941b559ab5c7213e826a1c19705fb6d77e8b10c62ef5a79cef9bf92acb7"
     }
   ],
   "updates": [
@@ -6364,7 +6364,7 @@
     "later_update": "Docker recovered; targeted second review did not approve issue-level scoring; no case/label change"
   },
   "trusted_recovery_repeat_20261227": {
-    "source_status_sha256": "9aa4a6f3644e20e1fef7c095355ebd8c4a95007b2fcacfac8a89785856c42b45",
+    "source_status_sha256": "bb4b142a68dfb3c333895514bb61687d20ee284f556392e63b28689c3b927a08",
     "prelaunch_addendum_sha256": "ae2c88e7d9200e28e4677551a64622b21faa2409e633beac9f382a2ec552114f",
     "live_freeze_sha256": "e90118a1413859bb20f520652fb5705a48aee9232db05c112f47dd1e425426e1",
     "dry_run_sha256": "3827dffbf1be514c05ce4a95658f4bfb26cf382327e87ea4b47daa19f8f7a12c",
@@ -6375,6 +6375,16 @@
     "transformations": [
       "Manually selected reduced method/status only; all raw private material withheld"
     ],
-    "status": "New shared brief generation in progress; no repair result yet"
+    "status": "New shared brief generation in progress; no repair result yet",
+    "initial_source_status_sha256": "9aa4a6f3644e20e1fef7c095355ebd8c4a95007b2fcacfac8a89785856c42b45",
+    "ownership_amendment": {
+      "sha256": "e24344fd7aa8d9115eb204f30059ec058f3b3b51054130836cc8ff9271d8ef6d",
+      "launcher_sha256": "0b2ca2b89092da2b430fb2e6b3c9afe75a2fd8eb3362533170d1da1f4b413f33",
+      "tests_sha256": "23e80034413fe7e24e69c261c2d6872422539ece83d72b4edc5689a2f15e63fa",
+      "live_freeze_sha256": "26025bc037779fe381805b9ce5239f5ff7b55cd54c285136bb3600c9b9567417",
+      "dry_run_sha256": "b9f50881be01ac0e7b10085ef3d84bf9934cc4e690791bfac2490b8eb379cfa1",
+      "saved_briefs_retained": 13,
+      "repair_attempts_before_amendment": 0
+    }
   }
 }
