@@ -1,0 +1,74 @@
+{
+  "retained_rows": 150,
+  "complete_cases": 50,
+  "discarded_rows": 4,
+  "infrastructure_stops": 5,
+  "repair_worker_launches": 155,
+  "failed_worker_attempts": 1,
+  "infrastructure_events": [
+    {
+      "case": "repo03#case00",
+      "mode": "gate",
+      "kind": "prelaunch_ram_floor",
+      "exit": null,
+      "model_calls_in_failed_launch": 0,
+      "case_retained": false
+    },
+    {
+      "case": "repo01#case18",
+      "mode": "recovery",
+      "kind": "worker_failure",
+      "exit": 1,
+      "model_calls_in_failed_launch": null,
+      "case_retained": false
+    },
+    {
+      "case": "repo17#case30",
+      "mode": "recovery",
+      "kind": "external_controller_termination",
+      "exit": null,
+      "model_calls_in_failed_launch": null,
+      "case_retained": true
+    },
+    {
+      "case": "repo13#case31",
+      "mode": null,
+      "kind": "controller_console_interrupt",
+      "exit": null,
+      "model_calls_in_failed_launch": 0,
+      "case_retained": false
+    },
+    {
+      "case": "repo09#case33",
+      "mode": "gate",
+      "kind": "server_console_interrupt",
+      "exit": null,
+      "model_calls_in_failed_launch": 0,
+      "case_retained": false
+    }
+  ],
+  "attempt_wall_seconds": 10923.952,
+  "new_shared_briefs": 50,
+  "sum_pi_invocation_seconds": 2900.377,
+  "brief_phase_wall_seconds": 3166.735,
+  "checker_transport_retry_records": 4,
+  "brief_phase_launcher_stops": 1,
+  "checker_additional_container_runs": 3,
+  "checker_exhausted_incomplete_report_calls": 1,
+  "idle_dedicated_working_set_trim_before_every_mode": true,
+  "attempt_clock_reset": false,
+  "known_grade_mismatches": 2,
+  "prior_case_exposure": true,
+  "full_second_review": false,
+  "limitations": [
+    "Original test-conformance grade unchanged",
+    "One repeat",
+    "Automatic expert/cache placement",
+    "AI-authored checks after seeing reference fixes",
+    "Unknown training exposure",
+    "Repository-capped nonrandom selection",
+    "Incomplete Docker output-loss detection",
+    "Local unpublished product pin",
+    "Image rebuild not fully pinned"
+  ]
+}

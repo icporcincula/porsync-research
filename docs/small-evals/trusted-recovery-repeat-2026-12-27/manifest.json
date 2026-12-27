@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "repo03#case00"
+    },
+    {
+      "id": "repo11#case01"
+    },
+    {
+      "id": "repo15#case02"
+    },
+    {
+      "id": "repo14#case03"
+    },
+    {
+      "id": "repo00#case04"
+    },
+    {
+      "id": "repo01#case05"
+    },
+    {
+      "id": "repo01#case06"
+    },
+    {
+      "id": "repo13#case07"
+    },
+    {
+      "id": "repo00#case08"
+    },
+    {
+      "id": "repo15#case09"
+    },
+    {
+      "id": "repo15#case10"
+    },
+    {
+      "id": "repo13#case11"
+    },
+    {
+      "id": "repo10#case12"
+    },
+    {
+      "id": "repo04#case13"
+    },
+    {
+      "id": "repo07#case14"
+    },
+    {
+      "id": "repo03#case15"
+    },
+    {
+      "id": "repo15#case16"
+    },
+    {
+      "id": "repo06#case17"
+    },
+    {
+      "id": "repo01#case18"
+    },
+    {
+      "id": "repo13#case19"
+    },
+    {
+      "id": "repo01#case20"
+    },
+    {
+      "id": "repo07#case21"
+    },
+    {
+      "id": "repo07#case22"
+    },
+    {
+      "id": "repo15#case23"
+    },
+    {
+      "id": "repo01#case24"
+    },
+    {
+      "id": "repo12#case25"
+    },
+    {
+      "id": "repo11#case26"
+    },
+    {
+      "id": "repo15#case27"
+    },
+    {
+      "id": "repo12#case28"
+    },
+    {
+      "id": "repo11#case29"
+    },
+    {
+      "id": "repo17#case30"
+    },
+    {
+      "id": "repo13#case31"
+    },
+    {
+      "id": "repo07#case32"
+    },
+    {
+      "id": "repo09#case33"
+    },
+    {
+      "id": "repo16#case34"
+    },
+    {
+      "id": "repo05#case35"
+    },
+    {
+      "id": "repo08#case36"
+    },
+    {
+      "id": "repo13#case37"
+    },
+    {
+      "id": "repo13#case38"
+    },
+    {
+      "id": "repo12#case39"
+    },
+    {
+      "id": "repo16#case40"
+    },
+    {
+      "id": "repo08#case41"
+    },
+    {
+      "id": "repo09#case42"
+    },
+    {
+      "id": "repo02#case43"
+    },
+    {
+      "id": "repo01#case44"
+    },
+    {
+      "id": "repo05#case45"
+    },
+    {
+      "id": "repo16#case46"
+    },
+    {
+      "id": "repo11#case47"
+    },
+    {
+      "id": "repo04#case48"
+    },
+    {
+      "id": "repo02#case49"
+    }
+  ],
+  "metric_interpretation": "withheld upstream-test conformance; not issue-level correctness",
+  "complete": true
+}

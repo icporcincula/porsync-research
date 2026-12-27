@@ -1,0 +1,25 @@
+{
+  "private_source_sha256": {
+    "LIVE-FREEZE.json": "13e97eb430031e276fe580a5bca6301d2a28135b9a670056739c5ea2d94112fb",
+    "LAUNCH-ADDENDUM-20261227.md": "ae2c88e7d9200e28e4677551a64622b21faa2409e633beac9f382a2ec552114f",
+    "dry-run.json": "1a0e70b084da2e544768b02badf1294196b528c37fe93ed0de86e53bb371659c",
+    "LAUNCH-AMENDMENT-OWNERSHIP.md": "e24344fd7aa8d9115eb204f30059ec058f3b3b51054130836cc8ff9271d8ef6d",
+    "LAUNCH-AMENDMENT-MEMORY.md": "58601b04a101dc52bd8e5193bf396d6311945f6d1ca8434ec51a511ef2eb0495",
+    "INFRA-RESUME-EXIT137.md": "136bbb900f4b52f6a13f5c6f717259ab2d382e80df3901bd6132821a327e3b09",
+    "INFRA-RESUME-CONTROLLER-EXIT.md": "60deb5a8dcf18fe286d849ecbbb90b04259a077ece6591e098c4cb0ca0aaf5b4",
+    "run-20261227\\exit137-reference-control.json": "00663530e17ebbc59b921f2e83a50429970f35389bae2398085a2b0a38aa8ad5",
+    "run-20261227\\exit137-resume-comparison.json": "3f058cd2e706c02f0eb561f4246daa489f8cabb82237c99377ebfc91e25b62c6",
+    "run-20261227\\briefs-sealed-50.json": "4a8e9b82ebd3724221629ad17204cf08a3c89aba6531735f84dd6e9ade4f0f8b",
+    "run-20261227\\offline-audit.json": "a9d481e0faae628f5523b9859e8ba5ce4e9f58a1edc08f94f6a758d619707ae6",
+    "run-20261227\\grade-audit\\summary.json": "f8ebf0ee6b9127c75b81c3a8f1941125e6b068d57322ac23db4c450266ac1def",
+    "run-20261227\\state.json": "790537f718d747d23c53a9ae01d8badcd9d83a8176d71bf8a5b2b573dfca0bb5",
+    "run-20261227\\all-rows.jsonl": "113de5b6ffcb953023523060f6a60bd220c93e2df4a52ebf7107a27d14f5a4d2"
+  },
+  "original_analyzer_sha256": "2820bf9b70a8ff94df562d8006674b1e8d0293c390b378a3b1d01d8979562ff6",
+  "transformations": [
+    "Case/repository identities replaced with opaque labels preserving repository clusters",
+    "Only outcome booleans, enums and numeric metadata selected",
+    "Unknown measured usage retained as null",
+    "Raw errors, task text, tests, briefs, patches, transcripts and controller withheld"
+  ]
+}

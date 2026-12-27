@@ -1,0 +1,9 @@
+{
+  "rows": 150,
+  "matches_candidate": 150,
+  "returned_rows": 135,
+  "matches_returned": 135,
+  "model_calls": 0,
+  "original_labels_changed": false,
+  "disagreements": []
+}

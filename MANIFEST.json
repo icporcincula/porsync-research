@@ -2004,11 +2004,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f81df4f8b015c2f5c7669f032cc6b2db71d481aa733764f4e31f07dbc2e94175"
+      "sha256": "596e6b231af8ae8277b07a838f2840191f886af39e63642151bd97ec716bebe1"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "5d97eca82848d6535dd7fefe4c8d10500e1b487ecb06c0181d30b336d91d8505"
+      "sha256": "5c8033481471a4dad72da2faacb93b3efc8de07d74e5c9adf44999c256b60a53"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4949,6 +4949,62 @@
     {
       "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/preflight-2026-12-27.md",
       "sha256": "9935fb454606075e4fabd02c15e0f2389d03d949f9058b87ad243922cc67aa8a"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/analysis.json",
+      "sha256": "6ef44abb8ce8b42c138f1294e3dc47cf0531dbc1bf887fde6932e362515fec39"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/analyze.py",
+      "sha256": "2820bf9b70a8ff94df562d8006674b1e8d0293c390b378a3b1d01d8979562ff6"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/collection.json",
+      "sha256": "e47865e7800e71beffe65463057a69f86e2d09ffd104080b366d4c9420931430"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/configuration.json",
+      "sha256": "669cb4d816f85f44d4cabcc18df47866ff2e26c3be4fbcbf43c1a0af643aeb47"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/conformance.png",
+      "sha256": "e4c591798d6f05104030ddbe3e28c20e9661bed3c6de8c81328bca5c9d4ad309"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/discarded-rows.jsonl",
+      "sha256": "cfa88e5c110f2dce99bcbd8353873e0411872d6d9337d3423ac48e1e1c6b08bd"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/grade-audit.json",
+      "sha256": "ce5fcc6f42f25210e8f3745c6700bbefc4cea3ba7ea71541a9e4ac3a818da166"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/manifest.json",
+      "sha256": "482f7cc72aeac122ec8beb5b9e34fe7866a873ab317def10f8ca19dedab26649"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/plot.py",
+      "sha256": "7c281c97cb26aad8b631b4aa3eb5cb39352263100538e8dc2e0fd5329cb528c0"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/provenance.json",
+      "sha256": "666667d5e1c410f50d3e925df248f6b83e5d2b3b2976ea83015e473711776e2a"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/README.md",
+      "sha256": "b3725e27ee21c21250db3e06dc33e7e8db9816b71c77f625bdb637db4917bdc1"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/results.jsonl",
+      "sha256": "3994defb6e03a82534cbfd94852034795fa18badef36e3a89b7a1dc8921ed326"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/sensitivity.json",
+      "sha256": "8c99fefd23e96e08225c9f4a07d28bed9207210763205b27ba99023781cb753b"
+    },
+    {
+      "path": "docs/small-evals/trusted-recovery-repeat-2026-12-27/sensitivity.py",
+      "sha256": "e96814fe58cbfcb1179ead19b1f0255d5e41a8633611202a6aae735604dbe9dd"
     }
   ],
   "updates": [
@@ -6375,7 +6431,7 @@
     "transformations": [
       "Manually selected reduced method/status only; all raw private material withheld"
     ],
-    "status": "50 new briefs sealed; serial repair collection in progress after documented memory recovery",
+    "status": "150 retained attempts completed; exact-grade conformance analysis released",
     "initial_source_status_sha256": "9aa4a6f3644e20e1fef7c095355ebd8c4a95007b2fcacfac8a89785856c42b45",
     "ownership_amendment": {
       "sha256": "e24344fd7aa8d9115eb204f30059ec058f3b3b51054130836cc8ff9271d8ef6d",
@@ -6408,6 +6464,7 @@
       "completed_case_after_retry": 19,
       "failed_worker_grade": null,
       "candidate_dependent_censoring_possible": true
-    }
+    },
+    "reduced_provenance_sha256": "666667d5e1c410f50d3e925df248f6b83e5d2b3b2976ea83015e473711776e2a"
   }
 }

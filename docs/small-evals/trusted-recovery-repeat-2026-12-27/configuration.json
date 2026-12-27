@@ -1,0 +1,105 @@
+{
+  "model": {
+    "label": "Qwen4-35B-A3B NVFP4",
+    "alias": "e67-qwen4",
+    "backend": "Basalt",
+    "backend_version": "0.7.0",
+    "binary_sha256": "c9d42d81a71f35d9e44595df8992f3ec8c4dce7183936b02a25bfeff5d40368b",
+    "model_pack_sha256": "82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371",
+    "server_max_context": 131072,
+    "kv": "int8 elastic",
+    "expert_cache": "automatic",
+    "max_running": 1,
+    "ple_io": "direct",
+    "server_default_reasoning_effort": "low"
+  },
+  "pi": {
+    "version": "1.9.0",
+    "provider": "strata",
+    "context_window": 131072,
+    "max_output_tokens": 8192,
+    "reasoning_config": false,
+    "config_sha256": "d7639a776ee5a21e79f7ad9f39ce24b47128b4db7fb5d1ac9811459c351bf06c",
+    "cli_sha256": "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774",
+    "prompt_template_sha256": "97da11c9e9b3f1c372b4cfd1f1ad9f7d49cd99dad74fc11c83c189388f14b93b",
+    "tools": [
+      "read",
+      "ls",
+      "grep"
+    ],
+    "parent_tree_only": true,
+    "regeneration": false
+  },
+  "product": {
+    "commit": "29e7179e4dedf7102b200cd7ad5a928fdd5ecd52",
+    "harness": "v5",
+    "ctx_mode": "model",
+    "budget_mode": "context",
+    "turns": 30,
+    "context_budget": 30000,
+    "attempts": 1,
+    "fallback": false,
+    "temperature": 0,
+    "thinking": false,
+    "reference_production_file_hints": false,
+    "mode_flag_order": [
+      "PS_VERIFICATION_GATE",
+      "PS_VERIFICATION_RECOVERY"
+    ],
+    "modes": {
+      "stock": [
+        0,
+        0
+      ],
+      "gate": [
+        1,
+        0
+      ],
+      "recovery": [
+        1,
+        1
+      ]
+    }
+  },
+  "schedule": {
+    "cases": 50,
+    "repeats": 1,
+    "shared_new_briefs": 50,
+    "briefs_first": true,
+    "serial": true,
+    "order": "frozen manifest; cyclic stock/gate/recovery starting at case index modulo 3",
+    "restart": "before every case",
+    "inference_warmup_calls": 0,
+    "attempt_wall_cap_seconds": 43200,
+    "incomplete_schedule_paired_estimate": false
+  },
+  "checker": {
+    "image": "sha256:283d2c25525abc776b5ecb2ded4377ba1a57fedf2c518dd4233d0b5933606b17",
+    "network": "none",
+    "gpu": false,
+    "cpu_limit": 1,
+    "memory_bytes": 1073741824,
+    "pids": 128,
+    "readonly_root_and_source": true,
+    "uid": 65534,
+    "capabilities": "none",
+    "no_new_privileges": true,
+    "incomplete_report_max_runs": 3,
+    "candidate_grading_scope": "Parent plus frozen in-scope Python/Python-stub changes; out-of-scope edits are not included by the original checker"
+  },
+  "operations": {
+    "host": "Windows",
+    "idle_dedicated_working_set_trim_before_every_mode": true,
+    "launch_ram_floor_bytes": 3221225472,
+    "baseline_guards_disabled": false
+  },
+  "analysis": {
+    "bootstrap_draws": 10000,
+    "seed": 20261226,
+    "unit": "repository",
+    "interval": 0.95,
+    "adoption_margin": null,
+    "default_changes": false
+  },
+  "interpretation": "Previously used cases; frozen withheld upstream-test conformance; known grade mismatches; incomplete independent review"
+}
