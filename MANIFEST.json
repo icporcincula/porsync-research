@@ -2004,11 +2004,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a211bb6e2b6347b2e822b5454f95e2254a15766fc04f031cb9d5adbf798c1269"
+      "sha256": "fce3a55f467a8c1839b2e65ac31ea230fd8217050eeb8f98c79500259e4c2f29"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "f282e629a19fa55a8d1020a6afd85d991e237e5fd3df96739eadd8aade8a8321"
+      "sha256": "12c02a73e558032df7c99efb98c9a716d4e3dfc103039e07f9bf2f4aa907a0ba"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4948,7 +4948,7 @@
     },
     {
       "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/preflight-2026-12-27.md",
-      "sha256": "e6aaacf5da44c03bbd1af7a93462476e58bdb25d7a69c99bdff12ade8deb470a"
+      "sha256": "a9281b5b584f9158e18724eb79c7cd61dc889152e37cbef45d80990be8b82897"
     }
   ],
   "updates": [
@@ -6362,5 +6362,19 @@
     "withheld": "Runtime paths, raw logs, cases, packets, reproducers, tests, briefs, patches and private controller",
     "initial_source_report_sha256": "32bd6cc02555912ae48945e1415adf37c3a2bd68cf738c572ca17ef01734c753",
     "later_update": "Docker recovered; targeted second review did not approve issue-level scoring; no case/label change"
+  },
+  "trusted_recovery_repeat_20261227": {
+    "source_status_sha256": "9aa4a6f3644e20e1fef7c095355ebd8c4a95007b2fcacfac8a89785856c42b45",
+    "prelaunch_addendum_sha256": "ae2c88e7d9200e28e4677551a64622b21faa2409e633beac9f382a2ec552114f",
+    "live_freeze_sha256": "e90118a1413859bb20f520652fb5705a48aee9232db05c112f47dd1e425426e1",
+    "dry_run_sha256": "3827dffbf1be514c05ce4a95658f4bfb26cf382327e87ea4b47daa19f8f7a12c",
+    "launcher_sha256": "1dcd954c23c00e582d4900c7b68885102c7358701a838e1fa97897e9dd7d7542",
+    "mock_tests_sha256": "c0209f4d9f6bf077e4f45f20be335887f0420ebb8a6af4d39921076a2ef865a2",
+    "pi_models_config_sha256": "d7639a776ee5a21e79f7ad9f39ce24b47128b4db7fb5d1ac9811459c351bf06c",
+    "interpretation": "Previously used cases; withheld upstream-test conformance; incomplete second review explicitly accepted",
+    "transformations": [
+      "Manually selected reduced method/status only; all raw private material withheld"
+    ],
+    "status": "New shared brief generation in progress; no repair result yet"
   }
 }
