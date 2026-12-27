@@ -2004,11 +2004,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "fce3a55f467a8c1839b2e65ac31ea230fd8217050eeb8f98c79500259e4c2f29"
+      "sha256": "f81df4f8b015c2f5c7669f032cc6b2db71d481aa733764f4e31f07dbc2e94175"
     },
     {
       "path": "RELEASE.md",
-      "sha256": "12c02a73e558032df7c99efb98c9a716d4e3dfc103039e07f9bf2f4aa907a0ba"
+      "sha256": "5d97eca82848d6535dd7fefe4c8d10500e1b487ecb06c0181d30b336d91d8505"
     },
     {
       "path": "docs/patchsmith/blind2-2026-11-19/CHANGELOG.md",
@@ -4948,7 +4948,7 @@
     },
     {
       "path": "docs/small-evals/trusted-recovery-preparation-2026-12-26/preflight-2026-12-27.md",
-      "sha256": "fff31941b559ab5c7213e826a1c19705fb6d77e8b10c62ef5a79cef9bf92acb7"
+      "sha256": "24a52f79d6c793702add29884bd5929236ecd1a3288f7d8d6fcba0081db202e8"
     }
   ],
   "updates": [
@@ -6364,7 +6364,7 @@
     "later_update": "Docker recovered; targeted second review did not approve issue-level scoring; no case/label change"
   },
   "trusted_recovery_repeat_20261227": {
-    "source_status_sha256": "bb4b142a68dfb3c333895514bb61687d20ee284f556392e63b28689c3b927a08",
+    "source_status_sha256": "b39478ddb0c221902349771e55965a5918c1d8eae70d9624ee74cc9c8f010905",
     "prelaunch_addendum_sha256": "ae2c88e7d9200e28e4677551a64622b21faa2409e633beac9f382a2ec552114f",
     "live_freeze_sha256": "e90118a1413859bb20f520652fb5705a48aee9232db05c112f47dd1e425426e1",
     "dry_run_sha256": "3827dffbf1be514c05ce4a95658f4bfb26cf382327e87ea4b47daa19f8f7a12c",
@@ -6375,7 +6375,7 @@
     "transformations": [
       "Manually selected reduced method/status only; all raw private material withheld"
     ],
-    "status": "New shared brief generation in progress; no repair result yet",
+    "status": "50 new briefs sealed; serial repair collection in progress after documented memory recovery",
     "initial_source_status_sha256": "9aa4a6f3644e20e1fef7c095355ebd8c4a95007b2fcacfac8a89785856c42b45",
     "ownership_amendment": {
       "sha256": "e24344fd7aa8d9115eb204f30059ec058f3b3b51054130836cc8ff9271d8ef6d",
@@ -6385,6 +6385,18 @@
       "dry_run_sha256": "b9f50881be01ac0e7b10085ef3d84bf9934cc4e690791bfac2490b8eb379cfa1",
       "saved_briefs_retained": 13,
       "repair_attempts_before_amendment": 0
+    },
+    "source_status_after_ownership_sha256": "bb4b142a68dfb3c333895514bb61687d20ee284f556392e63b28689c3b927a08",
+    "memory_amendment": {
+      "sha256": "58601b04a101dc52bd8e5193bf396d6311945f6d1ca8434ec51a511ef2eb0495",
+      "launcher_sha256": "f75c638b5ed47062d5bdd78f64faa4de61f40408d111ff74fcc6ee62ef1c22af",
+      "tests_sha256": "78ac4c1ada6173e7611df61b480de056d420318dd0a506fe1bdad78eb2cccb6e",
+      "live_freeze_sha256": "13e97eb430031e276fe580a5bca6301d2a28135b9a670056739c5ea2d94112fb",
+      "dry_run_sha256": "1a0e70b084da2e544768b02badf1294196b528c37fe93ed0de86e53bb371659c",
+      "briefs_sealed_sha256": "4a8e9b82ebd3724221629ad17204cf08a3c89aba6531735f84dd6e9ade4f0f8b",
+      "settings_changed": false,
+      "prior_discarded_complete_rows": 1,
+      "attempt_clock_reset": false
     }
   }
 }
