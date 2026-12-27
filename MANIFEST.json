@@ -4790,7 +4790,7 @@
     {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/missing-briefs.json", "sha256": "93bb37c5824452edaf0e53a25480bd1c92c5a30032a79e4439d7245558262911"},
     {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/protocol.md", "sha256": "35bf1691539a5961293f999bb27f6da4a47896992ad7d701cabb1ef5da974db9"},
     {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/README.md", "sha256": "eb42a410b6579234904544debfd59e34177bf7b2d459faa4810bd7d6ab4c6327"},
-    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/results.json", "sha256": "8f9e3273b76a797d304949f01ed5e5087c5045f1147bef056e69c32f421543e9"}
+    {"path": "docs/small-evals/patchsmith-gate-followups-2026-12-27/results.json", "sha256": "a99b664fb957491deef4d36e2a14466cc4f1c20f8fdd9d62cdbd1d40080799a2"}
   ],
   "updates": [
     {
